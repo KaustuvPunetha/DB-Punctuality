@@ -1,0 +1,9070 @@
+[
+    {
+        "code": "aav",
+        "name": "Aachener Verkehrsverbund"
+    },
+    {
+        "code": "850038",
+        "name": "Aare Seeland mobil (bti)"
+    },
+    {
+        "code": "850128",
+        "name": "Aare Seeland mobil (ltb)"
+    },
+    {
+        "code": "850056",
+        "name": "Aare Seeland mobil (rvo)"
+    },
+    {
+        "code": "850081",
+        "name": "Aare Seeland mobil (snb)"
+    },
+    {
+        "code": "850041",
+        "name": "Aargau Verkehr AG"
+    },
+    {
+        "code": "850723",
+        "name": "Aargau Verkehr AG"
+    },
+    {
+        "code": "AR",
+        "name": "Abellio Rail GmbH"
+    },
+    {
+        "code": "ARRB",
+        "name": "Abellio Rail GmbH (RB)"
+    },
+    {
+        "code": "ARRE",
+        "name": "Abellio Rail GmbH (RE)"
+    },
+    {
+        "code": "ARRRX",
+        "name": "Abellio Rail GmbH (RRX)"
+    },
+    {
+        "code": "ARS",
+        "name": "Abellio Rail GmbH (S)"
+    },
+    {
+        "code": "AM",
+        "name": "Abellio Rail Mitteldeutschland GmbH"
+    },
+    {
+        "code": "AMHBX",
+        "name": "Abellio Rail Mitteldeutschland GmbH (HBX)"
+    },
+    {
+        "code": "AMRB",
+        "name": "Abellio Rail Mitteldeutschland GmbH (RB)"
+    },
+    {
+        "code": "AMRE",
+        "name": "Abellio Rail Mitteldeutschland GmbH (RE)"
+    },
+    {
+        "code": "AMS",
+        "name": "Abellio Rail Mitteldeutschland GmbH (S)"
+    },
+    {
+        "code": "AMSE",
+        "name": "Abellio Rail Mitteldeutschland GmbH (SE)"
+    },
+    {
+        "code": "70SR",
+        "name": "Abellio ScotRail Service"
+    },
+    {
+        "code": "70SR-C",
+        "name": "Abellio ScotRail Service (C)"
+    },
+    {
+        "code": "70SR-G",
+        "name": "Abellio ScotRail Service (G)"
+    },
+    {
+        "code": "70SR-K",
+        "name": "Abellio ScotRail Service (K)"
+    },
+    {
+        "code": "70SR-L",
+        "name": "Abellio ScotRail Service (L)"
+    },
+    {
+        "code": "70SR-M",
+        "name": "Abellio ScotRail Service (M)"
+    },
+    {
+        "code": "70SR-N",
+        "name": "Abellio ScotRail Service (N)"
+    },
+    {
+        "code": "70SR-P",
+        "name": "Abellio ScotRail Service (P)"
+    },
+    {
+        "code": "70SR-Q",
+        "name": "Abellio ScotRail Service (Q)"
+    },
+    {
+        "code": "70SR-S",
+        "name": "Abellio ScotRail Service (S)"
+    },
+    {
+        "code": "70SR-V",
+        "name": "Abellio ScotRail Service (V)"
+    },
+    {
+        "code": "70SR-W",
+        "name": "Abellio ScotRail Service (W)"
+    },
+    {
+        "code": "70SR-X",
+        "name": "Abellio ScotRail Service (X)"
+    },
+    {
+        "code": "70SR-Y",
+        "name": "Abellio ScotRail Service (Y)"
+    },
+    {
+        "code": "OB",
+        "name": "Achenseebahn"
+    },
+    {
+        "code": "3559",
+        "name": "AD Praha s.r.o."
+    },
+    {
+        "code": "Y0",
+        "name": "Adler-Schiffe"
+    },
+    {
+        "code": "850204",
+        "name": "Adliswil-Felsenegg"
+    },
+    {
+        "code": "853140",
+        "name": "Aelplibahn Malans Genossenschaft"
+    },
+    {
+        "code": "A9E",
+        "name": "agilis Eisenbahngesellschaft"
+    },
+    {
+        "code": "A9",
+        "name": "agilis (RB)"
+    },
+    {
+        "code": "S9",
+        "name": "agilis (RE)"
+    },
+    {
+        "code": "A9V",
+        "name": "agilis Verkehrsgesellschaft"
+    },
+    {
+        "code": "ak",
+        "name": "ak"
+    },
+    {
+        "code": "A0",
+        "name": "AKN Eisenbahn GmbH"
+    },
+    {
+        "code": "G5",
+        "name": "Alb-Bähnle Amstetten-Oppingen Ulmer Eisenbahnfreunde e. V."
+    },
+    {
+        "code": "A6",
+        "name": "Albtal-Verkehrs-Gesellschaft"
+    },
+    {
+        "code": "K6",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH SEV"
+    },
+    {
+        "code": "A6S1",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S1"
+    },
+    {
+        "code": "A6S11",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S11"
+    },
+    {
+        "code": "A6S12",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S12"
+    },
+    {
+        "code": "A6S31",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S31"
+    },
+    {
+        "code": "A6S32",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S32"
+    },
+    {
+        "code": "A6S34",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S34"
+    },
+    {
+        "code": "A6S4",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S4"
+    },
+    {
+        "code": "A6S41",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S41"
+    },
+    {
+        "code": "A6S42",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S42"
+    },
+    {
+        "code": "A6S5",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S5"
+    },
+    {
+        "code": "A6S51",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S51"
+    },
+    {
+        "code": "A6S52",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S52"
+    },
+    {
+        "code": "A6S6",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S6"
+    },
+    {
+        "code": "A6S7",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S7"
+    },
+    {
+        "code": "A6S71",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S71"
+    },
+    {
+        "code": "A6S8",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S8"
+    },
+    {
+        "code": "A6S81",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S81"
+    },
+    {
+        "code": "A6S9",
+        "name": "Albtal-Verkehrs-Gesellschaft mbH S9"
+    },
+    {
+        "code": "ald",
+        "name": "ald"
+    },
+    {
+        "code": "850209",
+        "name": "Aletsch Riederalp Bahnen AG"
+    },
+    {
+        "code": "853002",
+        "name": "Aletsch-Express Riederalp-Bettmeralp"
+    },
+    {
+        "code": "A8",
+        "name": "alex - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "A8N",
+        "name": "alex - Die Länderbahn GmbH DLB (Nord)"
+    },
+    {
+        "code": "A8S",
+        "name": "alex - Die Länderbahn GmbH DLB (Süd)"
+    },
+    {
+        "code": "850611",
+        "name": "Alpbus Fournier"
+    },
+    {
+        "code": "850617",
+        "name": "Alpintrans GmbH"
+    },
+    {
+        "code": "850700",
+        "name": "Alsa Bustours Gex S.A.S"
+    },
+    {
+        "code": "A7",
+        "name": "Ammertalbahn (RAB Ulm)"
+    },
+    {
+        "code": "850251",
+        "name": "Andermatt Gotthard Sportbahnen"
+    },
+    {
+        "code": "857069",
+        "name": "Andermatt-Urserntal Tourismus GmbH"
+    },
+    {
+        "code": "DU",
+        "name": "Anschlußleiste 357 Busse"
+    },
+    {
+        "code": "apg",
+        "name": "apg"
+    },
+    {
+        "code": "850022",
+        "name": "Appenzeller Bahnen (ab)"
+    },
+    {
+        "code": "857252",
+        "name": "Appenzeller Bahnen Ersatzverkehr"
+    },
+    {
+        "code": "850089",
+        "name": "Appenzeller Bahnen (tb)"
+    },
+    {
+        "code": "857ARA",
+        "name": "ARA"
+    },
+    {
+        "code": "8587AR",
+        "name": "ARA"
+    },
+    {
+        "code": "58",
+        "name": "Armenische Eisenbahn"
+    },
+    {
+        "code": "860616",
+        "name": "Ærøfærgerne"
+    },
+    {
+        "code": "860617",
+        "name": "Ærøfærgerne"
+    },
+    {
+        "code": "866207",
+        "name": "Ærøfærgerne"
+    },
+    {
+        "code": "850219",
+        "name": "Arosa Bergbahnen"
+    },
+    {
+        "code": "857031",
+        "name": "Aroser Verkehrsbetriebe"
+    },
+    {
+        "code": "860618",
+        "name": "ÆrøXpressen A/S"
+    },
+    {
+        "code": "860619",
+        "name": "ÆrøXpressen A/S"
+    },
+    {
+        "code": "A1",
+        "name": "ARRIVA"
+    },
+    {
+        "code": "840500",
+        "name": "Arriva Nederland"
+    },
+    {
+        "code": "3238",
+        "name": "Arriva RP"
+    },
+    {
+        "code": "51AR",
+        "name": "Arriva RP"
+    },
+    {
+        "code": "51AR-L",
+        "name": "Arriva RP (L)"
+    },
+    {
+        "code": "51AR-P",
+        "name": "Arriva RP (P)"
+    },
+    {
+        "code": "51AR-R",
+        "name": "Arriva RP (R)"
+    },
+    {
+        "code": "51AR-S",
+        "name": "Arriva RP (S)"
+    },
+    {
+        "code": "arv",
+        "name": "Arriva UK"
+    },
+    {
+        "code": "3189",
+        "name": "ARRIVA vlaky"
+    },
+    {
+        "code": "GAMEX",
+        "name": "Arverio Baden-Württemberg  (MEX)"
+    },
+    {
+        "code": "GAIRE",
+        "name": "Arverio Baden-Württemberg (IRE)"
+    },
+    {
+        "code": "GARB",
+        "name": "Arverio Baden-Württemberg (RB)"
+    },
+    {
+        "code": "GARE",
+        "name": "Arverio Baden-Württemberg (RE)"
+    },
+    {
+        "code": "GY",
+        "name": "Arverio Bayern"
+    },
+    {
+        "code": "GYRB",
+        "name": "Arverio Bayern (RB)"
+    },
+    {
+        "code": "GYRE",
+        "name": "Arverio Bayern (RE)"
+    },
+    {
+        "code": "57",
+        "name": "Aserbaidschanische Eisenbahn"
+    },
+    {
+        "code": "853271",
+        "name": "Association neuchâteloise des Amis du Tramway ANAT"
+    },
+    {
+        "code": "3064AB",
+        "name": "ATTICA ANEK Domestic"
+    },
+    {
+        "code": "3062AB",
+        "name": "ATTICA ANEK Domestic"
+    },
+    {
+        "code": "3064BS",
+        "name": "ATTICA BLUE STAR FERRIES"
+    },
+    {
+        "code": "3062",
+        "name": "ATTICA Group"
+    },
+    {
+        "code": "3064HS",
+        "name": "ATTICA Hellenic Seaways"
+    },
+    {
+        "code": "3064AS",
+        "name": "ATTICA SUPER FAST FERRIES"
+    },
+    {
+        "code": "3062AS",
+        "name": "ATTICA SUPER FAST FERRIES"
+    },
+    {
+        "code": "850118",
+        "name": "Aufzug Matte-Plattform (Bern)"
+    },
+    {
+        "code": "88AE",
+        "name": "Austria Express"
+    },
+    {
+        "code": "850812",
+        "name": "Auto AG Rothenburg"
+    },
+    {
+        "code": "850841",
+        "name": "Auto AG Schwyz"
+    },
+    {
+        "code": "850816",
+        "name": "Auto AG Uri"
+    },
+    {
+        "code": "850879",
+        "name": "Auto BLT"
+    },
+    {
+        "code": "FA",
+        "name": "Auto Faehre Glueckstadt - Wischhafen"
+    },
+    {
+        "code": "850855",
+        "name": "Auto Leuk-Leukerbad"
+    },
+    {
+        "code": "850856",
+        "name": "Autobetrieb Sernftal"
+    },
+    {
+        "code": "850832",
+        "name": "Autobetrieb Weesen-Amden"
+    },
+    {
+        "code": "850811",
+        "name": "Autobus AG Liestal"
+    },
+    {
+        "code": "850706",
+        "name": "Autobus Riddes-Isérables-Mayens-de-Riddes"
+    },
+    {
+        "code": "850755",
+        "name": "Autobusbetrieb Freienbach"
+    },
+    {
+        "code": "857038",
+        "name": "Autobusbetrieb LEE"
+    },
+    {
+        "code": "850850",
+        "name": "Autobusbetrieb RBS"
+    },
+    {
+        "code": "ak_AK",
+        "name": "Autokraft"
+    },
+    {
+        "code": "UA",
+        "name": "Autokraft Kiel-Wellse"
+    },
+    {
+        "code": "850843",
+        "name": "Autokurse Oberthurgau"
+    },
+    {
+        "code": "850736",
+        "name": "Autolinea Mendrisiense SA"
+    },
+    {
+        "code": "850862",
+        "name": "Autolinee Bleniesi"
+    },
+    {
+        "code": "850817",
+        "name": "Autolinee FART"
+    },
+    {
+        "code": "850858",
+        "name": "Autolinee Regionali Luganesi"
+    },
+    {
+        "code": "850819",
+        "name": "Automobil Rottal AG"
+    },
+    {
+        "code": "850744",
+        "name": "Automobildienst Appenzeller Bahnen"
+    },
+    {
+        "code": "850851",
+        "name": "Automobildienst Matterhorn Gotthard Bahn (fo auto)"
+    },
+    {
+        "code": "85Bus",
+        "name": "Automobildienst SBB"
+    },
+    {
+        "code": "850807",
+        "name": "Automobildienst SZU"
+    },
+    {
+        "code": "850870",
+        "name": "Automobildienste Aare Seeland mobil"
+    },
+    {
+        "code": "850833",
+        "name": "Automobiles CJ"
+    },
+    {
+        "code": "850764",
+        "name": "Automobiles MBC"
+    },
+    {
+        "code": "OR",
+        "name": "Autoreisezüge der OEBB"
+    },
+    {
+        "code": "857090",
+        "name": "Autoservici Comazzi S.R.L."
+    },
+    {
+        "code": "850726",
+        "name": "Autoservizi pubblici Bellinzona"
+    },
+    {
+        "code": "850712",
+        "name": "Autoservizi Silvestri Livigno"
+    },
+    {
+        "code": "850731",
+        "name": "Autotransports de la Vallée de Joux"
+    },
+    {
+        "code": "850888",
+        "name": "Autotransports Sion-Grône-Sierre"
+    },
+    {
+        "code": "850813",
+        "name": "Autoverkehr Frutigen-Adelboden"
+    },
+    {
+        "code": "850859",
+        "name": "Autoverkehr Grindelwald"
+    },
+    {
+        "code": "850865",
+        "name": "Autoverkehr RhB"
+    },
+    {
+        "code": "70VT",
+        "name": "Avanti West Coast"
+    },
+    {
+        "code": "70VT-V",
+        "name": "Avanti West Coast"
+    },
+    {
+        "code": "70VT-G",
+        "name": "Avanti West Coast"
+    },
+    {
+        "code": "70VT-F",
+        "name": "Avanti West Coast"
+    },
+    {
+        "code": "70VT-C",
+        "name": "Avanti West Coast"
+    },
+    {
+        "code": "70VT-P",
+        "name": "Avanti West Coast"
+    },
+    {
+        "code": "70VT-S",
+        "name": "Avanti West Coast"
+    },
+    {
+        "code": "70VT-Y",
+        "name": "Avanti West Coast"
+    },
+    {
+        "code": "70VT-L",
+        "name": "Avanti West Coast (L)"
+    },
+    {
+        "code": "70VT-M",
+        "name": "Avanti West Coast (M)"
+    },
+    {
+        "code": "70VT-N",
+        "name": "Avanti West Coast (N)"
+    },
+    {
+        "code": "70VT-Q",
+        "name": "Avanti West Coast (Q)"
+    },
+    {
+        "code": "70VT-U",
+        "name": "Avanti West Coast (U)"
+    },
+    {
+        "code": "70VT-W",
+        "name": "Avanti West Coast (W)"
+    },
+    {
+        "code": "avl",
+        "name": "avl"
+    },
+    {
+        "code": "avv",
+        "name": "avv"
+    },
+    {
+        "code": "83atv",
+        "name": "Azienda Trasporti Verona Srl"
+    },
+    {
+        "code": "UG",
+        "name": "Bad Harzburg - Braunlage"
+    },
+    {
+        "code": "UH",
+        "name": "Bad Harzburg - Wernigerode"
+    },
+    {
+        "code": "GA",
+        "name": "Baden-Württemberg"
+    },
+    {
+        "code": "AX",
+        "name": "BahnTouristikExpress"
+    },
+    {
+        "code": "850037",
+        "name": "Baselland Transport"
+    },
+    {
+        "code": "850191",
+        "name": "Basler Personenschifffahrts-Gesellschaft"
+    },
+    {
+        "code": "85bvb",
+        "name": "Basler Verkehrsbetriebe"
+    },
+    {
+        "code": "T8",
+        "name": "Bayerische Regiobahn"
+    },
+    {
+        "code": "Y8",
+        "name": "Bayerische Regiobahn"
+    },
+    {
+        "code": "L8",
+        "name": "Bayerische Regiobahn"
+    },
+    {
+        "code": "M8",
+        "name": "Bayerische Regiobahn"
+    },
+    {
+        "code": "BH",
+        "name": "Bayerische Zugspitzbahn"
+    },
+    {
+        "code": "Z8",
+        "name": "Bayerische Zugspitzbahn"
+    },
+    {
+        "code": "zsbzsb",
+        "name": "Bayerische Zugspitzbahn"
+    },
+    {
+        "code": "zsb",
+        "name": "Bayerische Zugspitzbahn"
+    },
+    {
+        "code": "N8",
+        "name": "BayernBahn GmbH"
+    },
+    {
+        "code": "btv",
+        "name": "Bayreuther Verkehs- und Bäder GmbH"
+    },
+    {
+        "code": "bbs",
+        "name": "bbs"
+    },
+    {
+        "code": "850031",
+        "name": "BDWM Transport (bd)"
+    },
+    {
+        "code": "850899",
+        "name": "BDWM Transport (wm Auto)"
+    },
+    {
+        "code": "850149",
+        "name": "Beatenbergbahn AG"
+    },
+    {
+        "code": "88",
+        "name": "Belgische Eisenbahnen"
+    },
+    {
+        "code": "21",
+        "name": "Belorussische Eisenbahn"
+    },
+    {
+        "code": "BE",
+        "name": "Bentheimer Eisenbahn"
+    },
+    {
+        "code": "853073",
+        "name": "Bergbahnen Adelboden"
+    },
+    {
+        "code": "850602",
+        "name": "Bergbahnen Adelboden AG"
+    },
+    {
+        "code": "850800",
+        "name": "Bergbahnen Adelboden AG"
+    },
+    {
+        "code": "857019",
+        "name": "Bergbahnen Adelboden AG"
+    },
+    {
+        "code": "850205",
+        "name": "Bergbahnen Beckenried-Emmetten"
+    },
+    {
+        "code": "853044",
+        "name": "Bergbahnen Brigels Waltensburg Andiast"
+    },
+    {
+        "code": "850225",
+        "name": "Bergbahnen Destination Gstaad AG"
+    },
+    {
+        "code": "850329",
+        "name": "Bergbahnen Disentis"
+    },
+    {
+        "code": "850218",
+        "name": "Bergbahnen Engadin St. Moritz, Bernina-Diavolezza (lbd)"
+    },
+    {
+        "code": "850147",
+        "name": "Bergbahnen Engadin St.Moritz AG"
+    },
+    {
+        "code": "850282",
+        "name": "Bergbahnen Engstligenalp AG"
+    },
+    {
+        "code": "850334",
+        "name": "Bergbahnen Hoch-Ybrig AG"
+    },
+    {
+        "code": "853106",
+        "name": "Bergbahnen Hoch-Ybrig AG"
+    },
+    {
+        "code": "853107",
+        "name": "Bergbahnen Hoch-Ybrig AG"
+    },
+    {
+        "code": "850303",
+        "name": "Bergbahnen Hoch-Ybrig AG"
+    },
+    {
+        "code": "850315",
+        "name": "Bergbahnen Hohsaas AG"
+    },
+    {
+        "code": "BC",
+        "name": "Bergbahnen im Schwarzwald"
+    },
+    {
+        "code": "BA",
+        "name": "Bergbahnen im Siebengebirge"
+    },
+    {
+        "code": "BG",
+        "name": "Bergbahnen in den Alpen"
+    },
+    {
+        "code": "853133",
+        "name": "Bergbahnen Malbun AG"
+    },
+    {
+        "code": "850307",
+        "name": "Bergbahnen Meiringen-Hasliberg"
+    },
+    {
+        "code": "853146",
+        "name": "Bergbahnen Obersaxen AG"
+    },
+    {
+        "code": "853152",
+        "name": "Bergbahnen Piz Mundaun AG"
+    },
+    {
+        "code": "853148",
+        "name": "Bergbahnen Piz Mundaun AG"
+    },
+    {
+        "code": "850343",
+        "name": "Bergbahnen Sörenberg AG"
+    },
+    {
+        "code": "850257",
+        "name": "Bergbahnen Wildhaus AG"
+    },
+    {
+        "code": "853131",
+        "name": "Berggasthaus Staubern AG"
+    },
+    {
+        "code": "BF",
+        "name": "Berliner Eisenbahnfreunde e.V.' U 'berliner-eisenbahnfreunde.de"
+    },
+    {
+        "code": "X4",
+        "name": "Berliner Parkeisenbahn (BPE)"
+    },
+    {
+        "code": "850035",
+        "name": "Berner Oberland-Bahnen"
+    },
+    {
+        "code": "850140",
+        "name": "Berner Oberland-Bahnen"
+    },
+    {
+        "code": "850262",
+        "name": "Bettmeralp Bahnen"
+    },
+    {
+        "code": "bib",
+        "name": "bib"
+    },
+    {
+        "code": "853110",
+        "name": "Biel Kinzig AG"
+    },
+    {
+        "code": "850182",
+        "name": "Bielersee"
+    },
+    {
+        "code": "KB",
+        "name": "Bingen-Rüdesheimer Fährgesellschaft"
+    },
+    {
+        "code": "850274",
+        "name": "Blatten-Belalp"
+    },
+    {
+        "code": "840055",
+        "name": "Blauwnet"
+    },
+    {
+        "code": "853007",
+        "name": "Blonay-Chamby"
+    },
+    {
+        "code": "850033",
+        "name": "BLS AG (bls)"
+    },
+    {
+        "code": "850183",
+        "name": "BLS AG (brs)"
+    },
+    {
+        "code": "850192",
+        "name": "BLS AG (ths)"
+    },
+    {
+        "code": "857042",
+        "name": "BLS Bus Fahrplanbedürfnisse"
+    },
+    {
+        "code": "857217",
+        "name": "BLS Ersatzverkehr LOS 1"
+    },
+    {
+        "code": "857230",
+        "name": "BLS Netz AG Ersatzverkehr"
+    },
+    {
+        "code": "bod",
+        "name": "bod"
+    },
+    {
+        "code": "F7",
+        "name": "Bodensee-Oberschwaben-Bahn"
+    },
+    {
+        "code": "SR",
+        "name": "Bodensee-Schiffsbetr. Konstanz - Meersburg - Ueberlingen"
+    },
+    {
+        "code": "850360",
+        "name": "Bodensee-Schiffsbetriebe "
+    },
+    {
+        "code": "S7",
+        "name": "Bodensee-Schiffsbetriebe GmbH"
+    },
+    {
+        "code": "SQ",
+        "name": "Bodensee-Schiffsbetriebe Konstanz - Meersburg - Bregenz"
+    },
+    {
+        "code": "KP",
+        "name": "Bonner Personenschiffahrt"
+    },
+    {
+        "code": "BK",
+        "name": "Borkumer Kleinbahn"
+    },
+    {
+        "code": "rbrBOS",
+        "name": "BOS Busverkehr Oder-Spree"
+    },
+    {
+        "code": "rbr002",
+        "name": "BOS Busverkehr Oder-Spree"
+    },
+    {
+        "code": "89",
+        "name": "Bosnisch-Herzegowenische Eisenbahn"
+    },
+    {
+        "code": "UD",
+        "name": "Braunlage-Hohe Geiß-Walkenried"
+    },
+    {
+        "code": "webBVS",
+        "name": "Braunschweiger Verkehrs-AG  Niederflur-Tram"
+    },
+    {
+        "code": "webBVT",
+        "name": "Braunschweiger Verkehrs-AG  Tram"
+    },
+    {
+        "code": "850105",
+        "name": "Braunwald-Standseilbahn"
+    },
+    {
+        "code": "SI",
+        "name": "Bremerhaven - Helgoland"
+    },
+    {
+        "code": "840052",
+        "name": "Breng"
+    },
+    {
+        "code": "850104",
+        "name": "Brienz-Rothorn-Bahn"
+    },
+    {
+        "code": "70",
+        "name": "Britische Eisenbahnen"
+    },
+    {
+        "code": "FF",
+        "name": "Brittany Ferries"
+    },
+    {
+        "code": "B3",
+        "name": "Brohltal-Eisenbahn GmbH"
+    },
+    {
+        "code": "850296",
+        "name": "Brusino-Arsizio-Serpiano"
+    },
+    {
+        "code": "bs",
+        "name": "bs"
+    },
+    {
+        "code": "webBTR",
+        "name": "BSAG Tram"
+    },
+    {
+        "code": "SL",
+        "name": "Buesum - Helgoland"
+    },
+    {
+        "code": "52",
+        "name": "Bulgarische Staatsbahnen"
+    },
+    {
+        "code": "850107",
+        "name": "Bürgenstockbahn"
+    },
+    {
+        "code": "857045",
+        "name": "Bürgerbus Gondiswil-Huttwil-Ufhusen"
+    },
+    {
+        "code": "850711",
+        "name": "Bürgerbus Hellsau-Höchstetten-Willadingen-Koppigen"
+    },
+    {
+        "code": "857053",
+        "name": "Bürgerbus Hellsau-Höchstetten-Willadingen-Koppigen"
+    },
+    {
+        "code": "857046",
+        "name": "Bürgerbus Kleindietwil-Oeschenbach-Walterswil"
+    },
+    {
+        "code": "857087",
+        "name": "Bürgerbus Rüderswil"
+    },
+    {
+        "code": "857044",
+        "name": "Bürgerbus Walperswil-Epsach-Täuffelen-Aarberg"
+    },
+    {
+        "code": "850710",
+        "name": "Bürgerbus Walperswil-Epsach-Täuffelen-Aarberg"
+    },
+    {
+        "code": "857080",
+        "name": "Bus alpin Lombachalp"
+    },
+    {
+        "code": "850765",
+        "name": "Bus commune Sion"
+    },
+    {
+        "code": "850741",
+        "name": "Bus Nyon-Prangins"
+    },
+    {
+        "code": "850138",
+        "name": "Bus Ostschweiz (Rheintal)"
+    },
+    {
+        "code": "850826",
+        "name": "Bus Ostschweiz (Wil)"
+    },
+    {
+        "code": "857057",
+        "name": "Bus Personico-Bodio"
+    },
+    {
+        "code": "850715",
+        "name": "Bus Sarganserland Werdenberg"
+    },
+    {
+        "code": "850714",
+        "name": "Bus Sierrois"
+    },
+    {
+        "code": "850815",
+        "name": "Bus und Service AG (Engadin)"
+    },
+    {
+        "code": "850713",
+        "name": "Bus urbain de Martigny"
+    },
+    {
+        "code": "850840",
+        "name": "Busbetrieb Aarau"
+    },
+    {
+        "code": "850822",
+        "name": "Busbetrieb BOB"
+    },
+    {
+        "code": "857078",
+        "name": "Busbetrieb Gemeinde Bergün"
+    },
+    {
+        "code": "857083",
+        "name": "Busbetrieb Gemeinde Bergün"
+    },
+    {
+        "code": "850894",
+        "name": "Busbetrieb Grenchen und Umgebung"
+    },
+    {
+        "code": "857025",
+        "name": "Busbetrieb Kandersteg - Gasterntal"
+    },
+    {
+        "code": "850810",
+        "name": "Busbetrieb Lichtensteig-Wattwil-Ebnat-Kappel"
+    },
+    {
+        "code": "857067",
+        "name": "Busbetrieb Oberems-Gruben"
+    },
+    {
+        "code": "850793",
+        "name": "Busbetrieb Olten-Gösgen-Gäu"
+    },
+    {
+        "code": "850772",
+        "name": "Busbetrieb Rapperswil-Eschenbach-Rüti ZH"
+    },
+    {
+        "code": "850883",
+        "name": "Busbetrieb Solothurn und Umgebung"
+    },
+    {
+        "code": "850777",
+        "name": "Busbetrieb Wollerau-Samstagern"
+    },
+    {
+        "code": "850871",
+        "name": "Busland AG"
+    },
+    {
+        "code": "BX",
+        "name": "Buslinienverkehre der Bayern Express & P. Kühn Berlin GmbH"
+    },
+    {
+        "code": "BB",
+        "name": "Busse Berlin-Brandenburg"
+    },
+    {
+        "code": "IB",
+        "name": "Busse der italienischen Staatsbahn"
+    },
+    {
+        "code": "B6",
+        "name": "Busse/SEV Region Baden-Württemberg"
+    },
+    {
+        "code": "B7",
+        "name": "Busse/SEV Region Bayern"
+    },
+    {
+        "code": "B5",
+        "name": "Busse/SEV Region Mitte"
+    },
+    {
+        "code": "B1",
+        "name": "Busse/SEV Region Nord"
+    },
+    {
+        "code": "BW",
+        "name": "Busse/SEV Region Nordost"
+    },
+    {
+        "code": "B2",
+        "name": "Busse/SEV Region NRW"
+    },
+    {
+        "code": "BVRSEV",
+        "name": "Busse/SEV Region NRW"
+    },
+    {
+        "code": "SD",
+        "name": "Busse/SEV Region Südost"
+    },
+    {
+        "code": "B4",
+        "name": "Busse/SEV S-Bahn Rhein-Main"
+    },
+    {
+        "code": "vrr088",
+        "name": "Busverkehr Rheinland"
+    },
+    {
+        "code": "vrrb88",
+        "name": "Busverkehr Rheinland"
+    },
+    {
+        "code": "UB",
+        "name": "Bus-Verkehr-Berlin KG  (BVB)"
+    },
+    {
+        "code": "L4",
+        "name": "Butzbacher Licher Eisenbahn"
+    },
+    {
+        "code": "bvb",
+        "name": "bvb"
+    },
+    {
+        "code": "bvr",
+        "name": "bvr"
+    },
+    {
+        "code": "70QC-C",
+        "name": "Caledonian MacBrayne Ferries (C)"
+    },
+    {
+        "code": "70QC-G",
+        "name": "Caledonian MacBrayne Ferries (G)"
+    },
+    {
+        "code": "70QC-L",
+        "name": "Caledonian MacBrayne Ferries (L)"
+    },
+    {
+        "code": "70QC-W",
+        "name": "Caledonian MacBrayne Ferries (W)"
+    },
+    {
+        "code": "70CS-P",
+        "name": "Caledonian Sleeper"
+    },
+    {
+        "code": "70CS-U",
+        "name": "Caledonian Sleeper"
+    },
+    {
+        "code": "70CS",
+        "name": "Caledonian Sleeper"
+    },
+    {
+        "code": "70CS-C",
+        "name": "Caledonian Sleeper"
+    },
+    {
+        "code": "70CS-K",
+        "name": "Caledonian Sleeper"
+    },
+    {
+        "code": "70CS-G",
+        "name": "Caledonian Sleeper"
+    },
+    {
+        "code": "70CS-A",
+        "name": "Caledonian Sleeper (A)"
+    },
+    {
+        "code": "70CS-F",
+        "name": "Caledonian Sleeper (F)"
+    },
+    {
+        "code": "70CS-M",
+        "name": "Caledonian Sleeper (M)"
+    },
+    {
+        "code": "853119",
+        "name": "Cantone di Grigioni"
+    },
+    {
+        "code": "N4",
+        "name": "cantus Verkehrsgesellschaft (RB)"
+    },
+    {
+        "code": "N4RE",
+        "name": "cantus Verkehrsgesellschaft (RE)"
+    },
+    {
+        "code": "850286",
+        "name": "Cardada Impianti Turistici"
+    },
+    {
+        "code": "CLR",
+        "name": "Cargo Logistik Rail Service GmbH"
+    },
+    {
+        "code": "857CAR",
+        "name": "Cars Rhône-Alpes"
+    },
+    {
+        "code": "857BUT",
+        "name": "Cars Rhône-Alpes"
+    },
+    {
+        "code": "850116",
+        "name": "Cassarate-Monte Brè"
+    },
+    {
+        "code": "853201",
+        "name": "Cassons AG"
+    },
+    {
+        "code": "810026",
+        "name": "CAT - CityAirportTrain' U 'www.cityairporttrain.at"
+    },
+    {
+        "code": "cbl",
+        "name": "cbl"
+    },
+    {
+        "code": "850238",
+        "name": "Celeriner Bergbahnen - Celerina-Saluver"
+    },
+    {
+        "code": "850133",
+        "name": "Celeriner Bergbahnen - Punt Muragl-Muottas Muragl"
+    },
+    {
+        "code": "ZB",
+        "name": "Centralbahn"
+    },
+    {
+        "code": "853009",
+        "name": "Centre Touristique Moléson"
+    },
+    {
+        "code": "850259",
+        "name": "Centre Touristique Moléson"
+    },
+    {
+        "code": "850212",
+        "name": "Chalais-Briey-Vercorin"
+    },
+    {
+        "code": "RIDZ60",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ59",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ58",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ57",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ56",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ55",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ54",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ53",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ52",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ51",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ50",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ49",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ48",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ47",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ46",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ45",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ44",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ43",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ42",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ41",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ01",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ02",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ03",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ04",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ05",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ06",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ07",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ08",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ09",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ10",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ11",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ12",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ13",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ14",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ15",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ16",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ17",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ18",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ19",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ20",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ21",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ22",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ23",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ24",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ25",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ26",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ27",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ28",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ29",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ30",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ31",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ32",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ33",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ34",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ35",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ36",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ37",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ38",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ39",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ40",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ61",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ62",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ63",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ64",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ65",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ66",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ67",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ68",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ69",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ70",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ71",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ72",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ73",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ74",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ75",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ76",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ77",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ78",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ79",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RIDZ80",
+        "name": "Charterzug"
+    },
+    {
+        "code": "RISSDZ",
+        "name": "Charterzug"
+    },
+    {
+        "code": "850231",
+        "name": "Château-d'Oex-La Braye"
+    },
+    {
+        "code": "87ZW",
+        "name": "Chemin de fer Blanc-Argent"
+    },
+    {
+        "code": "850043",
+        "name": "Chemins de fer du Jura"
+    },
+    {
+        "code": "C8",
+        "name": "Chiemgauer Lokalbahn (LEO) KBS 12951 Museumsbahn Bad Endorf - Obing am See"
+    },
+    {
+        "code": "KC",
+        "name": "Chiemsee-Bahn und -Schifffahrt"
+    },
+    {
+        "code": "css002",
+        "name": "Chiemsee-Schifffahrt"
+    },
+    {
+        "code": "css",
+        "name": "Chiemsee-Schifffahrt"
+    },
+    {
+        "code": "70CH-P",
+        "name": "Chiltern Railways"
+    },
+    {
+        "code": "70CH-S",
+        "name": "Chiltern Railways"
+    },
+    {
+        "code": "70CH-C",
+        "name": "Chiltern Railways"
+    },
+    {
+        "code": "70CH",
+        "name": "Chiltern Railways"
+    },
+    {
+        "code": "70CH-F",
+        "name": "Chiltern Railways (F)"
+    },
+    {
+        "code": "70CH-G",
+        "name": "Chiltern Railways (G)"
+    },
+    {
+        "code": "70CH-J",
+        "name": "Chiltern Railways (J)"
+    },
+    {
+        "code": "70CH-L",
+        "name": "Chiltern Railways (L)"
+    },
+    {
+        "code": "70CH-M",
+        "name": "Chiltern Railways (M)"
+    },
+    {
+        "code": "70CH-N",
+        "name": "Chiltern Railways (N)"
+    },
+    {
+        "code": "70CH-Q",
+        "name": "Chiltern Railways (Q)"
+    },
+    {
+        "code": "70CH-V",
+        "name": "Chiltern Railways (V)"
+    },
+    {
+        "code": "70CH-W",
+        "name": "Chiltern Railways (W)"
+    },
+    {
+        "code": "70CH-Y",
+        "name": "Chiltern Railways (Y)"
+    },
+    {
+        "code": "33",
+        "name": "Chinesische Staatsbahn"
+    },
+    {
+        "code": "850236",
+        "name": "Chur-Dreibündenstein"
+    },
+    {
+        "code": "CD",
+        "name": "City Bahn Chemnitz"
+    },
+    {
+        "code": "810023",
+        "name": "Citybahn Waidhofen' U 'www.noevog.at"
+    },
+    {
+        "code": "3407",
+        "name": "CityRail, a.s."
+    },
+    {
+        "code": "cob",
+        "name": "cob"
+    },
+    {
+        "code": "FM",
+        "name": "Color Line GmbH Kiel - Oslo"
+    },
+    {
+        "code": "857004",
+        "name": "Commune d'Anniviers Vissoie"
+    },
+    {
+        "code": "850609",
+        "name": "Comune di Personico"
+    },
+    {
+        "code": "840600",
+        "name": "Connexxion"
+    },
+    {
+        "code": "60",
+        "name": "Córas Iompair Éireann"
+    },
+    {
+        "code": "600001",
+        "name": "Córas Iompair Éireann (S-Bahn Dublin)"
+    },
+    {
+        "code": "850206",
+        "name": "Corviglia-Piz Nair"
+    },
+    {
+        "code": "70XC-F",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC-S",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC-J",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC-Y",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC-C",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC-K",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC-M",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC-P",
+        "name": "CrossCountry"
+    },
+    {
+        "code": "70XC-G",
+        "name": "CrossCountry (G)"
+    },
+    {
+        "code": "70XC-L",
+        "name": "CrossCountry (L)"
+    },
+    {
+        "code": "70XC-N",
+        "name": "CrossCountry (N)"
+    },
+    {
+        "code": "70XC-Q",
+        "name": "CrossCountry (Q)"
+    },
+    {
+        "code": "70XC-V",
+        "name": "CrossCountry (V)"
+    },
+    {
+        "code": "850247",
+        "name": "Curtinatsch-Piz Lagalb"
+    },
+    {
+        "code": "cw",
+        "name": "cw"
+    },
+    {
+        "code": "70CC-W",
+        "name": "c2c"
+    },
+    {
+        "code": "70CC-S",
+        "name": "c2c"
+    },
+    {
+        "code": "70CC-L",
+        "name": "c2c"
+    },
+    {
+        "code": "70CC",
+        "name": "c2c"
+    },
+    {
+        "code": "70CC-F",
+        "name": "c2c"
+    },
+    {
+        "code": "70CC-C",
+        "name": "c2c (C)"
+    },
+    {
+        "code": "70CC-G",
+        "name": "c2c (G)"
+    },
+    {
+        "code": "70CC-J",
+        "name": "c2c (J)"
+    },
+    {
+        "code": "70CC-M",
+        "name": "c2c (M)"
+    },
+    {
+        "code": "70CC-N",
+        "name": "c2c (N)"
+    },
+    {
+        "code": "70CC-P",
+        "name": "c2c (P)"
+    },
+    {
+        "code": "70CC-Q",
+        "name": "c2c (Q)"
+    },
+    {
+        "code": "70CC-V",
+        "name": "c2c (V)"
+    },
+    {
+        "code": "70CC-X",
+        "name": "c2c (X)"
+    },
+    {
+        "code": "70CC-Y",
+        "name": "c2c (Y)"
+    },
+    {
+        "code": "W2",
+        "name": "Daadetalbahn"
+    },
+    {
+        "code": "SX",
+        "name": "Dagebuell - Wyk- Wittduen - Helgoland"
+    },
+    {
+        "code": "850250",
+        "name": "Dallenwil-Niederrickenbach"
+    },
+    {
+        "code": "850254",
+        "name": "Dallenwil-Wirzweli"
+    },
+    {
+        "code": "F9",
+        "name": "Dampfbahn Fränkische Schweiz"
+    },
+    {
+        "code": "850160",
+        "name": "Dampfbahn Furka-Bergstrecke"
+    },
+    {
+        "code": "850908",
+        "name": "Dampfbahn-Verein Zürcher Oberland"
+    },
+    {
+        "code": "V1",
+        "name": "Dampfzug-Betriebsgemeinschaft Hildesheim"
+    },
+    {
+        "code": "86",
+        "name": "Dänische Staatsbahnen"
+    },
+    {
+        "code": "861002",
+        "name": "Dänische Staatsbahnen (SEV)"
+    },
+    {
+        "code": "850207",
+        "name": "Davos Klosters Bergbahnen (bbbj)"
+    },
+    {
+        "code": "850109",
+        "name": "Davos Klosters Bergbahnen (dpb)"
+    },
+    {
+        "code": "850208",
+        "name": "Davos Klosters Bergbahnen (lkp)"
+    },
+    {
+        "code": "80",
+        "name": "DB"
+    },
+    {
+        "code": "9",
+        "name": "DB AG"
+    },
+    {
+        "code": "GB",
+        "name": "DB AG Kiel - Klaipeda"
+    },
+    {
+        "code": "0",
+        "name": "DB AG RB00 Schleswig-Holstein"
+    },
+    {
+        "code": "A4",
+        "name": "DB AG RB04 Aartalbahn"
+    },
+    {
+        "code": "UI",
+        "name": "DB AG RB15 Inselsberg Express"
+    },
+    {
+        "code": "US",
+        "name": "DB AG RB15 Meininger Busbetriebe GmbH"
+    },
+    {
+        "code": "800318",
+        "name": "DB Arriva"
+    },
+    {
+        "code": "NZ",
+        "name": "DB Fernverkehr AG"
+    },
+    {
+        "code": "80BusO",
+        "name": "DB Fernverkehr, IC Bus"
+    },
+    {
+        "code": "80Bus",
+        "name": "DB Fernverkehr, IC Bus"
+    },
+    {
+        "code": "3396",
+        "name": "DB Fernverkehr, IC Bus"
+    },
+    {
+        "code": "80SIW",
+        "name": "DB Fernverkehr (Schifffahrt und Inselbahn Wangerooge)"
+    },
+    {
+        "code": "80SEV",
+        "name": "DB Fernverkehr SEV"
+    },
+    {
+        "code": "80MUS",
+        "name": "DB Museum' U 'www.dbmuseum.de"
+    },
+    {
+        "code": "1",
+        "name": "DB Netz 01 Nordost"
+    },
+    {
+        "code": "2",
+        "name": "DB Netz 02 Nord"
+    },
+    {
+        "code": "3",
+        "name": "DB Netz 03 West"
+    },
+    {
+        "code": "4",
+        "name": "DB Netz 04 Südost"
+    },
+    {
+        "code": "5",
+        "name": "DB Netz 05 Mitte"
+    },
+    {
+        "code": "6",
+        "name": "DB Netz 06 Südwest"
+    },
+    {
+        "code": "7",
+        "name": "DB Netz 07 Süd"
+    },
+    {
+        "code": "800001",
+        "name": "DB Regio AG Zusatzzug"
+    },
+    {
+        "code": "rbpSWM",
+        "name": "DB Regio Bus Mitte"
+    },
+    {
+        "code": "rbpDRM",
+        "name": "DB Regio Bus Mitte"
+    },
+    {
+        "code": "800647",
+        "name": "DB Regio BW, Freiburg, Netz 13 (Schwarzwaldbahn)"
+    },
+    {
+        "code": "800631",
+        "name": "DB Regio BW, Freiburg, Netz 16c (Hochrhein)"
+    },
+    {
+        "code": "8006D6",
+        "name": "DB Regio BW, Freiburg, Netz 3b (Gäu- Murrbahn)"
+    },
+    {
+        "code": "8006C5",
+        "name": "DB Regio BW, Freiburg, Netz 4 Los 1 (Rheintal)"
+    },
+    {
+        "code": "8006C4",
+        "name": "DB Regio BW, Freiburg, Netz 4 Los 2 ( Rheintal)"
+    },
+    {
+        "code": "8006C6",
+        "name": "DB Regio BW, Freiburg, Netz 9a (Breisgau-S-Bahn)"
+    },
+    {
+        "code": "8006D8",
+        "name": "DB Regio BW, Freiburg, ÜV Los 15a (Frankreichverkehre)"
+    },
+    {
+        "code": "80S631",
+        "name": "DB Regio BW, Freiburg, ÜV 15a (Frankreichverkehre)"
+    },
+    {
+        "code": "800654",
+        "name": "DB Regio BW, Netz 54 (Regionalbahn Bodensee-Oberschwaben)"
+    },
+    {
+        "code": "8006SH",
+        "name": "DB Regio BW, Südbaden (Netz 19 Schaffhausen)"
+    },
+    {
+        "code": "8006RA",
+        "name": "DB Regio BW, Ulm, Eigenwirtschaftlich"
+    },
+    {
+        "code": "8006D3",
+        "name": "DB Regio BW, Ulm, Ermstal Sonderverkehr"
+    },
+    {
+        "code": "8006000",
+        "name": "DB Regio BW, Ulm, Netz 16b (Bodenseegürtelbahn)"
+    },
+    {
+        "code": "800632",
+        "name": "DB Regio BW, Ulm, Netz 17 (Nordschwarzwald)"
+    },
+    {
+        "code": "8006D2",
+        "name": "DB Regio BW, Ulm, Netz 18 (Ermstal/Ammertal)"
+    },
+    {
+        "code": "800694",
+        "name": "DB Regio BW, Ulm, Netz 2 (Südbahn)"
+    },
+    {
+        "code": "800693",
+        "name": "DB Regio BW, Ulm, Netz 5 (Donau-Ostalb)"
+    },
+    {
+        "code": "800659",
+        "name": "DB Regio BW, Ulm, Netz 59 (Wendlingen-Ulm)"
+    },
+    {
+        "code": "800622",
+        "name": "DB Regio BW, Ulm, Netz16a (Aulendorfer Kreuz)"
+    },
+    {
+        "code": "8006D1",
+        "name": "DB Regio BW, Ulm, Sonderverkehr Ammertal"
+    },
+    {
+        "code": "8006C8",
+        "name": "DB Regio BW, ÜV Los 13"
+    },
+    {
+        "code": "8006C9",
+        "name": "DB Regio BW, ÜV Los 14"
+    },
+    {
+        "code": "8006C7",
+        "name": "DB Regio BW, ÜV Los 4"
+    },
+    {
+        "code": "800619",
+        "name": "DB Regio BW, Württemberg"
+    },
+    {
+        "code": "8006B7",
+        "name": "DB Regio BW, Württemberg (ÜV Los 1)"
+    },
+    {
+        "code": "8006B8",
+        "name": "DB Regio BW, Württemberg (ÜV Los 2)"
+    },
+    {
+        "code": "8006B9",
+        "name": "DB Regio BW, Württemberg (ÜV Los 3)"
+    },
+    {
+        "code": "8006C1",
+        "name": "DB Regio BW, Württemberg (ÜV Los 5)"
+    },
+    {
+        "code": "8006C2",
+        "name": "DB Regio BW, Württemberg (ÜV Los 6)"
+    },
+    {
+        "code": "8006C3",
+        "name": "DB Regio BW, Württemberg (ÜV Los 7)"
+    },
+    {
+        "code": "8007D4",
+        "name": "DB Regio BY, Allgäu (D-Netz 1)"
+    },
+    {
+        "code": "8007D5",
+        "name": "DB Regio BY, Allgäu (D-Netz 2)"
+    },
+    {
+        "code": "800742",
+        "name": "DB Regio BY, Allgäu-Schwaben (üTN)"
+    },
+    {
+        "code": "800768",
+        "name": "DB Regio BY, Augsburg (D-Netz 1)"
+    },
+    {
+        "code": "800734",
+        "name": "DB Regio BY, Augsburg (E-Netz)"
+    },
+    {
+        "code": "800755",
+        "name": "DB Regio BY, Franken (E-Netz)"
+    },
+    {
+        "code": "800733",
+        "name": "DB Regio BY, Franken (üTN)"
+    },
+    {
+        "code": "800772",
+        "name": "DB Regio BY, Main-Spessart-Express"
+    },
+    {
+        "code": "800765",
+        "name": "DB Regio BY, München-Nürnberg (ABS/NBS)"
+    },
+    {
+        "code": "800767",
+        "name": "DB Regio BY, München-Passau"
+    },
+    {
+        "code": "800759",
+        "name": "DB Regio BY, Nordbayern (NeiTech)"
+    },
+    {
+        "code": "800720",
+        "name": "DB Regio BY, Nürnberg (D-Netz)"
+    },
+    {
+        "code": "800746",
+        "name": "DB Regio BY, Oberbayern (üTN)"
+    },
+    {
+        "code": "800785",
+        "name": "DB Regio BY, RSO III"
+    },
+    {
+        "code": "800721",
+        "name": "DB Regio BY, S-Bahn Nürnberg"
+    },
+    {
+        "code": "8007SV",
+        "name": "DB Regio BY, SEV"
+    },
+    {
+        "code": "8007H3",
+        "name": "DB Regio BY, TN Expressverkehr Ostbayern"
+    },
+    {
+        "code": "8007H1",
+        "name": "DB Regio BY, TN ÜFEX"
+    },
+    {
+        "code": "8007DU",
+        "name": "DB Regio BY, Ulm (D-Netz 1)"
+    },
+    {
+        "code": "8007H2",
+        "name": "DB Regio BY, V4 (München - Buchloe)"
+    },
+    {
+        "code": "800790",
+        "name": "DB Regio BY, Werdenfels"
+    },
+    {
+        "code": "800714",
+        "name": "DB Regio BY, Würzburg (E-Netz)"
+    },
+    {
+        "code": "8015FR",
+        "name": "DB Regio MI, Auslandsverkehre SNCF"
+    },
+    {
+        "code": "8005A4",
+        "name": "DB Regio MI, Dreieichbahn"
+    },
+    {
+        "code": "800571",
+        "name": "DB Regio MI, Karlsruher Netz 7b Los 1"
+    },
+    {
+        "code": "800572",
+        "name": "DB Regio MI, Karlsruher Netz 7b Los 2"
+    },
+    {
+        "code": "8005KG",
+        "name": "DB Regio MI, Kinzigtalbahn"
+    },
+    {
+        "code": "801526",
+        "name": "DB Regio MI, Lahn-Eifel-Bahn"
+    },
+    {
+        "code": "800574",
+        "name": "DB Regio MI, Main-Neckar/Ried"
+    },
+    {
+        "code": "8005MW",
+        "name": "DB Regio MI, Main-Weser-Bahn"
+    },
+    {
+        "code": "800535",
+        "name": "DB Regio MI, Mittelhessennetz"
+    },
+    {
+        "code": "801512",
+        "name": "DB Regio MI, Mosel (RB)"
+    },
+    {
+        "code": "8015A1",
+        "name": "DB Regio MI, Mosel-Saar-Pfalz"
+    },
+    {
+        "code": "8005ND",
+        "name": "DB Regio MI, Niddertalbahn"
+    },
+    {
+        "code": "8005L2",
+        "name": "DB Regio MI, Pfalznetz Los 2"
+    },
+    {
+        "code": "801566",
+        "name": "DB Regio MI, Pfalznetze"
+    },
+    {
+        "code": "8015RR",
+        "name": "DB Regio MI, Rechter Rhein (VV)"
+    },
+    {
+        "code": "801599",
+        "name": "DB Regio MI, Regio SW - Sonderverkehre"
+    },
+    {
+        "code": "801591",
+        "name": "DB Regio MI, RE6 u RB55"
+    },
+    {
+        "code": "800515",
+        "name": "DB Regio MI, Rhein-Main"
+    },
+    {
+        "code": "801518",
+        "name": "DB Regio MI, RheinNeckar"
+    },
+    {
+        "code": "8015RP",
+        "name": "DB Regio MI, RLP (Übergangsv)"
+    },
+    {
+        "code": "801513",
+        "name": "DB Regio MI, Saarland (Altvertrag)"
+    },
+    {
+        "code": "801539",
+        "name": "DB Regio MI, S-Bahn RheinNeckar"
+    },
+    {
+        "code": "8005SV",
+        "name": "DB Regio MI, SEV"
+    },
+    {
+        "code": "800536",
+        "name": "DB Regio MI, Südhessennetz"
+    },
+    {
+        "code": "8015A6",
+        "name": "DB Regio MI, Südwest (Dieselnetz)"
+    },
+    {
+        "code": "801540",
+        "name": "DB Regio MI, SÜWEX"
+    },
+    {
+        "code": "800640",
+        "name": "DB Regio MI, SÜWEX"
+    },
+    {
+        "code": "800553",
+        "name": "DB Regio MI, Taunusstrecke"
+    },
+    {
+        "code": "800520",
+        "name": "DB Regio MI, Übergangsvertrag Pfalz"
+    },
+    {
+        "code": "8015H8",
+        "name": "DB Regio MI, V3 (Bergstraße)"
+    },
+    {
+        "code": "8015H9",
+        "name": "DB Regio MI, Wittl-Trier-West-LuxRB83"
+    },
+    {
+        "code": "800277",
+        "name": "DB Regio N, Braunschweig"
+    },
+    {
+        "code": "800204",
+        "name": "DB Regio N, Bremen"
+    },
+    {
+        "code": "8002A3",
+        "name": "DB Regio N, DINSO 1"
+    },
+    {
+        "code": "80000000000000001329282837828401067222882140959485311881024519962184312549010840106059610295412557005988976328704767594550384311942234693585439411989734684216101840993603637549717744974146260849335061184512",
+        "name": "DB Regio N, EVB"
+    },
+    {
+        "code": "8002B5",
+        "name": "DB Regio N, Kiel (Netz West)"
+    },
+    {
+        "code": "800295",
+        "name": "DB Regio N, RE Kreuz Bremen"
+    },
+    {
+        "code": "800244",
+        "name": "DB Regio N, S-Bahn Hannover"
+    },
+    {
+        "code": "800201",
+        "name": "DB Regio N, Schleswig-Holstein (Netz Mitte)"
+    },
+    {
+        "code": "800271",
+        "name": "DB Regio N, Schleswig-Holstein (Netz Nord)"
+    },
+    {
+        "code": "800279",
+        "name": "DB Regio N, Schleswig-Holstein (Netz Ost)"
+    },
+    {
+        "code": "800292",
+        "name": "DB Regio N, VB Kiel - Netz E-Ost"
+    },
+    {
+        "code": "800293",
+        "name": "DB Regio N, VB Kiel - Netz RB81"
+    },
+    {
+        "code": "800262",
+        "name": "DB Regio N, V1 RE62 Regio"
+    },
+    {
+        "code": "800163",
+        "name": "DB Regio NO, Barth II"
+    },
+    {
+        "code": "800151",
+        "name": "DB Regio NO, Berlin-Stettin"
+    },
+    {
+        "code": "800157",
+        "name": "DB Regio NO, Cottbus - Leipzig"
+    },
+    {
+        "code": "800159",
+        "name": "DB Regio NO, Elbe-Elster"
+    },
+    {
+        "code": "800165",
+        "name": "DB Regio NO, Elbe-Spree"
+    },
+    {
+        "code": "800162",
+        "name": "DB Regio NO, Kreuzfahrer"
+    },
+    {
+        "code": "800166",
+        "name": "DB Regio NO, Lausitz"
+    },
+    {
+        "code": "800158",
+        "name": "DB Regio NO, Nord-Süd"
+    },
+    {
+        "code": "800161",
+        "name": "DB Regio NO, Nordwestbrandenburg"
+    },
+    {
+        "code": "800155",
+        "name": "DB Regio NO, Ostseeküste"
+    },
+    {
+        "code": "800160",
+        "name": "DB Regio NO, Ost-West"
+    },
+    {
+        "code": "800164",
+        "name": "DB Regio NO, Regio Direkt"
+    },
+    {
+        "code": "800154",
+        "name": "DB Regio NO, Stadtbahn 4"
+    },
+    {
+        "code": "800152",
+        "name": "DB Regio NO, übrige Netze"
+    },
+    {
+        "code": "800153",
+        "name": "DB Regio NO, Usedom"
+    },
+    {
+        "code": "800156",
+        "name": "DB Regio NO, Warnow"
+    },
+    {
+        "code": "8003B2",
+        "name": "Unkown, most likely some DB Regio"
+    },
+    {
+        "code": "8003RA",
+        "name": "Unkown, most likely some DB Regio"
+    },
+    {
+        "code": "8004OB",
+        "name": "Unkown, most likely some DB Regio"
+    },
+    {
+        "code": "8006E3",
+        "name": "Unkown, most likely some DB Regio"
+    },
+    {
+        "code": "80SSP",
+        "name": "Unkown, most likely some DB Regio"
+    },
+    {
+        "code": "80TRI",
+        "name": "Unkown, most likely some DB Regio"
+    },
+    {
+        "code": "800310",
+        "name": "DB Regio NW, EN (Altvertrag)"
+    },
+    {
+        "code": "8003A5",
+        "name": "DB Regio NW, EN euregiobahn"
+    },
+    {
+        "code": "800349",
+        "name": "DB Regio NW, EN Haardachse"
+    },
+    {
+        "code": "8003G1",
+        "name": "DB Regio NW, Erftbahn (RB 38Süd)"
+    },
+    {
+        "code": "8003A",
+        "name": "DB Regio NW, KR (Altvertrag RE/RB)"
+    },
+    {
+        "code": "8003S",
+        "name": "DB Regio NW, KR (Altvertrag S-Bahn)"
+    },
+    {
+        "code": "800352",
+        "name": "DB Regio NW, KR Köln (Dieselnetz)"
+    },
+    {
+        "code": "800338",
+        "name": "DB Regio NW, KR Rhein-Sieg-Express"
+    },
+    {
+        "code": "800333",
+        "name": "DB Regio NW, RB 33"
+    },
+    {
+        "code": "800311",
+        "name": "DB Regio NW, RE 11"
+    },
+    {
+        "code": "800304",
+        "name": "DB Regio NW, RE 4"
+    },
+    {
+        "code": "800305",
+        "name": "DB Regio NW, RE 5"
+    },
+    {
+        "code": "800306",
+        "name": "DB Regio NW, RE 6"
+    },
+    {
+        "code": "800301",
+        "name": "DB Regio NW, RE-Netz NRW (Nettoverträge RE 1)"
+    },
+    {
+        "code": "800354",
+        "name": "DB Regio NW, RR (S5/S8)"
+    },
+    {
+        "code": "800337",
+        "name": "DB Regio NW, S-Bahn Rhein-Ruhr"
+    },
+    {
+        "code": "8003RL",
+        "name": "DB Regio NW, Teilnetz Rheinland Altvertrag"
+    },
+    {
+        "code": "8003L2",
+        "name": "DB Regio NW, Teilnetz Ruhr-Sieg-Netz"
+    },
+    {
+        "code": "8003L1",
+        "name": "DB Regio NW, Teilnetz S-Bahn Rhein-Ruhr"
+    },
+    {
+        "code": "8003H5",
+        "name": "DB Regio NW, TN Interim RB27"
+    },
+    {
+        "code": "8003G2",
+        "name": "DB Regio NW, TN RE 8"
+    },
+    {
+        "code": "800348",
+        "name": "DB Regio NW, WF Sauerlandnetz (Los 2)"
+    },
+    {
+        "code": "800351",
+        "name": "DB Regio NW, WR Westl. Münsterland (RB51)"
+    },
+    {
+        "code": "800363",
+        "name": "DB Regio NW, WR Westl. Münsterland (RB63/RB64)"
+    },
+    {
+        "code": "800430",
+        "name": "DB Regio RNV, Erzgebirgsbahn"
+    },
+    {
+        "code": "801382",
+        "name": "DB Regio RNV, Gäubodenbahn"
+    },
+    {
+        "code": "800523",
+        "name": "DB Regio RNV, Kurhessenbahn"
+    },
+    {
+        "code": "8013D",
+        "name": "DB Regio RNV, Südostbayernbahn (D-Traktion)"
+    },
+    {
+        "code": "8013E",
+        "name": "DB Regio RNV, Südostbayernbahn (E-Traktion)"
+    },
+    {
+        "code": "8013S",
+        "name": "DB Regio RNV, Südostbayernbahn (Sonderverkehr)"
+    },
+    {
+        "code": "8006A7",
+        "name": "DB Regio RNV, WFB (Kahlgrundbahn)"
+    },
+    {
+        "code": "800603",
+        "name": "DB Regio RNV, WFB (Netz 11)"
+    },
+    {
+        "code": "801327",
+        "name": "DB Regio RNV, WFB (Netz 11)"
+    },
+    {
+        "code": "80S618",
+        "name": "DB Regio RNV, WFB (SV)"
+    },
+    {
+        "code": "80S603",
+        "name": "DB Regio RNV, WFB (SV + AdHoc BaWü)"
+    },
+    {
+        "code": "800618",
+        "name": "DB Regio RNV, WFB (ÜV Los 18)"
+    },
+    {
+        "code": "08",
+        "name": "DB Regio, S-Bahn Berlin"
+    },
+    {
+        "code": "80002",
+        "name": "DB Regio, S-Bahn Berlin (Dubi2)"
+    },
+    {
+        "code": "080001",
+        "name": "DB Regio, S-Bahn Berlin (SEV)"
+    },
+    {
+        "code": "0S",
+        "name": "DB Regio, S-Bahn Hamburg"
+    },
+    {
+        "code": "0S0001",
+        "name": "DB Regio, S-Bahn Hamburg (Dubi)"
+    },
+    {
+        "code": "0S0002",
+        "name": "DB Regio, S-Bahn Hamburg (Dubi2)"
+    },
+    {
+        "code": "8007M",
+        "name": "DB Regio, S-Bahn München"
+    },
+    {
+        "code": "800725",
+        "name": "DB Regio, S-Bahn München (M7401)"
+    },
+    {
+        "code": "800528",
+        "name": "DB Regio, S-Bahn Rhein-Main"
+    },
+    {
+        "code": "800643",
+        "name": "DB Regio, S-Bahn Stuttgart"
+    },
+    {
+        "code": "800462",
+        "name": "DB Regio SO, Altmark-Börde-Anhalt"
+    },
+    {
+        "code": "04DEKT",
+        "name": "DB Regio SO, DEKT 2017"
+    },
+    {
+        "code": "800445",
+        "name": "DB Regio SO, Elbe-Saale (Burgenlandbahn)"
+    },
+    {
+        "code": "800487",
+        "name": "DB Regio SO, Nordthüringen (Dieselnetz)"
+    },
+    {
+        "code": "800489",
+        "name": "DB Regio SO, Sachsen-Anhalt Nord (E-Netz)"
+    },
+    {
+        "code": "800456",
+        "name": "DB Regio SO, Saxonia"
+    },
+    {
+        "code": "800469",
+        "name": "DB Regio SO, S-Bahn Dresden"
+    },
+    {
+        "code": "800486",
+        "name": "DB Regio SO, S-Bahn Mitteldeutschland (MDSB I)"
+    },
+    {
+        "code": "8004A9",
+        "name": "DB Regio SO, S-Bahn Mitteldeutschland (MDSB II)"
+    },
+    {
+        "code": "800417",
+        "name": "DB Regio SO, Südostsachsen"
+    },
+    {
+        "code": "800416",
+        "name": "DB Regio SO, Thüringen"
+    },
+    {
+        "code": "8004NT",
+        "name": "DB Regio SO, Thüringen (Neitech-Netz)"
+    },
+    {
+        "code": "800413",
+        "name": "DB Regio SO, V2 (RB 113)"
+    },
+    {
+        "code": "8004L1",
+        "name": "DB Regio SO, V2 VVO Dieselnetz"
+    },
+    {
+        "code": "800478",
+        "name": "DB Regio SO, V3 (Halle-Jena)"
+    },
+    {
+        "code": "G7",
+        "name": "DBK Historische Bahn e.V."
+    },
+    {
+        "code": "80TRI",
+        "name": "DB/SBB/TI"
+    },
+    {
+        "code": "KH",
+        "name": "DDSG-Donaureisen"
+    },
+    {
+        "code": "D1",
+        "name": "Delmenhorst-Harpstedter E-Freunde"
+    },
+    {
+        "code": "MUDHEF",
+        "name": "Delmenhorst-Harpstedter Eisenbahnfreunde e.V"
+    },
+    {
+        "code": "AL",
+        "name": "Dessau-Wörlitzer Eisenbahn"
+    },
+    {
+        "code": "AL",
+        "name": "Dessau-Wörlitzer Eisenbahn"
+    },
+    {
+        "code": "DE",
+        "name": "Deutsche RegionalEisenbahn"
+    },
+    {
+        "code": "UT",
+        "name": "Deutsche Touring GmbH"
+    },
+    {
+        "code": "FH",
+        "name": "DFO Vogelfluglinien Puttgarden - Rodby"
+    },
+    {
+        "code": "FQ",
+        "name": "DFO Warnemünde - Gedser"
+    },
+    {
+        "code": "LBBUS",
+        "name": "Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "857DIB",
+        "name": "DistriBus"
+    },
+    {
+        "code": "ak_DRN",
+        "name": "Dithmarschenbus (DB Regio Bus Nord GmbH)' U 'www.dithmarschenbus.de"
+    },
+    {
+        "code": "859999",
+        "name": "Diverse INFO"
+    },
+    {
+        "code": "850164",
+        "name": "Dolderbahn Betriebs AG"
+    },
+    {
+        "code": "DD",
+        "name": "Döllnitzbahn"
+    },
+    {
+        "code": "OE",
+        "name": "Döllnitzbahn"
+    },
+    {
+        "code": "nasDBG",
+        "name": "Döllnitzbahn"
+    },
+    {
+        "code": "850767",
+        "name": "Domo Swiss Express AG"
+    },
+    {
+        "code": "KV",
+        "name": "Donau-Schiffahrt Wurm u. Koeck"
+    },
+    {
+        "code": "540001",
+        "name": "Dopravní podnik hl. m. Prahy"
+    },
+    {
+        "code": "850119",
+        "name": "Drahtseilbahn Marzili-Bundesterrasse (Bern)"
+    },
+    {
+        "code": "861194",
+        "name": "DSB Øresund (SEV)"
+    },
+    {
+        "code": "860022",
+        "name": "DSB S-tog"
+    },
+    {
+        "code": "861022",
+        "name": "DSB S-tog"
+    },
+    {
+        "code": "dsw",
+        "name": "dsw"
+    },
+    {
+        "code": "32",
+        "name": "Duong sat Viet Nam (Vietnam Railways)"
+    },
+    {
+        "code": "70EM",
+        "name": "East Midland"
+    },
+    {
+        "code": "70EM-X",
+        "name": "East Midland"
+    },
+    {
+        "code": "70EM-J",
+        "name": "East Midland"
+    },
+    {
+        "code": "70EM-F",
+        "name": "East Midland"
+    },
+    {
+        "code": "70EM-N",
+        "name": "East Midland"
+    },
+    {
+        "code": "70EM-Y",
+        "name": "East Midland"
+    },
+    {
+        "code": "70EM-S",
+        "name": "East Midland"
+    },
+    {
+        "code": "70EM-C",
+        "name": "East Midland"
+    },
+    {
+        "code": "70EM-G",
+        "name": "East Midland (G)"
+    },
+    {
+        "code": "70EM-L",
+        "name": "East Midland (L)"
+    },
+    {
+        "code": "70EM-M",
+        "name": "East Midland (M)"
+    },
+    {
+        "code": "70EM-P",
+        "name": "East Midland (P)"
+    },
+    {
+        "code": "70EM-Q",
+        "name": "East Midland (Q)"
+    },
+    {
+        "code": "70EM-V",
+        "name": "East Midland (V)"
+    },
+    {
+        "code": "70EM-W",
+        "name": "East Midland (W)"
+    },
+    {
+        "code": "70EM-Z",
+        "name": "East Midland (Z)"
+    },
+    {
+        "code": "E5",
+        "name": "EBL GmbH EisenbahnBetriebsLeistungen"
+    },
+    {
+        "code": "B1EDZ",
+        "name": "Edzards-Reisen"
+    },
+    {
+        "code": "D3IG",
+        "name": "Eifel-Bördebahn"
+    },
+    {
+        "code": "KL",
+        "name": "Einbeck-Salzderhelden Mitte"
+    },
+    {
+        "code": "56",
+        "name": "Eisenbahn der Slowakischen Republik"
+    },
+    {
+        "code": "TB",
+        "name": "Eisenbahn Technik Betrieb GmbH & Co. KG' U 'www.etb-evu-gmbh.de"
+    },
+    {
+        "code": "O7",
+        "name": "Eisenbahn-Betriebsgesellschaft Ochsenhausen GmbH"
+    },
+    {
+        "code": "T5",
+        "name": "Eisenbahnfreunde Treysa e. V.' U 'www.eftreysa.de"
+    },
+    {
+        "code": "Z7",
+        "name": "Eisenbahnfreunde Zollernbahn e. V."
+    },
+    {
+        "code": "853162",
+        "name": "Elektrizitätswerk Bezirk Schwyz"
+    },
+    {
+        "code": "857059",
+        "name": "Elektrobus Zermatt"
+    },
+    {
+        "code": "850708",
+        "name": "Elektrobus Zermatt"
+    },
+    {
+        "code": "70XR-S",
+        "name": "Elizabeth line"
+    },
+    {
+        "code": "70XR-F",
+        "name": "Elizabeth line"
+    },
+    {
+        "code": "70XR",
+        "name": "Elizabeth line"
+    },
+    {
+        "code": "70XR-K",
+        "name": "Elizabeth line"
+    },
+    {
+        "code": "70XR-G",
+        "name": "Elizabeth line"
+    },
+    {
+        "code": "70XR-C",
+        "name": "Elizabeth line (C)"
+    },
+    {
+        "code": "70XR-J",
+        "name": "Elizabeth line (J)"
+    },
+    {
+        "code": "70XR-L",
+        "name": "Elizabeth line (L)"
+    },
+    {
+        "code": "70XR-M",
+        "name": "Elizabeth line (M)"
+    },
+    {
+        "code": "70XR-N",
+        "name": "Elizabeth line (N)"
+    },
+    {
+        "code": "70XR-P",
+        "name": "Elizabeth line (P)"
+    },
+    {
+        "code": "70XR-Q",
+        "name": "Elizabeth line (Q)"
+    },
+    {
+        "code": "70XR-V",
+        "name": "Elizabeth line (V)"
+    },
+    {
+        "code": "70XR-X",
+        "name": "Elizabeth line (X)"
+    },
+    {
+        "code": "850614",
+        "name": "Elsigenalpbahnen AG Frutigen, Luftseilbahn und Skilifte"
+    },
+    {
+        "code": "SA",
+        "name": "Emden Aussenhafen - Borkum"
+    },
+    {
+        "code": "850203",
+        "name": "Engelberg-Brunni"
+    },
+    {
+        "code": "857058",
+        "name": "Engelberger Auto-Betriebe"
+    },
+    {
+        "code": "850114",
+        "name": "Engelberg-Trübsee-Titlis"
+    },
+    {
+        "code": "EB",
+        "name": "Erfurter Bahn GmbH (RB)"
+    },
+    {
+        "code": "EX",
+        "name": "Erfurter Bahn GmbH (RE)"
+    },
+    {
+        "code": "X2",
+        "name": "erixx - Der Harzsprinter"
+    },
+    {
+        "code": "X1",
+        "name": "erixx Holstein GmbH"
+    },
+    {
+        "code": "850264",
+        "name": "Erlenbach-Stockhorn"
+    },
+    {
+        "code": "EA",
+        "name": "Ermstal AG"
+    },
+    {
+        "code": "853185",
+        "name": "Ernst Mändli AG Nohl"
+    },
+    {
+        "code": "KN",
+        "name": "Erste Donau-Dampfschiffahrtsges."
+    },
+    {
+        "code": "SE",
+        "name": "Esens - Bensersiel - Langeoog"
+    },
+    {
+        "code": "SF",
+        "name": "Esens -Neuharlingersiel- Spiekeroog"
+    },
+    {
+        "code": "26",
+        "name": "Estnische Eisenbahn"
+    },
+    {
+        "code": "R2",
+        "name": "eurobahn"
+    },
+    {
+        "code": "L2",
+        "name": "eurobahn"
+    },
+    {
+        "code": "R2RB",
+        "name": "eurobahn (RB)"
+    },
+    {
+        "code": "R2RE",
+        "name": "eurobahn (RE)"
+    },
+    {
+        "code": "3888",
+        "name": "European Sleeper"
+    },
+    {
+        "code": "5188",
+        "name": "European Sleeper"
+    },
+    {
+        "code": "3018",
+        "name": "Eurostar (ex. Thalys)"
+    },
+    {
+        "code": "19",
+        "name": "Eurostar (Kanaltunnelzug)"
+    },
+    {
+        "code": "9E",
+        "name": "Eurostar (Kanaltunnelzug)"
+    },
+    {
+        "code": "T6",
+        "name": "EuroTHURBO GmbH"
+    },
+    {
+        "code": "5187",
+        "name": "Euskotrenbideak-Ferrocarrilles Vascos"
+    },
+    {
+        "code": "E0",
+        "name": "EVB ELBE-WESER GmbH"
+    },
+    {
+        "code": "857001",
+        "name": "Events / Manifestations / Eventi"
+    },
+    {
+        "code": "857EVA",
+        "name": "Evian"
+    },
+    {
+        "code": "853160",
+        "name": "EWZ Bergeller Kraftwerke"
+    },
+    {
+        "code": "853190",
+        "name": "Fähre Beckenried-Gersau"
+    },
+    {
+        "code": "850196",
+        "name": "Fähre Horgen-Meilen"
+    },
+    {
+        "code": "KE",
+        "name": "Fahrgast-Schifffahrt Celle"
+    },
+    {
+        "code": "860602",
+        "name": "Færgefarten Orø-Holbæk"
+    },
+    {
+        "code": "fds",
+        "name": "fds"
+    },
+    {
+        "code": "5220",
+        "name": "Ferrocarils de la Generalitat de Catalunya"
+    },
+    {
+        "code": "850129",
+        "name": "Ferrovia Monte Generoso"
+    },
+    {
+        "code": "850049",
+        "name": "Ferrovie Autolinee Regionali Ticinesi"
+    },
+    {
+        "code": "83FUC",
+        "name": "Ferrovie Udine-Cividale"
+    },
+    {
+        "code": "850269",
+        "name": "Fiesch-Eggishorn"
+    },
+    {
+        "code": "ZZ",
+        "name": "fiktives Unternehmen"
+    },
+    {
+        "code": "100001",
+        "name": "Finnische Staatsbahnen"
+    },
+    {
+        "code": "10",
+        "name": "Finnische Staatsbahnen"
+    },
+    {
+        "code": "FK",
+        "name": "Finnjet Luebeck-Travemuende - Helsinki"
+    },
+    {
+        "code": "F0",
+        "name": "Flensburg-Express"
+    },
+    {
+        "code": "FLXN10",
+        "name": "FlixTrain (FLXN10)"
+    },
+    {
+        "code": "FLXN35",
+        "name": "FlixTrain (FLXN35)"
+    },
+    {
+        "code": "FLX05",
+        "name": "FlixTrain (FLX05)"
+    },
+    {
+        "code": "FLX10",
+        "name": "FlixTrain (FLX10)"
+    },
+    {
+        "code": "FLX11",
+        "name": "FlixTrain (FLX11)"
+    },
+    {
+        "code": "FLX15",
+        "name": "FlixTrain (FLX15)"
+    },
+    {
+        "code": "HK",
+        "name": "FlixTrain (FLX20)"
+    },
+    {
+        "code": "FLX20",
+        "name": "FlixTrain (FLX20)"
+    },
+    {
+        "code": "FLX25",
+        "name": "FlixTrain (FLX25)"
+    },
+    {
+        "code": "FLX30",
+        "name": "FlixTrain (FLX30)"
+    },
+    {
+        "code": "FLX35",
+        "name": "FlixTrain (FLX35)"
+    },
+    {
+        "code": "FLX40",
+        "name": "FlixTrain (FLX40)"
+    },
+    {
+        "code": "FLX45",
+        "name": "FlixTrain (FLX45)"
+    },
+    {
+        "code": "LC",
+        "name": "FlixTrain (LC)"
+    },
+    {
+        "code": "87FLUO",
+        "name": "FLUO"
+    },
+    {
+        "code": "X046",
+        "name": "Flygbussarna Airport Coaches"
+    },
+    {
+        "code": "850046",
+        "name": "Forchbahn"
+    },
+    {
+        "code": "M9",
+        "name": "Förderverein Mainschleifenbahn e.V."
+    },
+    {
+        "code": "857049",
+        "name": "Förderverein Region Gantrisch"
+    },
+    {
+        "code": "KF",
+        "name": "FPS - Fränkische Personenschiffahrt"
+    },
+    {
+        "code": "C9",
+        "name": "Fränkische Museums-Eisenbahn' U 'www.fraenkische-museumseisenbahn.de"
+    },
+    {
+        "code": "853194",
+        "name": "Franz Weiss Sarnen (Sarnersee)"
+    },
+    {
+        "code": "87",
+        "name": "Französische Eisenbahn"
+    },
+    {
+        "code": "850051",
+        "name": "Frauenfeld-Wil"
+    },
+    {
+        "code": "ED",
+        "name": "Freiberger Eisenbahngesellschaft"
+    },
+    {
+        "code": "V0",
+        "name": "Freunde des Schienenverk. Flensburg"
+    },
+    {
+        "code": "rbgFMO",
+        "name": "Friedrich Müller Omnibusunternehmen GmbH"
+    },
+    {
+        "code": "vsh030",
+        "name": "Friedrich Müller Omnibusunternehmen GmbH"
+    },
+    {
+        "code": "SV",
+        "name": "Friedrichshafen - Romanshorn"
+    },
+    {
+        "code": "51FPKL",
+        "name": "Fundacja Polskich Kolei Waskotorowych"
+    },
+    {
+        "code": "850101",
+        "name": "FUNIC (be)"
+    },
+    {
+        "code": "850103",
+        "name": "FUNIC (bm)"
+    },
+    {
+        "code": "857055",
+        "name": "Funicar Kursbetriebe AG Biel"
+    },
+    {
+        "code": "850166",
+        "name": "Funiculaire Neuchâtel-Université - Neuchâtel-Gare"
+    },
+    {
+        "code": "850143",
+        "name": "Funiculaire Saint-Imier-Mont-Soleil SA"
+    },
+    {
+        "code": "850258",
+        "name": "Funiculaire St-Luc-Chandolin"
+    },
+    {
+        "code": "853123",
+        "name": "Funiva San Carlo-Robiei"
+    },
+    {
+        "code": "853125",
+        "name": "Funivia Monte Lema SA"
+    },
+    {
+        "code": "850210",
+        "name": "Funivia Monte Lema SA"
+    },
+    {
+        "code": "853120",
+        "name": "Funivia Selma-Landarenca"
+    },
+    {
+        "code": "850263",
+        "name": "Fürgangen-Bellwald"
+    },
+    {
+        "code": "850244",
+        "name": "Gampel-Jeizinen"
+    },
+    {
+        "code": "gap",
+        "name": "Garmisch-Partenkirchen"
+    },
+    {
+        "code": "70GX",
+        "name": "Gatwick Express"
+    },
+    {
+        "code": "70GX-W",
+        "name": "Gatwick Express Service"
+    },
+    {
+        "code": "70GX-X",
+        "name": "Gatwick Express Service"
+    },
+    {
+        "code": "70GX-F",
+        "name": "Gatwick Express Service"
+    },
+    {
+        "code": "70GX-G",
+        "name": "Gatwick Express Service"
+    },
+    {
+        "code": "70GX-N",
+        "name": "Gatwick Express Service"
+    },
+    {
+        "code": "70GX-A",
+        "name": "Gatwick Express Service"
+    },
+    {
+        "code": "70GX-L",
+        "name": "Gatwick Express Service"
+    },
+    {
+        "code": "70GX-C",
+        "name": "Gatwick Express Service (C)"
+    },
+    {
+        "code": "70GX-J",
+        "name": "Gatwick Express Service (J)"
+    },
+    {
+        "code": "70GX-M",
+        "name": "Gatwick Express Service (M)"
+    },
+    {
+        "code": "70GX-P",
+        "name": "Gatwick Express Service (P)"
+    },
+    {
+        "code": "70GX-Y",
+        "name": "Gatwick Express Service (Y)"
+    },
+    {
+        "code": "FP",
+        "name": "Gelting - Faborg Ostsee"
+    },
+    {
+        "code": "840022",
+        "name": "Gemeente Vervoer Bedrijf"
+    },
+    {
+        "code": "859028",
+        "name": "Gemeinde Celerina/Schlarigna"
+    },
+    {
+        "code": "853142",
+        "name": "Gemeinde Fanas"
+    },
+    {
+        "code": "857094",
+        "name": "Gemeinde Luzein"
+    },
+    {
+        "code": "857017",
+        "name": "Gemeinde St. Gallenkappel"
+    },
+    {
+        "code": "857052",
+        "name": "Gemeinde Sur"
+    },
+    {
+        "code": "853136",
+        "name": "Genossenschaft Luftseilbahn Morgenholz"
+    },
+    {
+        "code": "853085",
+        "name": "Genossenschaft Luftseilbahn Sulwald"
+    },
+    {
+        "code": "853101",
+        "name": "Genossenschaft Tschinglenbahn Elm"
+    },
+    {
+        "code": "3030",
+        "name": "Georg Verkehrsgesellschaft GmbH"
+    },
+    {
+        "code": "28",
+        "name": "Georgische Eisenbahn"
+    },
+    {
+        "code": "gev",
+        "name": "gev"
+    },
+    {
+        "code": "ge1",
+        "name": "ge1"
+    },
+    {
+        "code": "ge2",
+        "name": "ge2"
+    },
+    {
+        "code": "ge3",
+        "name": "ge3"
+    },
+    {
+        "code": "gfn",
+        "name": "gfn"
+    },
+    {
+        "code": "850120",
+        "name": "Giessbachbahn"
+    },
+    {
+        "code": "850293",
+        "name": "Glaris-Rinerhorn"
+    },
+    {
+        "code": "3733",
+        "name": "Go Ahead Norge"
+    },
+    {
+        "code": "860087",
+        "name": "GoCollective"
+    },
+    {
+        "code": "860088",
+        "name": "GoCollective Togbus"
+    },
+    {
+        "code": "goe",
+        "name": "goe"
+    },
+    {
+        "code": "850323",
+        "name": "Gondelbahn Kandersteg-Oeschinensee"
+    },
+    {
+        "code": "850121",
+        "name": "Gornergratbahn"
+    },
+    {
+        "code": "860550",
+        "name": "Gråhundbus"
+    },
+    {
+        "code": "70GC-N",
+        "name": "Grand Central"
+    },
+    {
+        "code": "70GC-Y",
+        "name": "Grand Central"
+    },
+    {
+        "code": "70GC",
+        "name": "Grand Central"
+    },
+    {
+        "code": "70GC-G",
+        "name": "Grand Central"
+    },
+    {
+        "code": "70GC-C",
+        "name": "Grand Central (C)"
+    },
+    {
+        "code": "70GC-F",
+        "name": "Grand Central (F)"
+    },
+    {
+        "code": "70GC-J",
+        "name": "Grand Central (J)"
+    },
+    {
+        "code": "70GC-K",
+        "name": "Grand Central (K)"
+    },
+    {
+        "code": "70AR-W",
+        "name": "Grand Southern Railway (Alliance Rail Holdings)"
+    },
+    {
+        "code": "810027",
+        "name": "Graz-Köflacher Bahn und Busbetrieb GmbH' U 'www.gkb.at"
+    },
+    {
+        "code": "OG",
+        "name": "Graz-Köflacher Eisenbahn"
+    },
+    {
+        "code": "70GN-W",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN-S",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN-J",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN-G",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN-N",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN-X",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN-Y",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN-L",
+        "name": "Great Northern"
+    },
+    {
+        "code": "70GN-A",
+        "name": "Great Northern (A)"
+    },
+    {
+        "code": "70GN-C",
+        "name": "Great Northern (C)"
+    },
+    {
+        "code": "70GN-F",
+        "name": "Great Northern (F)"
+    },
+    {
+        "code": "70GN-P",
+        "name": "Great Northern (P)"
+    },
+    {
+        "code": "70GN-Q",
+        "name": "Great Northern (Q)"
+    },
+    {
+        "code": "70GN-U",
+        "name": "Great Northern (U)"
+    },
+    {
+        "code": "70GN-V",
+        "name": "Great Northern (V)"
+    },
+    {
+        "code": "70GW-P",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW-Q",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW-V",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW-M",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW-F",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW-Y",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW-S",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW-C",
+        "name": "Great Western Railway"
+    },
+    {
+        "code": "70GW-A",
+        "name": "Great Western Railway (A)"
+    },
+    {
+        "code": "70GW-G",
+        "name": "Great Western Railway (G)"
+    },
+    {
+        "code": "70GW-J",
+        "name": "Great Western Railway (J)"
+    },
+    {
+        "code": "70GW-K",
+        "name": "Great Western Railway (K)"
+    },
+    {
+        "code": "70GW-L",
+        "name": "Great Western Railway (L)"
+    },
+    {
+        "code": "70GW-N",
+        "name": "Great Western Railway (N)"
+    },
+    {
+        "code": "70GW-W",
+        "name": "Great Western Railway (W)"
+    },
+    {
+        "code": "70GW-X",
+        "name": "Great Western Railway (X)"
+    },
+    {
+        "code": "70LE-N",
+        "name": "Greater Anglia"
+    },
+    {
+        "code": "70LE-L",
+        "name": "Greater Anglia"
+    },
+    {
+        "code": "70LE",
+        "name": "Greater Anglia"
+    },
+    {
+        "code": "70LE-F",
+        "name": "Greater Anglia"
+    },
+    {
+        "code": "70LE-G",
+        "name": "Greater Anglia"
+    },
+    {
+        "code": "70LE-Y",
+        "name": "Greater Anglia"
+    },
+    {
+        "code": "70LE-X",
+        "name": "Greater Anglia"
+    },
+    {
+        "code": "70LE-C",
+        "name": "Greater Anglia (C)"
+    },
+    {
+        "code": "70LE-J",
+        "name": "Greater Anglia (J)"
+    },
+    {
+        "code": "70LE-K",
+        "name": "Greater Anglia (K)"
+    },
+    {
+        "code": "70LE-P",
+        "name": "Greater Anglia (P)"
+    },
+    {
+        "code": "70LE-Q",
+        "name": "Greater Anglia (Q)"
+    },
+    {
+        "code": "70LE-S",
+        "name": "Greater Anglia (S)"
+    },
+    {
+        "code": "70LE-V",
+        "name": "Greater Anglia (V)"
+    },
+    {
+        "code": "70LE-W",
+        "name": "Greater Anglia (W)"
+    },
+    {
+        "code": "70LE-Z",
+        "name": "Greater Anglia (Z)"
+    },
+    {
+        "code": "850180",
+        "name": "Greifensee"
+    },
+    {
+        "code": "73",
+        "name": "Griechische Eisenbahnen"
+    },
+    {
+        "code": "850605",
+        "name": "Grindelwald Bus AG"
+    },
+    {
+        "code": "850312",
+        "name": "Grindelwald Grund-Männlichen"
+    },
+    {
+        "code": "850201",
+        "name": "Grindelwald-First"
+    },
+    {
+        "code": "850272",
+        "name": "Grindelwald-Pfingstegg"
+    },
+    {
+        "code": "850261",
+        "name": "Gstaad 3000 AG"
+    },
+    {
+        "code": "850122",
+        "name": "Gurtenbahn"
+    },
+    {
+        "code": "gvh",
+        "name": "gvh"
+    },
+    {
+        "code": "3288",
+        "name": "GW Train Regio"
+    },
+    {
+        "code": "810028",
+        "name": "GySEV (AT)"
+    },
+    {
+        "code": "550043",
+        "name": "GySEV (HU)"
+    },
+    {
+        "code": "KU",
+        "name": "H. Michels Mosel-Personen-Schifffahrt"
+    },
+    {
+        "code": "850181",
+        "name": "Hallwilersee"
+    },
+    {
+        "code": "SH",
+        "name": "(Hamburg-) Cuxhaven - Helgoland"
+    },
+    {
+        "code": "hvv",
+        "name": "Hamburger Hochbahn"
+    },
+    {
+        "code": "webHAB",
+        "name": "Hanekamp Busreisen GmbH"
+    },
+    {
+        "code": "PB",
+        "name": "Hanseatische Eisenbahn GmbH"
+    },
+    {
+        "code": "850123",
+        "name": "Harderbahn"
+    },
+    {
+        "code": "HL",
+        "name": "Harzer Schmalspurbahnen' U 'www.hsb-wr.de"
+    },
+    {
+        "code": "has",
+        "name": "has"
+    },
+    {
+        "code": "70HC",
+        "name": "Heathrow Connect"
+    },
+    {
+        "code": "70HC-C",
+        "name": "Heathrow Connect"
+    },
+    {
+        "code": "70HC-P",
+        "name": "Heathrow Connect"
+    },
+    {
+        "code": "70HC-V",
+        "name": "Heathrow Connect"
+    },
+    {
+        "code": "70HX-Q",
+        "name": "Heathrow Express"
+    },
+    {
+        "code": "70HX-V",
+        "name": "Heathrow Express"
+    },
+    {
+        "code": "70HX-P",
+        "name": "Heathrow Express"
+    },
+    {
+        "code": "70HX-C",
+        "name": "Heathrow Express"
+    },
+    {
+        "code": "70HX",
+        "name": "Heathrow Express"
+    },
+    {
+        "code": "70HX-S",
+        "name": "Heathrow Express"
+    },
+    {
+        "code": "70HX-F",
+        "name": "Heathrow Express (F)"
+    },
+    {
+        "code": "70HX-G",
+        "name": "Heathrow Express (G)"
+    },
+    {
+        "code": "70HX-J",
+        "name": "Heathrow Express (J)"
+    },
+    {
+        "code": "70HX-M",
+        "name": "Heathrow Express (M)"
+    },
+    {
+        "code": "70HX-X",
+        "name": "Heathrow Express (X)"
+    },
+    {
+        "code": "X7",
+        "name": "Heidmann-Linien-Verkehr GmbH"
+    },
+    {
+        "code": "H2",
+        "name": "Hellertalbahn"
+    },
+    {
+        "code": "840501",
+        "name": "Hermes"
+    },
+    {
+        "code": "E2",
+        "name": "Hespertalbahn"
+    },
+    {
+        "code": "K4",
+        "name": "Hessische Landesbahn GmbH"
+    },
+    {
+        "code": "K4RB",
+        "name": "Hessische Landesbahn (RB)"
+    },
+    {
+        "code": "K4RE",
+        "name": "Hessische Landesbahn (RE)"
+    },
+    {
+        "code": "vrn028",
+        "name": "Hetzler & Pfadt"
+    },
+    {
+        "code": "850959",
+        "name": "Heuberge AG"
+    },
+    {
+        "code": "F4",
+        "name": "Historische Eisenbahn Frankfurt (M)"
+    },
+    {
+        "code": "hn",
+        "name": "hn"
+    },
+    {
+        "code": "H5",
+        "name": "Hochwaldbahn"
+    },
+    {
+        "code": "hof",
+        "name": "Hofbus GmbH (Stadtverkehr Hof)"
+    },
+    {
+        "code": "vsh040",
+        "name": "Hofmann Omnibusverkehr"
+    },
+    {
+        "code": "H7",
+        "name": "Hohenzollerische Landesbahn (SWEG)"
+    },
+    {
+        "code": "850253",
+        "name": "Hoher Kasten Drehrestaurant und Seilbahn AG"
+    },
+    {
+        "code": "FE",
+        "name": "Hooverspeed"
+    },
+    {
+        "code": "70HT-Y",
+        "name": "Hull Trains"
+    },
+    {
+        "code": "70HT-N",
+        "name": "Hull Trains"
+    },
+    {
+        "code": "70HT",
+        "name": "Hull Trains"
+    },
+    {
+        "code": "70HT-G",
+        "name": "Hull Trains"
+    },
+    {
+        "code": "70HT-C",
+        "name": "Hull Trains (C)"
+    },
+    {
+        "code": "70HT-F",
+        "name": "Hull Trains (F)"
+    },
+    {
+        "code": "70HT-J",
+        "name": "Hull Trains (J)"
+    },
+    {
+        "code": "70HT-V",
+        "name": "Hull Trains (V)"
+    },
+    {
+        "code": "860605",
+        "name": "Hundested-Rørvig Færgefart A/S"
+    },
+    {
+        "code": "SM",
+        "name": "(Husum-) Eidersperrwerk - Helgoland"
+    },
+    {
+        "code": "SP",
+        "name": "(Husum-) Nordstrand - Pellworm"
+    },
+    {
+        "code": "SO",
+        "name": "(Husum-) Schluettsiel - Wittduen"
+    },
+    {
+        "code": "hvg",
+        "name": "hvg"
+    },
+    {
+        "code": "3058",
+        "name": "IGE - Personenverkehr' U 'www.ige-erlebnisreisen.de"
+    },
+    {
+        "code": "I9",
+        "name": "Ilztalbahn Passau Hbf - Freyung (D4111 RSE) (KBS 12888)"
+    },
+    {
+        "code": "853124",
+        "name": "Imp. Turistici Monte Tamaro"
+    },
+    {
+        "code": "850348",
+        "name": "Impianti turistici Rivera-Monte Tamaro"
+    },
+    {
+        "code": "IE",
+        "name": "IntEgro Verkehr GmbH' U 'integro-verkehr.com"
+    },
+    {
+        "code": "857000",
+        "name": "Interimsfahrplan / Horaire interimaire / Orario ad interim"
+    },
+    {
+        "code": "850159",
+        "name": "Interlaken-Heimwehfluh"
+    },
+    {
+        "code": "850278",
+        "name": "Intragna-Pila Costa"
+    },
+    {
+        "code": "inv",
+        "name": "inv"
+    },
+    {
+        "code": "99",
+        "name": "Iraqi Republic Railway Company"
+    },
+    {
+        "code": "3860",
+        "name": "iryo"
+    },
+    {
+        "code": "850422",
+        "name": "Iselle transito-Domodossola"
+    },
+    {
+        "code": "70IL",
+        "name": "Island Line"
+    },
+    {
+        "code": "70IL-W",
+        "name": "Island Line"
+    },
+    {
+        "code": "70IL-C",
+        "name": "Island Line (C)"
+    },
+    {
+        "code": "70IL-G",
+        "name": "Island Line (G)"
+    },
+    {
+        "code": "70IL-P",
+        "name": "Island Line (P)"
+    },
+    {
+        "code": "70IL-Q",
+        "name": "Island Line (Q)"
+    },
+    {
+        "code": "95",
+        "name": "Israel Railways"
+    },
+    {
+        "code": "83",
+        "name": "Italienische Staatsbahnen"
+    },
+    {
+        "code": "850255",
+        "name": "Jakobsbad-Kronberg"
+    },
+    {
+        "code": "3218",
+        "name": "Jindrichohradecké místní dráhy, a.s."
+    },
+    {
+        "code": "3075",
+        "name": "Jönköpings Länstrafik"
+    },
+    {
+        "code": "850124",
+        "name": "Jungfraubahn"
+    },
+    {
+        "code": "K9",
+        "name": "Kahlgrundbahn"
+    },
+    {
+        "code": "kvg",
+        "name": "Kahlgrund-Verkehrs-Gesellschaft mbH"
+    },
+    {
+        "code": "853005",
+        "name": "Kaisereggbahnen Schwarzsee AG"
+    },
+    {
+        "code": "850228",
+        "name": "Kandersteg-Stock"
+    },
+    {
+        "code": "C6",
+        "name": "Kandertalbahn"
+    },
+    {
+        "code": "27",
+        "name": "Kasachische Eisenbahn"
+    },
+    {
+        "code": "E3",
+        "name": "Kasbachtalbahn"
+    },
+    {
+        "code": "3332",
+        "name": "KC Doprava s.r.o."
+    },
+    {
+        "code": "keh",
+        "name": "keh"
+    },
+    {
+        "code": "FO",
+        "name": "Kiel - Bagenkop"
+    },
+    {
+        "code": "59",
+        "name": "Kirgisische Eisenbahn"
+    },
+    {
+        "code": "kis",
+        "name": "kis"
+    },
+    {
+        "code": "kit",
+        "name": "kit"
+    },
+    {
+        "code": "850309",
+        "name": "Klosters-Madrisa Bergbahn"
+    },
+    {
+        "code": "kob",
+        "name": "kob"
+    },
+    {
+        "code": "51KD-Q",
+        "name": "Koleje Dolnoslaskie"
+    },
+    {
+        "code": "3252",
+        "name": "Koleje Dolnoslaskie"
+    },
+    {
+        "code": "51KD",
+        "name": "Koleje Dolnoslaskie"
+    },
+    {
+        "code": "51KD-L",
+        "name": "Koleje Dolnoslaskie (L)"
+    },
+    {
+        "code": "51KD-N",
+        "name": "Koleje Dolnoslaskie (N)"
+    },
+    {
+        "code": "51KD-P",
+        "name": "Koleje Dolnoslaskie (P)"
+    },
+    {
+        "code": "51KD-R",
+        "name": "Koleje Dolnoslaskie (R)"
+    },
+    {
+        "code": "51KML",
+        "name": "Koleje Malopolskie"
+    },
+    {
+        "code": "51KMLM",
+        "name": "Koleje Malopolskie (M)"
+    },
+    {
+        "code": "51KMLN",
+        "name": "Koleje Malopolskie (N)"
+    },
+    {
+        "code": "51KM-L",
+        "name": "Koleje Mazowieckie"
+    },
+    {
+        "code": "51KM-M",
+        "name": "Koleje Mazowieckie"
+    },
+    {
+        "code": "51KM",
+        "name": "Koleje Mazowieckie"
+    },
+    {
+        "code": "3151",
+        "name": "Koleje Mazowieckie"
+    },
+    {
+        "code": "51KM-P",
+        "name": "Koleje Mazowieckie (P)"
+    },
+    {
+        "code": "51KS-O",
+        "name": "Koleje Slaskie"
+    },
+    {
+        "code": "51KS",
+        "name": "Koleje Slaskie"
+    },
+    {
+        "code": "3253",
+        "name": "Koleje Wielkopolskie"
+    },
+    {
+        "code": "51KW-R",
+        "name": "Koleje Wielkopolskie"
+    },
+    {
+        "code": "51KW",
+        "name": "Koleje Wielkopolskie"
+    },
+    {
+        "code": "51KW-P",
+        "name": "Koleje Wielkopolskie (P)"
+    },
+    {
+        "code": "51KW-S",
+        "name": "Koleje Wielkopolskie (S)"
+    },
+    {
+        "code": "KD",
+        "name": "Köln-Düsseldorfer Rheinschifffahrt"
+    },
+    {
+        "code": "3681",
+        "name": "KPT rail s.r.o."
+    },
+    {
+        "code": "850248",
+        "name": "Kräbel-Rigi Scheidegg"
+    },
+    {
+        "code": "853121",
+        "name": "Kraftwerk Sanetsch AG"
+    },
+    {
+        "code": "K3",
+        "name": "Krefelder Verkehrs-AG"
+    },
+    {
+        "code": "WL",
+        "name": "Kreisbahn Mansfelder Land"
+    },
+    {
+        "code": "vsh001",
+        "name": "KreisVerkehr Schwäbisch Hall RufBus"
+    },
+    {
+        "code": "G4",
+        "name": "Kreiswerke Gelnhausen GmbH"
+    },
+    {
+        "code": "SU",
+        "name": "Kreuzlingen - Konstanz - Radolfzell"
+    },
+    {
+        "code": "ST",
+        "name": "Kreuzlingen - Konstanz - Schaffhsn."
+    },
+    {
+        "code": "85S136",
+        "name": "Kriens-Fräkmüntegg"
+    },
+    {
+        "code": "853090",
+        "name": "Kriens-Sonnenberg-Bahn"
+    },
+    {
+        "code": "78",
+        "name": "Kroatische Eisenbahn"
+    },
+    {
+        "code": "857051",
+        "name": "Kröschenbrunnen Bus"
+    },
+    {
+        "code": "U6",
+        "name": "Kuckucksbähnel"
+    },
+    {
+        "code": "853000",
+        "name": "Kursbuch-Ausland fiktive Rechnungsstellung"
+    },
+    {
+        "code": "850281",
+        "name": "Küssnacht am Rigi-Seebodenalp"
+    },
+    {
+        "code": "O1",
+        "name": "Küstenbahn Ostfriesland e.V."
+    },
+    {
+        "code": "kvv",
+        "name": "kvv"
+    },
+    {
+        "code": "853257",
+        "name": "La Punt Ferien"
+    },
+    {
+        "code": "L9",
+        "name": "Laabertalbahn KBS 12930 Museumsbahn Eggmühl - Landquaid"
+    },
+    {
+        "code": "850184",
+        "name": "Lac Léman"
+    },
+    {
+        "code": "850189",
+        "name": "Lacs de Neuchâtel et Morat"
+    },
+    {
+        "code": "LW",
+        "name": "Laeger & Wöstenhöfer GmbH & Co.KG' U 'lundw-privatbahn.de"
+    },
+    {
+        "code": "850188",
+        "name": "Lago di Lugano"
+    },
+    {
+        "code": "850190",
+        "name": "Lago di Lugano"
+    },
+    {
+        "code": "850187",
+        "name": "Lago Maggiore"
+    },
+    {
+        "code": "lan",
+        "name": "lan"
+    },
+    {
+        "code": "LBCZ",
+        "name": "Länderbahn CZ - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "L1",
+        "name": "Landeseisenbahn Lippe"
+    },
+    {
+        "code": "aoe",
+        "name": "Landkreis Altötting"
+    },
+    {
+        "code": "cha",
+        "name": "Landkreis Cham"
+    },
+    {
+        "code": "lkl",
+        "name": "Landkreis Landshut"
+    },
+    {
+        "code": "74X041",
+        "name": "Länstrafiken"
+    },
+    {
+        "code": "3027",
+        "name": "Länstrafiken i Norrbotten AB"
+    },
+    {
+        "code": "850306",
+        "name": "Lauchernalp Bergbahnen AG"
+    },
+    {
+        "code": "850055",
+        "name": "Lausanne-Echallens-Bercher"
+    },
+    {
+        "code": "LB",
+        "name": "Lausitzer Dampflok Club e.V.' U 'www.lausitzerdampflokclub.de"
+    },
+    {
+        "code": "850032",
+        "name": "Lauterbrunnen-Mürren"
+    },
+    {
+        "code": "850298",
+        "name": "Lenk Bergbahnen"
+    },
+    {
+        "code": "850252",
+        "name": "Lenzerheide Bergbahnen"
+    },
+    {
+        "code": "3244",
+        "name": "LEO Express"
+    },
+    {
+        "code": "3725",
+        "name": "Leo Express Tenders s.r.o"
+    },
+    {
+        "code": "25",
+        "name": "Lettische Eisenbahn"
+    },
+    {
+        "code": "850229",
+        "name": "Leukerbad-Gemmipass"
+    },
+    {
+        "code": "857LEX",
+        "name": "LEX"
+    },
+    {
+        "code": "850518",
+        "name": "Limmatbus AG Dietikon"
+    },
+    {
+        "code": "810031",
+        "name": "Linz Linien AG (Straßenbahn Stadt Linz)"
+    },
+    {
+        "code": "81LI03",
+        "name": "Linz Linien AG (STR3)"
+    },
+    {
+        "code": "81LI04",
+        "name": "Linz Linien AG (STR4)"
+    },
+    {
+        "code": "24",
+        "name": "Litauische Eisenbahn"
+    },
+    {
+        "code": "70GR",
+        "name": "LNER London North Eastern Railway"
+    },
+    {
+        "code": "70GR-N",
+        "name": "LNER London North Eastern Railway"
+    },
+    {
+        "code": "70GR-Y",
+        "name": "LNER London North Eastern Railway"
+    },
+    {
+        "code": "70GR-M",
+        "name": "LNER London North Eastern Railway"
+    },
+    {
+        "code": "70GR-G",
+        "name": "LNER London North Eastern Railway"
+    },
+    {
+        "code": "70GR-F",
+        "name": "LNER London North Eastern Railway"
+    },
+    {
+        "code": "70GR-C",
+        "name": "LNER London North Eastern Railway (C)"
+    },
+    {
+        "code": "70GR-H",
+        "name": "LNER London North Eastern Railway (H)"
+    },
+    {
+        "code": "70GR-J",
+        "name": "LNER London North Eastern Railway (J)"
+    },
+    {
+        "code": "70GR-L",
+        "name": "LNER London North Eastern Railway (L)"
+    },
+    {
+        "code": "70GR-P",
+        "name": "LNER London North Eastern Railway (P)"
+    },
+    {
+        "code": "70GR-Q",
+        "name": "LNER London North Eastern Railway (Q)"
+    },
+    {
+        "code": "70GR-S",
+        "name": "LNER London North Eastern Railway (S)"
+    },
+    {
+        "code": "70GR-V",
+        "name": "LNER London North Eastern Railway (V)"
+    },
+    {
+        "code": "70GR-X",
+        "name": "LNER London North Eastern Railway (X)"
+    },
+    {
+        "code": "850163",
+        "name": "Locarno-Madonna del Sasso"
+    },
+    {
+        "code": "51LKA",
+        "name": "Lódzka Kolej Aglomeracyjna"
+    },
+    {
+        "code": "51LKAL",
+        "name": "Lódzka Kolej Aglomeracyjna (L)"
+    },
+    {
+        "code": "51LKAM",
+        "name": "Lódzka Kolej Aglomeracyjna (M)"
+    },
+    {
+        "code": "51LKAR",
+        "name": "Lódzka Kolej Aglomeracyjna (R)"
+    },
+    {
+        "code": "3955",
+        "name": "Lok-Partner Betriebsgesellschaft"
+    },
+    {
+        "code": "70LO-F",
+        "name": "London Overground"
+    },
+    {
+        "code": "70LO-L",
+        "name": "London Overground"
+    },
+    {
+        "code": "70LO-P",
+        "name": "London Overground"
+    },
+    {
+        "code": "70LO-X",
+        "name": "London Overground"
+    },
+    {
+        "code": "70LO",
+        "name": "London Overground"
+    },
+    {
+        "code": "70LO-A",
+        "name": "London Overground (A)"
+    },
+    {
+        "code": "70LO-C",
+        "name": "London Overground (C)"
+    },
+    {
+        "code": "70LO-G",
+        "name": "London Overground (G)"
+    },
+    {
+        "code": "70LO-J",
+        "name": "London Overground (J)"
+    },
+    {
+        "code": "70LO-K",
+        "name": "London Overground (K)"
+    },
+    {
+        "code": "70LO-N",
+        "name": "London Overground (N)"
+    },
+    {
+        "code": "70LO-Q",
+        "name": "London Overground (Q)"
+    },
+    {
+        "code": "70LO-S",
+        "name": "London Overground (S)"
+    },
+    {
+        "code": "70LO-V",
+        "name": "London Overground (V)"
+    },
+    {
+        "code": "70LO-W",
+        "name": "London Overground (W)"
+    },
+    {
+        "code": "70LO-Y",
+        "name": "London Overground (Y)"
+    },
+    {
+        "code": "70LT-L",
+        "name": "London Underground"
+    },
+    {
+        "code": "70LT-F",
+        "name": "London Underground"
+    },
+    {
+        "code": "70LT",
+        "name": "London Underground"
+    },
+    {
+        "code": "70LT-C",
+        "name": "London Underground (C)"
+    },
+    {
+        "code": "70LT-G",
+        "name": "London Underground (G)"
+    },
+    {
+        "code": "70LT-K",
+        "name": "London Underground (K)"
+    },
+    {
+        "code": "70LT-N",
+        "name": "London Underground (N)"
+    },
+    {
+        "code": "70LT-P",
+        "name": "London Underground (P)"
+    },
+    {
+        "code": "70LT-S",
+        "name": "London Underground (S)"
+    },
+    {
+        "code": "70LT-W",
+        "name": "London Underground (W)"
+    },
+    {
+        "code": "70LT-Z",
+        "name": "London Underground (Z)"
+    },
+    {
+        "code": "850349",
+        "name": "LTN Lungern-Turren-Bahn AG"
+    },
+    {
+        "code": "FL",
+        "name": "Luebeck-Travemuende - Warnemuende"
+    },
+    {
+        "code": "muc",
+        "name": "Lufthansa Airport Bus"
+    },
+    {
+        "code": "853188",
+        "name": "Luftseilbahn Amsteg-Arni"
+    },
+    {
+        "code": "853108",
+        "name": "Luftseilbahn Attinghausen-Brüsti AG"
+    },
+    {
+        "code": "853105",
+        "name": "Luftseilbahn Brunni-Holzegg"
+    },
+    {
+        "code": "853072",
+        "name": "Luftseilbahn Elsigbach-Elsigenalp"
+    },
+    {
+        "code": "853092",
+        "name": "Luftseilbahn Engelberg-Fürenalp"
+    },
+    {
+        "code": "853094",
+        "name": "Luftseilbahn Fellboden-Bannalpsee"
+    },
+    {
+        "code": "853093",
+        "name": "Luftseilbahn Fell-Chrüzhütte"
+    },
+    {
+        "code": "853109",
+        "name": "Luftseilbahn Flüelen-Eggbergen"
+    },
+    {
+        "code": "853075",
+        "name": "Luftseilbahn Geils-Hahnenmoos"
+    },
+    {
+        "code": "850220",
+        "name": "Luftseilbahn Grächen-Hannigalp"
+    },
+    {
+        "code": "853165",
+        "name": "Luftseilbahn Illgau - Vorder Oberberg"
+    },
+    {
+        "code": "850310",
+        "name": "Luftseilbahn Kalpetran-Embd"
+    },
+    {
+        "code": "850346",
+        "name": "Luftseilbahn Kandersteg-Allmenalp"
+    },
+    {
+        "code": "853137",
+        "name": "Luftseilbahn Kies-Mettmen"
+    },
+    {
+        "code": "850313",
+        "name": "Luftseilbahn Kräbel-Rigi Scheidegg AG"
+    },
+    {
+        "code": "853138",
+        "name": "Luftseilbahn Matt-Weissenberg"
+    },
+    {
+        "code": "850268",
+        "name": "Luftseilbahn Mürren-Schilthorn"
+    },
+    {
+        "code": "853099",
+        "name": "Luftseilbahn Niederbauen"
+    },
+    {
+        "code": "850226",
+        "name": "Luftseilbahn Obergschwend-Rigi-Burggeist AG"
+    },
+    {
+        "code": "853132",
+        "name": "Luftseilbahn Oberschan-Hotel Alvier"
+    },
+    {
+        "code": "850270",
+        "name": "Luftseilbahn Schattdorf-Haldi"
+    },
+    {
+        "code": "850214",
+        "name": "Luftseilbahn Unterterzen-Flumserberg AG"
+    },
+    {
+        "code": "850234",
+        "name": "Luftseilbahnen Saas Fee"
+    },
+    {
+        "code": "853161",
+        "name": "Luftseilbahnen Samnaun"
+    },
+    {
+        "code": "853115",
+        "name": "Luftseilbahngenossenschaft Arnisee"
+    },
+    {
+        "code": "853036",
+        "name": "Luftseilbahngenossenschaft Brügg-Eierschwand-Ruogig"
+    },
+    {
+        "code": "853012",
+        "name": "Luftseilbahngenossenschaft Gitschenen"
+    },
+    {
+        "code": "850134",
+        "name": "Lugano-Monte San Salvatore"
+    },
+    {
+        "code": "850047",
+        "name": "Lugano-Ponte Tresa"
+    },
+    {
+        "code": "70LD-C",
+        "name": "Lumo (C)"
+    },
+    {
+        "code": "70LD-G",
+        "name": "Lumo (G)"
+    },
+    {
+        "code": "70LD-N",
+        "name": "Lumo (N)"
+    },
+    {
+        "code": "82",
+        "name": "Luxemburgische Eisenbahnen"
+    },
+    {
+        "code": "65",
+        "name": "Makedonski eleznici"
+    },
+    {
+        "code": "1065",
+        "name": "Makedonski eleznici"
+    },
+    {
+        "code": "nasMBW",
+        "name": "Mansfelder Bergwerksbahn"
+    },
+    {
+        "code": "850273",
+        "name": "Marbach-Marbachegg"
+    },
+    {
+        "code": "810017",
+        "name": "Mariazellerbahn' U 'www.noevog.at"
+    },
+    {
+        "code": "EW",
+        "name": "Märkische Regiobahn"
+    },
+    {
+        "code": "93",
+        "name": "Marokkanische Eisenbahn"
+    },
+    {
+        "code": "850265",
+        "name": "Maschgenkammbahnen Flumserberg"
+    },
+    {
+        "code": "850093",
+        "name": "Matterhorn Gotthard Bahn (bvz)"
+    },
+    {
+        "code": "850048",
+        "name": "Matterhorn Gotthard Bahn (fo)"
+    },
+    {
+        "code": "3366",
+        "name": "MBM rail s.r.o."
+    },
+    {
+        "code": "MW",
+        "name": "Mecklenburgische Bäderbahn Molli"
+    },
+    {
+        "code": "850132",
+        "name": "Meiringen-Innertkirchen-Bahn"
+    },
+    {
+        "code": "70ME-S",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME-C",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME-Y",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME-P",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME-A",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME-K",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME-G",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME-N",
+        "name": "Merseyrail Service"
+    },
+    {
+        "code": "70ME-F",
+        "name": "Merseyrail Service (F)"
+    },
+    {
+        "code": "70ME-L",
+        "name": "Merseyrail Service (L)"
+    },
+    {
+        "code": "70ME-V",
+        "name": "Merseyrail Service (V)"
+    },
+    {
+        "code": "70ME-W",
+        "name": "Merseyrail Service (W)"
+    },
+    {
+        "code": "70ME-X",
+        "name": "Merseyrail Service (X)"
+    },
+    {
+        "code": "3207",
+        "name": "METRANS Rail s.r.o."
+    },
+    {
+        "code": "R0",
+        "name": "metronom"
+    },
+    {
+        "code": "R1",
+        "name": "metronom"
+    },
+    {
+        "code": "860082",
+        "name": "Metroselskabet"
+    },
+    {
+        "code": "860083",
+        "name": "Metroselskabet"
+    },
+    {
+        "code": "mzb",
+        "name": "Metzbus"
+    },
+    {
+        "code": "862758",
+        "name": "Midttrafik (08)"
+    },
+    {
+        "code": "867514",
+        "name": "Midttrafik (14)"
+    },
+    {
+        "code": "867520",
+        "name": "Midttrafik (20)"
+    },
+    {
+        "code": "KI",
+        "name": "Mindener Fahrgastschiffahrt GmbH"
+    },
+    {
+        "code": "29",
+        "name": "Mittelasiatische Eisenbahn (Usbekistan)"
+    },
+    {
+        "code": "T4",
+        "name": "Mittel-Thurgau-Bahn-Gesellschaft"
+    },
+    {
+        "code": "vrn022",
+        "name": "MNV Mittelhaardt Nahverkehrsgesellschaft"
+    },
+    {
+        "code": "owl031",
+        "name": "moBiel GmbH (Stadtbahn)"
+    },
+    {
+        "code": "23",
+        "name": "Moldawische Eisenbahn"
+    },
+    {
+        "code": "860112",
+        "name": "Mols-Linien"
+    },
+    {
+        "code": "31",
+        "name": "Mongolische Staatsbahn"
+    },
+    {
+        "code": "810003",
+        "name": "Montafoner Bahn"
+    },
+    {
+        "code": "850064",
+        "name": "Montreux-Oberland Bernois"
+    },
+    {
+        "code": "857040",
+        "name": "Montreux-Oberland Bernois Ersatzverkehr"
+    },
+    {
+        "code": "850042",
+        "name": "Montreux-Vevey-Riviera (cev)"
+    },
+    {
+        "code": "850125",
+        "name": "Montreux-Vevey-Riviera (las)"
+    },
+    {
+        "code": "850131",
+        "name": "Montreux-Vevey-Riviera (mtgn)"
+    },
+    {
+        "code": "850155",
+        "name": "Montreux-Vevey-Riviera (vcp)"
+    },
+    {
+        "code": "857089",
+        "name": "Moonliner"
+    },
+    {
+        "code": "850319",
+        "name": "Morschach-Stoos"
+    },
+    {
+        "code": "KM",
+        "name": "Mosel-Personen-Schifffahrt Kolb"
+    },
+    {
+        "code": "857077",
+        "name": "Mountain Tour Bergün GmbH"
+    },
+    {
+        "code": "860151",
+        "name": "Movia"
+    },
+    {
+        "code": "860155",
+        "name": "Movia"
+    },
+    {
+        "code": "860006",
+        "name": "Movia Bus"
+    },
+    {
+        "code": "860153",
+        "name": "Movia Lokalbanen"
+    },
+    {
+        "code": "853199",
+        "name": "MS Seestern + Gastro AG"
+    },
+    {
+        "code": "850709",
+        "name": "Mühleggbahn AG"
+    },
+    {
+        "code": "853082",
+        "name": "Mühleggbahn AG St. Gallen"
+    },
+    {
+        "code": "A2",
+        "name": "Museumsbahn Hamm e.V."
+    },
+    {
+        "code": "M5",
+        "name": "Museumsbahn Merzig-Losheim RB Saarland-Westpfalz"
+    },
+    {
+        "code": "M1",
+        "name": "Museums-Eisenbahnen"
+    },
+    {
+        "code": "mvg",
+        "name": "mvg"
+    },
+    {
+        "code": "mvv",
+        "name": "mvv"
+    },
+    {
+        "code": "ASNX",
+        "name": "NachtExpress"
+    },
+    {
+        "code": "nas",
+        "name": "nas"
+    },
+    {
+        "code": "61",
+        "name": "Nationale Staatsbahn Korea (Süd)"
+    },
+    {
+        "code": "853181",
+        "name": "Navigation Lac de Joux"
+    },
+    {
+        "code": "850198",
+        "name": "Navigation Lac des Brenets"
+    },
+    {
+        "code": "ndh",
+        "name": "ndh"
+    },
+    {
+        "code": "M7",
+        "name": "Nebenbahn Amstetten - Gerstetten"
+    },
+    {
+        "code": "E7",
+        "name": "Nebenbahn Ebingen - Ostmettingen"
+    },
+    {
+        "code": "K7",
+        "name": "Nebenbahn Korntal - Weissach (WEG)"
+    },
+    {
+        "code": "N7",
+        "name": "Neckar-Schwarzwald-Alb GmbH"
+    },
+    {
+        "code": "nes",
+        "name": "nes"
+    },
+    {
+        "code": "NES",
+        "name": "Netzwerkbahn Sachsen' U 'netzwerkbahn-sachsen.com"
+    },
+    {
+        "code": "70TW-J",
+        "name": "Nexus (Tyne&Wear Metro)"
+    },
+    {
+        "code": "70TW",
+        "name": "Nexus (Tyne&Wear Metro)"
+    },
+    {
+        "code": "70TW-G",
+        "name": "Nexus (Tyne&Wear Metro)"
+    },
+    {
+        "code": "70TW-Y",
+        "name": "Nexus (Tyne&Wear Metro)"
+    },
+    {
+        "code": "70TW-N",
+        "name": "Nexus (Tyne&Wear Metro)"
+    },
+    {
+        "code": "70TW-C",
+        "name": "Nexus (Tyne&Wear Metro) (C)"
+    },
+    {
+        "code": "70TW-L",
+        "name": "Nexus (Tyne&Wear Metro) (L)"
+    },
+    {
+        "code": "70TW-S",
+        "name": "Nexus (Tyne&Wear Metro) (S)"
+    },
+    {
+        "code": "NB",
+        "name": "Niederbarnimer Eisenbahn (RB)"
+    },
+    {
+        "code": "NBRB12",
+        "name": "Niederbarnimer Eisenbahn (RB12)"
+    },
+    {
+        "code": "NBRB25",
+        "name": "Niederbarnimer Eisenbahn (RB25)"
+    },
+    {
+        "code": "NBRB26",
+        "name": "Niederbarnimer Eisenbahn (RB26)"
+    },
+    {
+        "code": "NBRB27",
+        "name": "Niederbarnimer Eisenbahn (RB27)"
+    },
+    {
+        "code": "NBRG27",
+        "name": "Niederbarnimer Eisenbahn (RB27 Gesundbrunnen)"
+    },
+    {
+        "code": "NBRB35",
+        "name": "Niederbarnimer Eisenbahn (RB35)"
+    },
+    {
+        "code": "NBRB36",
+        "name": "Niederbarnimer Eisenbahn (RB36)"
+    },
+    {
+        "code": "NBRB54",
+        "name": "Niederbarnimer Eisenbahn (RB54)"
+    },
+    {
+        "code": "NBRB60",
+        "name": "Niederbarnimer Eisenbahn (RB60)"
+    },
+    {
+        "code": "NBRB61",
+        "name": "Niederbarnimer Eisenbahn (RB61)"
+    },
+    {
+        "code": "NBRB62",
+        "name": "Niederbarnimer Eisenbahn (RB62)"
+    },
+    {
+        "code": "NBRB63",
+        "name": "Niederbarnimer Eisenbahn (RB63)"
+    },
+    {
+        "code": "850239",
+        "name": "Niederhornbahn AG"
+    },
+    {
+        "code": "840100",
+        "name": "Niederländische Eisenbahnen"
+    },
+    {
+        "code": "850135",
+        "name": "Niesenbahn"
+    },
+    {
+        "code": "87NOMA",
+        "name": "NOMAD"
+    },
+    {
+        "code": "O0",
+        "name": "Nordbahn Eisenbahngesellschaft "
+    },
+    {
+        "code": "SC",
+        "name": "Norddeich - Norderney"
+    },
+    {
+        "code": "N0",
+        "name": "Norddeutsche Eisenbahn Gesellschaft"
+    },
+    {
+        "code": "860011",
+        "name": "Nordic Ferry Services"
+    },
+    {
+        "code": "862800",
+        "name": "Nordjyske Jernbaner"
+    },
+    {
+        "code": "862805",
+        "name": "Nordjyske Jernbaner"
+    },
+    {
+        "code": "0N",
+        "name": "NordOstseeBahn"
+    },
+    {
+        "code": "FB",
+        "name": "Nordsee Faehre Luehe - Schulau"
+    },
+    {
+        "code": "FG",
+        "name": "Nordsee Havneby - List Sylt"
+    },
+    {
+        "code": "FC",
+        "name": "Nordseefähre Hamburg - Harwich"
+    },
+    {
+        "code": "NWBus",
+        "name": "NordWestBahn (Bus)"
+    },
+    {
+        "code": "N1",
+        "name": "NordWestBahn (Niedersachsen)"
+    },
+    {
+        "code": "N2",
+        "name": "NordWestBahn (NRW)"
+    },
+    {
+        "code": "70NT-S",
+        "name": "Northern"
+    },
+    {
+        "code": "70NT",
+        "name": "Northern"
+    },
+    {
+        "code": "70NT-Y",
+        "name": "Northern"
+    },
+    {
+        "code": "70NT-U",
+        "name": "Northern"
+    },
+    {
+        "code": "70NT-P",
+        "name": "Northern"
+    },
+    {
+        "code": "70NT-N",
+        "name": "Northern"
+    },
+    {
+        "code": "70NT-C",
+        "name": "Northern (C)"
+    },
+    {
+        "code": "70NT-F",
+        "name": "Northern (F)"
+    },
+    {
+        "code": "70NT-G",
+        "name": "Northern (G)"
+    },
+    {
+        "code": "70NT-J",
+        "name": "Northern (J)"
+    },
+    {
+        "code": "70NT-K",
+        "name": "Northern (K)"
+    },
+    {
+        "code": "70NT-L",
+        "name": "Northern (L)"
+    },
+    {
+        "code": "70NT-M",
+        "name": "Northern (M)"
+    },
+    {
+        "code": "70NT-Q",
+        "name": "Northern (Q)"
+    },
+    {
+        "code": "70NT-V",
+        "name": "Northern (V)"
+    },
+    {
+        "code": "70NT-W",
+        "name": "Northern (W)"
+    },
+    {
+        "code": "760002",
+        "name": "Norwegische Staatsbahnen (U)"
+    },
+    {
+        "code": "84",
+        "name": "NS International"
+    },
+    {
+        "code": "nvh",
+        "name": "nvh"
+    },
+    {
+        "code": "nvv",
+        "name": "nvv"
+    },
+    {
+        "code": "NX",
+        "name": "NX Rail (National Express Rail)"
+    },
+    {
+        "code": "NXRB",
+        "name": "NX Rail (RB)   (National Express Rail)"
+    },
+    {
+        "code": "NXRE",
+        "name": "NX Rail (RE)   (National Express Rail)"
+    },
+    {
+        "code": "850066",
+        "name": "Nyon-St-Cergue-Morez"
+    },
+    {
+        "code": "810019",
+        "name": "ÖBB Postbus Landeck"
+    },
+    {
+        "code": "810002",
+        "name": "ÖBB SEV"
+    },
+    {
+        "code": "O9",
+        "name": "oberpfalzbahn - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "O9X",
+        "name": "oberpfalz-express - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "WU",
+        "name": "Oberweißbacher Bergbahn"
+    },
+    {
+        "code": "KO",
+        "name": "Oberweser Dampfschifffahrt GmbH"
+    },
+    {
+        "code": "BL",
+        "name": "Oberwiesental - Fichtelberg"
+    },
+    {
+        "code": "8642OD",
+        "name": "Odense Letbane"
+    },
+    {
+        "code": "850068",
+        "name": "Oensingen-Balsthal-Bahn"
+    },
+    {
+        "code": "81",
+        "name": "Oesterreichische Bundesbahnen"
+    },
+    {
+        "code": "F1",
+        "name": "OFD Ostfriesischer Flugdienst GmbH"
+    },
+    {
+        "code": "857062",
+        "name": "Office du tourisme de Leysin"
+    },
+    {
+        "code": "81GE43",
+        "name": "ÖGEG Österreichische Gesellschaft für Eisenbahngeschichte GmbH' U 'www.oegeg.at"
+    },
+    {
+        "code": "ovf",
+        "name": "Omnibusverkehr Franken GmbH"
+    },
+    {
+        "code": "omp",
+        "name": "Omnipart Verkehrsdienstleistungen GmbH"
+    },
+    {
+        "code": "ornORN",
+        "name": "ORN Rhein-Nahe-Bus"
+    },
+    {
+        "code": "orn",
+        "name": "ORN Rhein-Nahe-Bus"
+    },
+    {
+        "code": "rbpORN",
+        "name": "ORN Rhein-Nahe-Bus (von RBP)"
+    },
+    {
+        "code": "O6",
+        "name": "Ortenau-S-Bahn"
+    },
+    {
+        "code": "857085",
+        "name": "Ortsbus der Gemeinde Silvaplana / Gemeinde Silvaplana"
+    },
+    {
+        "code": "850718",
+        "name": "Ortsbus Klosters-Serneus"
+    },
+    {
+        "code": "850716",
+        "name": "Ortsbus St. Moritz"
+    },
+    {
+        "code": "OW",
+        "name": "Ostdeutsche Eisenbahn GmbH"
+    },
+    {
+        "code": "OWBus",
+        "name": "Ostdeutsche Eisenbahn GmbH (Bus)"
+    },
+    {
+        "code": "OWRB",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB)"
+    },
+    {
+        "code": "CW",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB)"
+    },
+    {
+        "code": "OWRB13",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB13)"
+    },
+    {
+        "code": "OWRB14",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB14)"
+    },
+    {
+        "code": "OWRB15",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB15)"
+    },
+    {
+        "code": "OWRB16",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB16)"
+    },
+    {
+        "code": "OWRB19",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB19)"
+    },
+    {
+        "code": "OWRB33",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB33)"
+    },
+    {
+        "code": "OWRB41",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB41)"
+    },
+    {
+        "code": "OWRB46",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB46)"
+    },
+    {
+        "code": "OWRB51",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB51)"
+    },
+    {
+        "code": "OWRB64",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB64)"
+    },
+    {
+        "code": "OWRB65",
+        "name": "Ostdeutsche Eisenbahn GmbH (RB65)"
+    },
+    {
+        "code": "OWRE",
+        "name": "Ostdeutsche Eisenbahn GmbH (RE)"
+    },
+    {
+        "code": "VW",
+        "name": "Ostdeutsche Eisenbahn GmbH (RE)"
+    },
+    {
+        "code": "OWRE10",
+        "name": "Ostdeutsche Eisenbahn GmbH (RE10)"
+    },
+    {
+        "code": "OWRE2",
+        "name": "Ostdeutsche Eisenbahn GmbH (RE2)"
+    },
+    {
+        "code": "OWRE4",
+        "name": "Ostdeutsche Eisenbahn GmbH (RE4)"
+    },
+    {
+        "code": "VWRE4",
+        "name": "Ostdeutsche Eisenbahn GmbH (RE4)"
+    },
+    {
+        "code": "OWRE9",
+        "name": "Ostdeutsche Eisenbahn GmbH (RE9)"
+    },
+    {
+        "code": "HA",
+        "name": "Osthannoversche Eisenbahnen AG"
+    },
+    {
+        "code": "OM",
+        "name": "Ostseeland Verkehr GmbH"
+    },
+    {
+        "code": "owlBus",
+        "name": "Ostwestfalen-Lippe-Bus"
+    },
+    {
+        "code": "3780",
+        "name": "OUIGO España"
+    },
+    {
+        "code": "ova",
+        "name": "ova"
+    },
+    {
+        "code": "ovg",
+        "name": "ovg"
+    },
+    {
+        "code": "ovo",
+        "name": "ovo"
+    },
+    {
+        "code": "ovs",
+        "name": "ovs"
+    },
+    {
+        "code": "owl",
+        "name": "owl"
+    },
+    {
+        "code": "vrn032",
+        "name": "PalatinaBus"
+    },
+    {
+        "code": "850115",
+        "name": "Parc d'Attractions du Châtelard"
+    },
+    {
+        "code": "X3",
+        "name": "Parkeisenbahn Dresden"
+    },
+    {
+        "code": "NY",
+        "name": "Partyzug Norderney"
+    },
+    {
+        "code": "850333",
+        "name": "Pendicularas Sedrun-Rueras"
+    },
+    {
+        "code": "Z6",
+        "name": "Pfalzbahn"
+    },
+    {
+        "code": "850136",
+        "name": "Pilatusbahnen"
+    },
+    {
+        "code": "810025",
+        "name": "Pinzgauer Lokalbahn' U 'www.pinzgauerlokalbahn.at"
+    },
+    {
+        "code": "850117",
+        "name": "Piotta-Ritom"
+    },
+    {
+        "code": "850287",
+        "name": "Pizolbahnen AG"
+    },
+    {
+        "code": "51",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "518L",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "518M",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "518N",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "518S",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "518P",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "518Q",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "518R",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "518O",
+        "name": "PKP Intercity"
+    },
+    {
+        "code": "FX",
+        "name": "P&O European Ferries"
+    },
+    {
+        "code": "51PPO",
+        "name": "Polonus"
+    },
+    {
+        "code": "51PPOL",
+        "name": "Polonus"
+    },
+    {
+        "code": "51PR-Q",
+        "name": "Polregio"
+    },
+    {
+        "code": "51PR-R",
+        "name": "Polregio"
+    },
+    {
+        "code": "51PR-P",
+        "name": "Polregio"
+    },
+    {
+        "code": "51PR-O",
+        "name": "Polregio"
+    },
+    {
+        "code": "51PR-N",
+        "name": "Polregio"
+    },
+    {
+        "code": "51PR-M",
+        "name": "Polregio"
+    },
+    {
+        "code": "51PR-L",
+        "name": "Polregio"
+    },
+    {
+        "code": "51PR",
+        "name": "Polregio"
+    },
+    {
+        "code": "51PR-S",
+        "name": "Polregio"
+    },
+    {
+        "code": "850165",
+        "name": "Poly-Bahn Zürich"
+    },
+    {
+        "code": "850267",
+        "name": "Pontresina-Alp Languard"
+    },
+    {
+        "code": "94",
+        "name": "Portugiesische Eisenbahnen"
+    },
+    {
+        "code": "850801",
+        "name": "PostAuto Schweiz"
+    },
+    {
+        "code": "810060",
+        "name": "Postbus Amstetten"
+    },
+    {
+        "code": "pbaBH",
+        "name": "Postbus Bad Hofgastein"
+    },
+    {
+        "code": "810036",
+        "name": "Postbus Bad Hofgastein"
+    },
+    {
+        "code": "810061",
+        "name": "Postbus Bad Ischl"
+    },
+    {
+        "code": "810072",
+        "name": "Postbus Bludenz"
+    },
+    {
+        "code": "810058",
+        "name": "Postbus Braunau am Inn"
+    },
+    {
+        "code": "810037",
+        "name": "Postbus Brixlegg"
+    },
+    {
+        "code": "pbaBX",
+        "name": "Postbus Brixlegg"
+    },
+    {
+        "code": "810050",
+        "name": "Postbus Eisenstadt"
+    },
+    {
+        "code": "pbaEP",
+        "name": "Postbus Ennspongau"
+    },
+    {
+        "code": "810048",
+        "name": "Postbus Ennspongau"
+    },
+    {
+        "code": "810070",
+        "name": "Postbus Feldkirch"
+    },
+    {
+        "code": "810059",
+        "name": "Postbus Feldkirchen in Kärnten"
+    },
+    {
+        "code": "810067",
+        "name": "Postbus Freistadt"
+    },
+    {
+        "code": "810069",
+        "name": "Postbus Fürstenfeld"
+    },
+    {
+        "code": "810057",
+        "name": "Postbus Gmünd NÖ"
+    },
+    {
+        "code": "810051",
+        "name": "Postbus Graz"
+    },
+    {
+        "code": "810076",
+        "name": "Postbus Hartberg"
+    },
+    {
+        "code": "810052",
+        "name": "Postbus Hollabrunn"
+    },
+    {
+        "code": "810068",
+        "name": "Postbus Horn"
+    },
+    {
+        "code": "pbaIM",
+        "name": "Postbus Imst"
+    },
+    {
+        "code": "810038",
+        "name": "Postbus Imst"
+    },
+    {
+        "code": "810040",
+        "name": "Postbus Innsbruck"
+    },
+    {
+        "code": "pbaIN",
+        "name": "Postbus Innsbruck"
+    },
+    {
+        "code": "pbaKB",
+        "name": "Postbus Kitzbühel"
+    },
+    {
+        "code": "810039",
+        "name": "Postbus Kitzbühel"
+    },
+    {
+        "code": "810053",
+        "name": "Postbus Klagenfurt"
+    },
+    {
+        "code": "810054",
+        "name": "Postbus Knittelfeld"
+    },
+    {
+        "code": "810062",
+        "name": "Postbus Krems an der Donau"
+    },
+    {
+        "code": "810041",
+        "name": "Postbus Lienz"
+    },
+    {
+        "code": "pbaLA",
+        "name": "Postbus Lienz"
+    },
+    {
+        "code": "pbaLZ",
+        "name": "Postbus Linz"
+    },
+    {
+        "code": "810035",
+        "name": "Postbus Linz"
+    },
+    {
+        "code": "810063",
+        "name": "Postbus Neusiedl am See"
+    },
+    {
+        "code": "810042",
+        "name": "Postbus Reutte"
+    },
+    {
+        "code": "pbaRE",
+        "name": "Postbus Reutte"
+    },
+    {
+        "code": "810064",
+        "name": "Postbus Ried im Innkreis"
+    },
+    {
+        "code": "pbaSA",
+        "name": "Postbus Salzburg"
+    },
+    {
+        "code": "810043",
+        "name": "Postbus Salzburg"
+    },
+    {
+        "code": "pbaSJ",
+        "name": "Postbus Sankt Johann im Pongau"
+    },
+    {
+        "code": "810044",
+        "name": "Postbus Sankt Johann im Pongau"
+    },
+    {
+        "code": "810073",
+        "name": "Postbus Sankt Pölten"
+    },
+    {
+        "code": "810034",
+        "name": "Postbus Spittal an der Drau"
+    },
+    {
+        "code": "810033",
+        "name": "Postbus Stainach"
+    },
+    {
+        "code": "810065",
+        "name": "Postbus Steyr"
+    },
+    {
+        "code": "pbaTA",
+        "name": "Postbus Tamsweg"
+    },
+    {
+        "code": "810045",
+        "name": "Postbus Tamsweg"
+    },
+    {
+        "code": "810075",
+        "name": "Postbus Tulln"
+    },
+    {
+        "code": "810055",
+        "name": "Postbus Villach"
+    },
+    {
+        "code": "810066",
+        "name": "Postbus Vöcklabruck"
+    },
+    {
+        "code": "810032",
+        "name": "Postbus Vösendorf"
+    },
+    {
+        "code": "810056",
+        "name": "Postbus Waidhofen an der Ybbs"
+    },
+    {
+        "code": "810049",
+        "name": "Postbus Wels"
+    },
+    {
+        "code": "810071",
+        "name": "Postbus Wien-Hütteldorf"
+    },
+    {
+        "code": "810074",
+        "name": "Postbus Wolfsberg"
+    },
+    {
+        "code": "810030",
+        "name": "Postbus Wolfurt"
+    },
+    {
+        "code": "810046",
+        "name": "Postbus Wörgl"
+    },
+    {
+        "code": "pbaWR",
+        "name": "Postbus Wörgl"
+    },
+    {
+        "code": "810047",
+        "name": "Postbus Zell am See"
+    },
+    {
+        "code": "pbaZE",
+        "name": "Postbus Zell am See"
+    },
+    {
+        "code": "pba",
+        "name": "PostBusAustria"
+    },
+    {
+        "code": "850342",
+        "name": "Pradaschier AG Top"
+    },
+    {
+        "code": "PD",
+        "name": "Preßnitztalbahn"
+    },
+    {
+        "code": "PN",
+        "name": "Preßnitztalbahn"
+    },
+    {
+        "code": "RW",
+        "name": "Pressnitztalbahn' U 'pressnitztalbahn.com"
+    },
+    {
+        "code": "prg",
+        "name": "prg"
+    },
+    {
+        "code": "PE",
+        "name": "Prignitzer Eisenbahngesellschaft"
+    },
+    {
+        "code": "857079",
+        "name": "PRO REGIO HUTTWIL Verkehrsverein"
+    },
+    {
+        "code": "850288",
+        "name": "Prodkammbahnen Flumserberg AG"
+    },
+    {
+        "code": "857092",
+        "name": "Prontobus"
+    },
+    {
+        "code": "857PRO",
+        "name": "Proxim iTi"
+    },
+    {
+        "code": "840750",
+        "name": "Qbuzz"
+    },
+    {
+        "code": "vrn050",
+        "name": "QNV Queichtal Nahverkehr"
+    },
+    {
+        "code": "OC",
+        "name": "Raab Ödenburger-Eisenbahn"
+    },
+    {
+        "code": "rab",
+        "name": "rab"
+    },
+    {
+        "code": "96",
+        "name": "Rahahan-e Jomhouri-ye Eslami-e Iran (RAI) Iranian Railways"
+    },
+    {
+        "code": "RALUX",
+        "name": "RailAdventure - Luxon' U 'www.luxon-rail-ad.ventures"
+    },
+    {
+        "code": "3642",
+        "name": "Railway Capital as"
+    },
+    {
+        "code": "840037",
+        "name": "Randstadnet"
+    },
+    {
+        "code": "850332",
+        "name": "Raron-Eischoll"
+    },
+    {
+        "code": "850211",
+        "name": "Raron-Unterbäch"
+    },
+    {
+        "code": "rba",
+        "name": "rba"
+    },
+    {
+        "code": "rbb",
+        "name": "rbb"
+    },
+    {
+        "code": "webYUE",
+        "name": "RBB Haller Busbetrieb Uelzen' U 'www.rbb-bus.de"
+    },
+    {
+        "code": "rbg",
+        "name": "rbg"
+    },
+    {
+        "code": "rbm",
+        "name": "rbm"
+    },
+    {
+        "code": "rbo",
+        "name": "RBO Ostbayernbus"
+    },
+    {
+        "code": "rbp",
+        "name": "rbp"
+    },
+    {
+        "code": "rbr",
+        "name": "rbr"
+    },
+    {
+        "code": "rbs",
+        "name": "rbs"
+    },
+    {
+        "code": "S1",
+        "name": "RB01 Niedersachsen Schiffe"
+    },
+    {
+        "code": "RC",
+        "name": "RDC"
+    },
+    {
+        "code": "857RD1",
+        "name": "RDTA"
+    },
+    {
+        "code": "857RDT",
+        "name": "RDTAin"
+    },
+    {
+        "code": "810022",
+        "name": "Reblaus-Express' U 'www.noevog.at"
+    },
+    {
+        "code": "R9",
+        "name": "Regental-Bahnbetriebs GmbH"
+    },
+    {
+        "code": "M2",
+        "name": "REGIOBAHN"
+    },
+    {
+        "code": "M2RE",
+        "name": "REGIOBAHN"
+    },
+    {
+        "code": "850896",
+        "name": "Regiobus Gossau SG"
+    },
+    {
+        "code": "rbgRBS",
+        "name": "Regiobus Stuttgart"
+    },
+    {
+        "code": "3246",
+        "name": "RegioJet"
+    },
+    {
+        "code": "rhi",
+        "name": "Region Hildeheim"
+    },
+    {
+        "code": "UU",
+        "name": "Regional Bus Stuttgart GmbH  (RBS)"
+    },
+    {
+        "code": "853074",
+        "name": "Regionalalps INFO+"
+    },
+    {
+        "code": "webYGS",
+        "name": "Regionalbus Braunschweig (Goslar)' U 'www.rbb-bus.de"
+    },
+    {
+        "code": "webYGO",
+        "name": "Regionalbus Braunschweig (Göttingen)' U 'www.rbb-bus.de"
+    },
+    {
+        "code": "850873",
+        "name": "Regionalbus Lenzburg"
+    },
+    {
+        "code": "vgsBus",
+        "name": "Regionalbus Saar-Westpfalz GmbH"
+    },
+    {
+        "code": "bod033",
+        "name": "Regionale öffentliche Bahn der Stadt Pfullendorf"
+    },
+    {
+        "code": "850886",
+        "name": "Regionale Verkehrsbetriebe Baden-Wettingen"
+    },
+    {
+        "code": "850846",
+        "name": "Regionale Verkehrsbetriebe Schaffhausen"
+    },
+    {
+        "code": "850074",
+        "name": "Regionalps"
+    },
+    {
+        "code": "850814",
+        "name": "RegionAlps Bus"
+    },
+    {
+        "code": "rabRAB",
+        "name": "Regionalverkehr Alb-Bodensee (RAB)"
+    },
+    {
+        "code": "UR",
+        "name": "Regionalverkehr Alb-Bodensee (RAB)"
+    },
+    {
+        "code": "850088",
+        "name": "Regionalverkehr Bern-Solothurn"
+    },
+    {
+        "code": "857246",
+        "name": "Regionalverkehr Bern-Solothurn Ersatzverkehr"
+    },
+    {
+        "code": "aavRVE",
+        "name": "Regionalverkehr Euregio Maas-Rhein"
+    },
+    {
+        "code": "aavBVR",
+        "name": "Regionalverkehr Euregio Maas-Rhein"
+    },
+    {
+        "code": "rin",
+        "name": "Regionalverkehr Ingolstadt (Teilnetz RBA)"
+    },
+    {
+        "code": "1",
+        "name": "Regionalverkehr Kempten (Teilnetz RBA)"
+    },
+    {
+        "code": "rvoRVO",
+        "name": "Regionalverkehr Oberbayern"
+    },
+    {
+        "code": "rvo",
+        "name": "Regionalverkehr Oberbayern"
+    },
+    {
+        "code": "RS",
+        "name": "Regionalverkehre Start Deutschland GmbH"
+    },
+    {
+        "code": "RSMD",
+        "name": "Regionalverkehre Start Deutschland GmbH (Start Mitteldeutschland)"
+    },
+    {
+        "code": "RSNM",
+        "name": "Regionalverkehre Start Deutschland GmbH (Start Niedersachsen-Mitte)"
+    },
+    {
+        "code": "RSTN",
+        "name": "Regionalverkehre Start Deutschland GmbH (Start Taunus)"
+    },
+    {
+        "code": "RSUE",
+        "name": "Regionalverkehre Start Deutschland GmbH (Start Unterelbe)"
+    },
+    {
+        "code": "H4",
+        "name": "RegioTram"
+    },
+    {
+        "code": "H40001",
+        "name": "RegioTram Dubi"
+    },
+    {
+        "code": "H40002",
+        "name": "RegioTram Dubi2"
+    },
+    {
+        "code": "857039",
+        "name": "Reichenbach Transporte Gstaad"
+    },
+    {
+        "code": "853087",
+        "name": "Reichenbachfall-Bahn"
+    },
+    {
+        "code": "850237",
+        "name": "Reigoldswil-Wasserfallen"
+    },
+    {
+        "code": "RG",
+        "name": "Reisezug-Verkehrsgesellschaft mbH"
+    },
+    {
+        "code": "850337",
+        "name": "Remontées Méc. de Grimentz"
+    },
+    {
+        "code": "850294",
+        "name": "Remontées Méc. du Wildhorn Anzére"
+    },
+    {
+        "code": "850245",
+        "name": "Remontées Mécaniques Crans-Montana-Aminona"
+    },
+    {
+        "code": "853028",
+        "name": "Remontées mécaniques SA"
+    },
+    {
+        "code": "857LSA",
+        "name": "Réseau Lihsa"
+    },
+    {
+        "code": "rgt",
+        "name": "rgt"
+    },
+    {
+        "code": "850072",
+        "name": "Rhätische Bahn"
+    },
+    {
+        "code": "850232",
+        "name": "Rhäzüns-Feldis/Veulden"
+    },
+    {
+        "code": "rmvBUS",
+        "name": "Rhein Main Verkehrsverbund"
+    },
+    {
+        "code": "KR",
+        "name": "Rhein- u. Moselschiffahrt G. Collee"
+    },
+    {
+        "code": "853184",
+        "name": "Rheinfähre Paradies Roland Walter"
+    },
+    {
+        "code": "rbpRMA",
+        "name": "Rhein-Mosel-Bus Ahrweiler"
+    },
+    {
+        "code": "8003RA",
+        "name": "Rhein-Mosel-Bus Ahrweiler (SEV)"
+    },
+    {
+        "code": "M3",
+        "name": "Rhein-Mosel-Verkehrsgesellschaft"
+    },
+    {
+        "code": "vrnBRN",
+        "name": "Rhein-Neckar-Bus"
+    },
+    {
+        "code": "rbgBRN",
+        "name": "Rhein-Neckar-Bus"
+    },
+    {
+        "code": "R6",
+        "name": "Rhein-Neckar-Verkehr GmbH"
+    },
+    {
+        "code": "vrn008",
+        "name": "Rhein-Neckar-Verkehr GmbH"
+    },
+    {
+        "code": "vrn011",
+        "name": "Rhein-Neckar-Verkehr GmbH"
+    },
+    {
+        "code": "vrnRHB",
+        "name": "Rhein-Neckar-Verkehr GmbH (Linie 4, ehem. 'Rhein-Haardtbahn')"
+    },
+    {
+        "code": "vrnOEG",
+        "name": "Rhein-Neckar-Verkehr GmbH (Linie 5, ehem. 'Oberrheinische Eisenbahn')"
+    },
+    {
+        "code": "M6",
+        "name": "Rhein-Neckar-Verkehr GmbH (OEG)"
+    },
+    {
+        "code": "rbpRPB",
+        "name": "Rheinpfalzbus"
+    },
+    {
+        "code": "TDRR",
+        "name": "RheinRuhrBahn (Transdev)"
+    },
+    {
+        "code": "R3",
+        "name": "Rhein-Sieg-Eisenbahn"
+    },
+    {
+        "code": "Z9",
+        "name": "Rhön-Zügle KBS 12815 Museumsbahn Fladungen-Mellrichstadt"
+    },
+    {
+        "code": "850227",
+        "name": "Riddes-Isérables"
+    },
+    {
+        "code": "850137",
+        "name": "Rigi-Bahnen"
+    },
+    {
+        "code": "R7",
+        "name": "Ringzug (HzL)"
+    },
+    {
+        "code": "rli",
+        "name": "rli"
+    },
+    {
+        "code": "rbpRMB",
+        "name": "RMB Rhein-Mosel-Bus"
+    },
+    {
+        "code": "rmp",
+        "name": "rmp"
+    },
+    {
+        "code": "rmt",
+        "name": "rmt"
+    },
+    {
+        "code": "FJ",
+        "name": "RMT(Oostende Line)"
+    },
+    {
+        "code": "rmv",
+        "name": "rmv"
+    },
+    {
+        "code": "N9",
+        "name": "Rodachtalbahn KBS 12829 Museumsbahn Steinwiesen - Nordhalben"
+    },
+    {
+        "code": "vsh020",
+        "name": "RÖHLER Touristik"
+    },
+    {
+        "code": "SY",
+        "name": "Rorschach -Romanshorn- Insel Mainau"
+    },
+    {
+        "code": "850276",
+        "name": "Rosswald Bahnen AG"
+    },
+    {
+        "code": "840024",
+        "name": "Rotterdamse Electrische Tram"
+    },
+    {
+        "code": "rpv",
+        "name": "rpv"
+    },
+    {
+        "code": "rsg",
+        "name": "rsg"
+    },
+    {
+        "code": "rsw",
+        "name": "rsw"
+    },
+    {
+        "code": "D2",
+        "name": "RuhrtalBahn"
+    },
+    {
+        "code": "53",
+        "name": "Rumaenische Eisenbahnen"
+    },
+    {
+        "code": "D3",
+        "name": "Rurtalbahn GmbH"
+    },
+    {
+        "code": "20",
+        "name": "Russische Eisenbahnen"
+    },
+    {
+        "code": "rva",
+        "name": "rva"
+    },
+    {
+        "code": "UV",
+        "name": "RVA-Betrieb - Füssen"
+    },
+    {
+        "code": "rvg",
+        "name": "rvg"
+    },
+    {
+        "code": "rvs",
+        "name": "rvs"
+    },
+    {
+        "code": "rvv",
+        "name": "rvv"
+    },
+    {
+        "code": "vgsSBS",
+        "name": "Saarbahn"
+    },
+    {
+        "code": "BD",
+        "name": "Sächsische Dampfeisenbahngesellschaft mbH"
+    },
+    {
+        "code": "OD",
+        "name": "Sächsisch-Oberlausitzer-Eisenbahngesellschaft"
+    },
+    {
+        "code": "857093",
+        "name": "S.A.F. Societa Autoservizi Fontaneto SRL"
+    },
+    {
+        "code": "810007",
+        "name": "Salzburg AG - Salzburger Lokalbahnen"
+    },
+    {
+        "code": "OA",
+        "name": "Salzburger Stadtwerke AG"
+    },
+    {
+        "code": "810015",
+        "name": "Salzkammergutbahn GmbH' U 'www.schafbergbahn.at"
+    },
+    {
+        "code": "860661",
+        "name": "Samsø Rederi"
+    },
+    {
+        "code": "SG",
+        "name": "Sande - Harlesiel - Wangerooge"
+    },
+    {
+        "code": "850240",
+        "name": "Sattel-Hochstuckli AG"
+    },
+    {
+        "code": "850230",
+        "name": "Savognin-Bergbahnen AG"
+    },
+    {
+        "code": "TDHS",
+        "name": "S-Bahn Hannover (Transdev)"
+    },
+    {
+        "code": "853167",
+        "name": "SBB Auslandsverbindungen (KUBUS)"
+    },
+    {
+        "code": "85SEV",
+        "name": "SBB Auto Bahnersatz"
+    },
+    {
+        "code": "857200",
+        "name": "SBB Ersatzverkehr LOS 1"
+    },
+    {
+        "code": "857209",
+        "name": "SBB Ersatzverkehr LOS 10"
+    },
+    {
+        "code": "857210",
+        "name": "SBB Ersatzverkehr LOS 11"
+    },
+    {
+        "code": "857211",
+        "name": "SBB Ersatzverkehr LOS 12"
+    },
+    {
+        "code": "857212",
+        "name": "SBB Ersatzverkehr LOS 13"
+    },
+    {
+        "code": "857213",
+        "name": "SBB Ersatzverkehr LOS 14"
+    },
+    {
+        "code": "857201",
+        "name": "SBB Ersatzverkehr LOS 2"
+    },
+    {
+        "code": "857202",
+        "name": "SBB Ersatzverkehr LOS 3"
+    },
+    {
+        "code": "857203",
+        "name": "SBB Ersatzverkehr LOS 4"
+    },
+    {
+        "code": "857204",
+        "name": "SBB Ersatzverkehr LOS 5"
+    },
+    {
+        "code": "857205",
+        "name": "SBB Ersatzverkehr LOS 6"
+    },
+    {
+        "code": "857206",
+        "name": "SBB Ersatzverkehr LOS 7"
+    },
+    {
+        "code": "857207",
+        "name": "SBB Ersatzverkehr LOS 8"
+    },
+    {
+        "code": "857208",
+        "name": "SBB Ersatzverkehr LOS 9"
+    },
+    {
+        "code": "L7",
+        "name": "SBB GmbH"
+    },
+    {
+        "code": "857231",
+        "name": "SBB Infrastruktur AG Bahnersatz"
+    },
+    {
+        "code": "sbg",
+        "name": "sbg"
+    },
+    {
+        "code": "sbp",
+        "name": "sbp"
+    },
+    {
+        "code": "3251",
+        "name": "Scandlines AB"
+    },
+    {
+        "code": "V7",
+        "name": "Schienenverkehrsgesellschaft Stuttgart' U 'www.svgmbh.com"
+    },
+    {
+        "code": "853186",
+        "name": "Schiff Eglisau-Tössegg"
+    },
+    {
+        "code": "853183",
+        "name": "Schiffahrtsunternehmung Silsersee"
+    },
+    {
+        "code": "IT",
+        "name": "Schiffe der italienischen Staatsbahn"
+    },
+    {
+        "code": "SW",
+        "name": "Schiffe RB11 Schwerin"
+    },
+    {
+        "code": "S0",
+        "name": "Schiffe (SH)"
+    },
+    {
+        "code": "850179",
+        "name": "Schiffsbetrieb Aegerisee"
+    },
+    {
+        "code": "850197",
+        "name": "Schiffsbetrieb Walensee"
+    },
+    {
+        "code": "teg",
+        "name": "Schiffsverkehr Tegernsee"
+    },
+    {
+        "code": "850141",
+        "name": "Schilthornbahn (sbm)"
+    },
+    {
+        "code": "H0",
+        "name": "Schleswig-Holstein-Bahn"
+    },
+    {
+        "code": "810011",
+        "name": "Schneebergbahn"
+    },
+    {
+        "code": "MM",
+        "name": "Schnee-Express"
+    },
+    {
+        "code": "C7",
+        "name": "Schönbuchbahn (WEG)"
+    },
+    {
+        "code": "850301",
+        "name": "Schutt Atzmännig"
+    },
+    {
+        "code": "SAB",
+        "name": "Schwäbische Alb-Bahn"
+    },
+    {
+        "code": "850213",
+        "name": "Schwägalp-Säntis"
+    },
+    {
+        "code": "74",
+        "name": "Schwedische Staatsbahnen"
+    },
+    {
+        "code": "850195",
+        "name": "Schweizerische Bodensee-Schiffahrtsgesellschaft"
+    },
+    {
+        "code": "85",
+        "name": "Schweizerische Bundesbahnen"
+    },
+    {
+        "code": "85L7",
+        "name": "Schweizerische Bundesbahnen im Grenzverkehr"
+    },
+    {
+        "code": "851903",
+        "name": "Schweizerische Bundesbahnen im Grenzverkehr"
+    },
+    {
+        "code": "850102",
+        "name": "Schweizerische Bundesbahnen im Kanton Schaffhausen"
+    },
+    {
+        "code": "85DBSH",
+        "name": "Schweizerische Bundesbahnen im Kanton Schaffhausen"
+    },
+    {
+        "code": "857232",
+        "name": "Schweizerische Südostbahn AG Ersatzverkehr"
+    },
+    {
+        "code": "850082",
+        "name": "Schweizerische Südostbahn (sob)"
+    },
+    {
+        "code": "850223",
+        "name": "Scuol-Ftan-Sent"
+    },
+    {
+        "code": "H6",
+        "name": "Seehäsle (HzL)"
+    },
+    {
+        "code": "850235",
+        "name": "Seilbahn Rickenbach-Rotenfluh/Rotenfluebahn Mythenregion"
+    },
+    {
+        "code": "850347",
+        "name": "Seilbahn Ried Illgau"
+    },
+    {
+        "code": "850202",
+        "name": "Seilbahn Weissenstein AG"
+    },
+    {
+        "code": "853054",
+        "name": "Seilbahngenossenschaft Embd-Schalb"
+    },
+    {
+        "code": "853112",
+        "name": "Seilbahngenossenschaft Golzern"
+    },
+    {
+        "code": "I3",
+        "name": "Selfkantbahn"
+    },
+    {
+        "code": "72",
+        "name": "Serbische Eisenbahnen Zeleznice Srbije"
+    },
+    {
+        "code": "850835",
+        "name": "Service d'automobiles TMR"
+    },
+    {
+        "code": "850818",
+        "name": "Service d'automobiles TPC (aomc auto)"
+    },
+    {
+        "code": "850852",
+        "name": "Service d'automobiles TPC (bvb auto)"
+    },
+    {
+        "code": "850834",
+        "name": "Service d'automobiles TPF"
+    },
+    {
+        "code": "850796",
+        "name": "Service d'automobiles TRN (rvt Auto)"
+    },
+    {
+        "code": "850156",
+        "name": "Service d'automobiles TRN(vr)"
+    },
+    {
+        "code": "850737",
+        "name": "Servizio d'automobili"
+    },
+    {
+        "code": "853042",
+        "name": "Sesselbahn Fatschel-Triemel"
+    },
+    {
+        "code": "853158",
+        "name": "Sesselbahn Feldis-Mutta"
+    },
+    {
+        "code": "853070",
+        "name": "Sesselbahn Kiental-Ramslauenen"
+    },
+    {
+        "code": "853128",
+        "name": "Sesselbahn Krümmenschwil-Rietbach"
+    },
+    {
+        "code": "850221",
+        "name": "Sesselbahn Saas Almagell-Furggstalden"
+    },
+    {
+        "code": "853051",
+        "name": "Sesselbahn St. Moritz Suvretta-Randolins"
+    },
+    {
+        "code": "853151",
+        "name": "Sesselbahn Vals-Gadenstatt"
+    },
+    {
+        "code": "853052",
+        "name": "Sesselbahn Visperterminen-Giw"
+    },
+    {
+        "code": "853129",
+        "name": "Sesselbahn Wildhaus-Gamplüt"
+    },
+    {
+        "code": "rbgSEV",
+        "name": "SEV Baden-Württemberg"
+    },
+    {
+        "code": "BU",
+        "name": "SEV RB15 Thueringen Busse u. Schienenersatzverkehr"
+    },
+    {
+        "code": "S8",
+        "name": "SEV S-Bahn München"
+    },
+    {
+        "code": "857SIB",
+        "name": "SIBRA"
+    },
+    {
+        "code": "850142",
+        "name": "Sierre-Montana-Crans"
+    },
+    {
+        "code": "850078",
+        "name": "Sihltal-Zürich-Uetliberg-Bahn"
+    },
+    {
+        "code": "857251",
+        "name": "Sihltal-Zürich-Uetliberg-Bahn Ersatzverkehr"
+    },
+    {
+        "code": "3781",
+        "name": "SJ NORGE"
+    },
+    {
+        "code": "74X045",
+        "name": "Skånetrafiken"
+    },
+    {
+        "code": "743126",
+        "name": "Skånetrafiken Öresundståg"
+    },
+    {
+        "code": "3126",
+        "name": "Skånetrafiken Öresundståg"
+    },
+    {
+        "code": "857030",
+        "name": "Skilift Schilt AG 8753 Mollis"
+    },
+    {
+        "code": "51SKPN",
+        "name": "SKPL Cargo Sp. z o. o."
+    },
+    {
+        "code": "51SKP",
+        "name": "SKPL Cargo Sp. z o. o."
+    },
+    {
+        "code": "51SKPR",
+        "name": "SKPL Cargo Sp. z o. o."
+    },
+    {
+        "code": "3644",
+        "name": "Slezské zemské dráhy"
+    },
+    {
+        "code": "3175",
+        "name": "Slezské zemské dráhy"
+    },
+    {
+        "code": "79",
+        "name": "Slowenische Eisenbahn"
+    },
+    {
+        "code": "743051",
+        "name": "Snälltåget"
+    },
+    {
+        "code": "rbrSNB",
+        "name": "SNB Spree-Neiße-Busverkehr"
+    },
+    {
+        "code": "rbr003",
+        "name": "SNB Spree-Neiße-Busverkehr"
+    },
+    {
+        "code": "vbb069",
+        "name": "SNB Spree-Neiße-Busverkehr"
+    },
+    {
+        "code": "87PF",
+        "name": "SNCF TOTO"
+    },
+    {
+        "code": "87DE",
+        "name": "SNCF Voyages Deutschland"
+    },
+    {
+        "code": "3393",
+        "name": "SNCF Voyages Deutschland"
+    },
+    {
+        "code": "sng",
+        "name": "sng"
+    },
+    {
+        "code": "snh",
+        "name": "snh"
+    },
+    {
+        "code": "857048",
+        "name": "SOB Bus Fahrplanbedürfnisse"
+    },
+    {
+        "code": "857218",
+        "name": "SOB Ersatzverkehr LOS 1"
+    },
+    {
+        "code": "857219",
+        "name": "SOB Ersatzverkehr LOS 2"
+    },
+    {
+        "code": "857220",
+        "name": "SOB Ersatzverkehr LOS 3"
+    },
+    {
+        "code": "857224",
+        "name": "SOB Ersatzverkehr LOS 4"
+    },
+    {
+        "code": "850371",
+        "name": "Société coopérative du Chemin de fer - Musée Blonay-Chamby"
+    },
+    {
+        "code": "850719",
+        "name": "Société des Auto-transports du Pied du Jura Vaudois"
+    },
+    {
+        "code": "850199",
+        "name": "Société des Mouettes Genevoises Navigation"
+    },
+    {
+        "code": "SN",
+        "name": "Société Nationale des Chemins de fer Français"
+    },
+    {
+        "code": "850283",
+        "name": "Sörenberg-Brienzer Rothorn"
+    },
+    {
+        "code": "70SE-S",
+        "name": "South Eastern"
+    },
+    {
+        "code": "70SE",
+        "name": "South Eastern"
+    },
+    {
+        "code": "70SE-X",
+        "name": "South Eastern"
+    },
+    {
+        "code": "70SE-J",
+        "name": "South Eastern"
+    },
+    {
+        "code": "70SE-Q",
+        "name": "South Eastern"
+    },
+    {
+        "code": "70SE-W",
+        "name": "South Eastern"
+    },
+    {
+        "code": "70SE-C",
+        "name": "South Eastern (C)"
+    },
+    {
+        "code": "70SE-F",
+        "name": "South Eastern (F)"
+    },
+    {
+        "code": "70SE-G",
+        "name": "South Eastern (G)"
+    },
+    {
+        "code": "70SE-K",
+        "name": "South Eastern (K)"
+    },
+    {
+        "code": "70SE-L",
+        "name": "South Eastern (L)"
+    },
+    {
+        "code": "70SE-M",
+        "name": "South Eastern (M)"
+    },
+    {
+        "code": "70SE-N",
+        "name": "South Eastern (N)"
+    },
+    {
+        "code": "70SE-P",
+        "name": "South Eastern (P)"
+    },
+    {
+        "code": "70SE-V",
+        "name": "South Eastern (V)"
+    },
+    {
+        "code": "70SE-Y",
+        "name": "South Eastern (Y)"
+    },
+    {
+        "code": "70SW-C",
+        "name": "South Western Railway"
+    },
+    {
+        "code": "70SW-W",
+        "name": "South Western Railway"
+    },
+    {
+        "code": "70SW-X",
+        "name": "South Western Railway"
+    },
+    {
+        "code": "70SW-Q",
+        "name": "South Western Railway"
+    },
+    {
+        "code": "70SW-Y",
+        "name": "South Western Railway"
+    },
+    {
+        "code": "70SW",
+        "name": "South Western Railway"
+    },
+    {
+        "code": "70SW-A",
+        "name": "South Western Railway (A)"
+    },
+    {
+        "code": "70SW-F",
+        "name": "South Western Railway (F)"
+    },
+    {
+        "code": "70SW-G",
+        "name": "South Western Railway (G)"
+    },
+    {
+        "code": "70SW-J",
+        "name": "South Western Railway (J)"
+    },
+    {
+        "code": "70SW-K",
+        "name": "South Western Railway (K)"
+    },
+    {
+        "code": "70SW-L",
+        "name": "South Western Railway (L)"
+    },
+    {
+        "code": "70SW-M",
+        "name": "South Western Railway (M)"
+    },
+    {
+        "code": "70SW-N",
+        "name": "South Western Railway (N)"
+    },
+    {
+        "code": "70SW-S",
+        "name": "South Western Railway (S)"
+    },
+    {
+        "code": "70SW-V",
+        "name": "South Western Railway (V)"
+    },
+    {
+        "code": "70SN-X",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-J",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-G",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-N",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-F",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-A",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-L",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-Q",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-W",
+        "name": "Southern"
+    },
+    {
+        "code": "70SN-C",
+        "name": "Southern (C)"
+    },
+    {
+        "code": "70SN-M",
+        "name": "Southern (M)"
+    },
+    {
+        "code": "70SN-P",
+        "name": "Southern (P)"
+    },
+    {
+        "code": "70SN-S",
+        "name": "Southern (S)"
+    },
+    {
+        "code": "70SN-V",
+        "name": "Southern (V)"
+    },
+    {
+        "code": "70SN-Y",
+        "name": "Southern (Y)"
+    },
+    {
+        "code": "71",
+        "name": "Spanische Eisenbahnen"
+    },
+    {
+        "code": "853130",
+        "name": "Sportbahnen Amden"
+    },
+    {
+        "code": "853063",
+        "name": "Sportbahnen Bellwald Goms AG"
+    },
+    {
+        "code": "850336",
+        "name": "Sportbahnen Bergün"
+    },
+    {
+        "code": "853168",
+        "name": "Sportbahnen Braunwald"
+    },
+    {
+        "code": "850111",
+        "name": "Sportbahnen Davos"
+    },
+    {
+        "code": "853139",
+        "name": "Sportbahnen Elm"
+    },
+    {
+        "code": "853135",
+        "name": "Sportbahnen Kerenzerberg GmbH"
+    },
+    {
+        "code": "853091",
+        "name": "Sportbahnen Melchsee-Frutt (ldb)"
+    },
+    {
+        "code": "850222",
+        "name": "Sportbahnen Melchsee-Frutt (lsm)"
+    },
+    {
+        "code": "853222",
+        "name": "Sportbahnen Melchsee-Frutt (lsm) INFO+"
+    },
+    {
+        "code": "850224",
+        "name": "Sportbahnen Pischa"
+    },
+    {
+        "code": "853050",
+        "name": "Sportbahnen Unterbäch AG"
+    },
+    {
+        "code": "KG",
+        "name": "St. Goarshausen Rheinfähre"
+    },
+    {
+        "code": "KS",
+        "name": "Staatl. Schiffahrt Starnberger See"
+    },
+    {
+        "code": "KK",
+        "name": "Staatl. Schifffahrt Koenigssee"
+    },
+    {
+        "code": "KT",
+        "name": "Staatl. Schifffahrt Tegernsee"
+    },
+    {
+        "code": "KA",
+        "name": "Staatliche Schiffahrt Ammersee"
+    },
+    {
+        "code": "30",
+        "name": "Staatsbahn Nordkorea"
+    },
+    {
+        "code": "lif",
+        "name": "Stadt- und Landkreisverkehr Lichtenfels"
+    },
+    {
+        "code": "sad",
+        "name": "Stadt- und Regionalverkehr Schwandorf"
+    },
+    {
+        "code": "850721",
+        "name": "Städt. Verkehrsbetriebe Bern, Konolfingen-Münsingen-Belp (BERNMOBIL)"
+    },
+    {
+        "code": "850766",
+        "name": "Stadtbus Chur"
+    },
+    {
+        "code": "850797",
+        "name": "Stadtbus Frauenfeld"
+    },
+    {
+        "code": "vsh010",
+        "name": "Stadtbus Schwäbisch Hall"
+    },
+    {
+        "code": "850882",
+        "name": "Stadtbus Winterthur"
+    },
+    {
+        "code": "MD",
+        "name": "Städtebahn Sachsen"
+    },
+    {
+        "code": "MDRB",
+        "name": "Städtebahn Sachsen (RB)"
+    },
+    {
+        "code": "MDRE",
+        "name": "Städtebahn Sachsen (RE)"
+    },
+    {
+        "code": "HD",
+        "name": "Städteexpress Sachsen"
+    },
+    {
+        "code": "HD",
+        "name": "Städteexpress Sachsen"
+    },
+    {
+        "code": "850106",
+        "name": "Städtische Verkehrsbetriebe Bern"
+    },
+    {
+        "code": "850827",
+        "name": "Städtische Verkehrsbetriebe Bern"
+    },
+    {
+        "code": "wen",
+        "name": "Stadtverkehr (Oberpfalz)"
+    },
+    {
+        "code": "svr",
+        "name": "Stadtverkehr Rosenheim"
+    },
+    {
+        "code": "bam",
+        "name": "Stadtwerke Bamberg"
+    },
+    {
+        "code": "S3",
+        "name": "Stadtwerke Bonn"
+    },
+    {
+        "code": "swk",
+        "name": "Stadtwerke Konstanz"
+    },
+    {
+        "code": "las",
+        "name": "Stadtwerke Landshut"
+    },
+    {
+        "code": "ssw",
+        "name": "Stadtwerke Schweinfurt"
+    },
+    {
+        "code": "str",
+        "name": "Stadtwerke Straubing"
+    },
+    {
+        "code": "850280",
+        "name": "Stalden-Gspon"
+    },
+    {
+        "code": "850291",
+        "name": "Staldenried-Gspon"
+    },
+    {
+        "code": "850145",
+        "name": "Stanserhornbahn"
+    },
+    {
+        "code": "W8",
+        "name": "Staudenbahn KBS 12981 Museumsbahn Augsburg Hbf - Markt Wald"
+    },
+    {
+        "code": "850256",
+        "name": "Stechelberg-Mürren-Schilthorn (lsms)"
+    },
+    {
+        "code": "3613",
+        "name": "Steiermarkbahn und Bus GmbH' U 'www.steiermarkbahn.at"
+    },
+    {
+        "code": "OS",
+        "name": "Steiermärkische Landesbahnen"
+    },
+    {
+        "code": "810012",
+        "name": "Steiermärkische Landesbahnen' U 'www.stlb.at"
+    },
+    {
+        "code": "70QS-G",
+        "name": "Stena Line (Dutch&Irish Sea Service)"
+    },
+    {
+        "code": "70QS",
+        "name": "Stena Line (Dutch&Irish Sea Service)"
+    },
+    {
+        "code": "70QS-L",
+        "name": "Stena Line (Dutch&Irish Sea Service)"
+    },
+    {
+        "code": "70QS-Y",
+        "name": "Stena Line (Dutch&Irish Sea Service)"
+    },
+    {
+        "code": "FN",
+        "name": "Stena Line Kiel - Goeteborg"
+    },
+    {
+        "code": "FW",
+        "name": "Stena Sealink"
+    },
+    {
+        "code": "OH",
+        "name": "Stern und Hafferl, Gmunden"
+    },
+    {
+        "code": "810008",
+        "name": "Stern und Hafferl Gmunden' U 'www.stern-verkehr.at"
+    },
+    {
+        "code": "853200",
+        "name": "Stiftung Paradies"
+    },
+    {
+        "code": "74X044",
+        "name": "Stockholm Transport"
+    },
+    {
+        "code": "850112",
+        "name": "Stoosbahnen AG"
+    },
+    {
+        "code": "853102",
+        "name": "Stoosbahnen AG"
+    },
+    {
+        "code": "FV",
+        "name": "Stralsund - Hiddensee"
+    },
+    {
+        "code": "OU",
+        "name": "Stubaitalbahn"
+    },
+    {
+        "code": "rbgSBG",
+        "name": "Südbadenbus"
+    },
+    {
+        "code": "rbgAST",
+        "name": "Südbadenbus (AST)"
+    },
+    {
+        "code": "85sbg",
+        "name": "Südbadenbus GmbH"
+    },
+    {
+        "code": "SB",
+        "name": "Süd-Thüringen-Bahn GmbH (RB)"
+    },
+    {
+        "code": "SBX",
+        "name": "Süd-Thüringen-Bahn GmbH (RE)"
+    },
+    {
+        "code": "850704",
+        "name": "Südtiroler Transportstrukturen AG"
+    },
+    {
+        "code": "rvsSEV",
+        "name": "Südwestbus"
+    },
+    {
+        "code": "rbgRVS",
+        "name": "Südwestbus"
+    },
+    {
+        "code": "rbgRVs",
+        "name": "Südwestbus"
+    },
+    {
+        "code": "857047",
+        "name": "Sumvitg Turissem"
+    },
+    {
+        "code": "850249",
+        "name": "Surlej-Silvaplana-Corvatsch"
+    },
+    {
+        "code": "860603",
+        "name": "Svendborg Havn, Færge- og Sundfart"
+    },
+    {
+        "code": "860604",
+        "name": "Svendborg Havn, Færge- og Sundfart"
+    },
+    {
+        "code": "svg",
+        "name": "svg"
+    },
+    {
+        "code": "ak_SVG",
+        "name": "SVG Sylter Verkehrsgesellschaft"
+    },
+    {
+        "code": "svv",
+        "name": "svv"
+    },
+    {
+        "code": "SBSBUS",
+        "name": "SWEG Bahn Stuttgart GmbH"
+    },
+    {
+        "code": "SBSIRE",
+        "name": "SWEG Bahn Stuttgart GmbH"
+    },
+    {
+        "code": "SBSMEX",
+        "name": "SWEG Bahn Stuttgart GmbH"
+    },
+    {
+        "code": "SBSRB",
+        "name": "SWEG Bahn Stuttgart GmbH"
+    },
+    {
+        "code": "SBSRE",
+        "name": "SWEG Bahn Stuttgart GmbH"
+    },
+    {
+        "code": "AB",
+        "name": "SWEG Bahn Stuttgart GmbH"
+    },
+    {
+        "code": "ABIRE",
+        "name": "SWEG Bahn Stuttgart GmbH (IRE)"
+    },
+    {
+        "code": "ABRB",
+        "name": "SWEG Bahn Stuttgart GmbH (RB)"
+    },
+    {
+        "code": "ABRE",
+        "name": "SWEG Bahn Stuttgart GmbH (RE)"
+    },
+    {
+        "code": "N6",
+        "name": "SWEG Südwestdeutsche Landesverkehrs GmbH (Breisgau-S-Bahn)"
+    },
+    {
+        "code": "swgSEV",
+        "name": "SWEG Südwestdeutsche Landesverkehrsgesellschaft (SEV)"
+    },
+    {
+        "code": "S6",
+        "name": "SWEG Südwestdeutsche Landesverkehrs-GmbH"
+    },
+    {
+        "code": "swg",
+        "name": "swg"
+    },
+    {
+        "code": "swh",
+        "name": "swh"
+    },
+    {
+        "code": "swm",
+        "name": "swm"
+    },
+    {
+        "code": "swp",
+        "name": "swp"
+    },
+    {
+        "code": "swt",
+        "name": "swt"
+    },
+    {
+        "code": "80SSP",
+        "name": "Sylt Shuttle Plus"
+    },
+    {
+        "code": "840400",
+        "name": "Syntus"
+    },
+    {
+        "code": "97",
+        "name": "Syrian Railways (CFS) Chemins de fer syriens"
+    },
+    {
+        "code": "51SKMP",
+        "name": "Szybka Kolej Miejska w Trójmiescie"
+    },
+    {
+        "code": "1351",
+        "name": "Szybka Kolej Miejska w Trójmiescie"
+    },
+    {
+        "code": "51SKM",
+        "name": "Szybka Kolej Miejska w Trójmiescie"
+    },
+    {
+        "code": "51SKMS",
+        "name": "Szybka Kolej Miejska w Trójmiescie"
+    },
+    {
+        "code": "51SKW",
+        "name": "Szybka Kolej Miejska w Warszawie"
+    },
+    {
+        "code": "51SKWL",
+        "name": "Szybka Kolej Miejska w Warszawie"
+    },
+    {
+        "code": "66",
+        "name": "Tadschikische Eisenbahn"
+    },
+    {
+        "code": "5150",
+        "name": "Tåg i Bergslagen"
+    },
+    {
+        "code": "3550",
+        "name": "Tågåkeriet i Bergslagen"
+    },
+    {
+        "code": "74X064",
+        "name": "Tågåkeriet i Bergslagen"
+    },
+    {
+        "code": "T3",
+        "name": "TBR GmbH Gangelt"
+    },
+    {
+        "code": "850217",
+        "name": "Télé Champéry - Crosets Portes du Soleil SA"
+    },
+    {
+        "code": "850331",
+        "name": "Télé Champéry - Crosets Portes du Soleil SA (tps)"
+    },
+    {
+        "code": "853008",
+        "name": "Télécabine Charmey-Vounetse"
+    },
+    {
+        "code": "850314",
+        "name": "Télécabine Vercorin-Crêt-du-Midi"
+    },
+    {
+        "code": "853258",
+        "name": "TéléCharmey SA"
+    },
+    {
+        "code": "850241",
+        "name": "TéléDiablerets SA"
+    },
+    {
+        "code": "850233",
+        "name": "Télé-Leysin-Col des Mosses - La Lécherette SA"
+    },
+    {
+        "code": "850305",
+        "name": "TéléMarécottes"
+    },
+    {
+        "code": "850330",
+        "name": "Télémorgins SA"
+    },
+    {
+        "code": "850277",
+        "name": "Téléphérique Dorénaz-Champex d Alesse/Commune de Dorénaz"
+    },
+    {
+        "code": "850308",
+        "name": "Téléphérique Zinal-Sorebois"
+    },
+    {
+        "code": "853003",
+        "name": "Télésiège Buttes-La Robella"
+    },
+    {
+        "code": "853024",
+        "name": "Télésiège Champex-La Breya"
+    },
+    {
+        "code": "853033",
+        "name": "Télésiège Lana-La Meina"
+    },
+    {
+        "code": "853040",
+        "name": "Télésiège Ovronnaz-Jorasse"
+    },
+    {
+        "code": "853031",
+        "name": "Télé-Thyon SA"
+    },
+    {
+        "code": "853021",
+        "name": "Télé-Torgon SA (tpcj)"
+    },
+    {
+        "code": "853020",
+        "name": "Télé-Torgon SA (tpct)"
+    },
+    {
+        "code": "850311",
+        "name": "Téléverbier"
+    },
+    {
+        "code": "853029",
+        "name": "Téléveysonnaz SA"
+    },
+    {
+        "code": "853013",
+        "name": "Télé-Villars-Gryon"
+    },
+    {
+        "code": "T1",
+        "name": "Teutoburger Wald-Eisenbahn"
+    },
+    {
+        "code": "T2",
+        "name": "Teuto-Express"
+    },
+    {
+        "code": "tgo",
+        "name": "tgo"
+    },
+    {
+        "code": "BM",
+        "name": "Thale - Hexentanzplatz"
+    },
+    {
+        "code": "9T",
+        "name": "THALYS"
+    },
+    {
+        "code": "70TL",
+        "name": "Thameslink"
+    },
+    {
+        "code": "70TL-A",
+        "name": "Thameslink (A)"
+    },
+    {
+        "code": "70TL-C",
+        "name": "Thameslink (C)"
+    },
+    {
+        "code": "70TL-G",
+        "name": "Thameslink (G)"
+    },
+    {
+        "code": "70TL-J",
+        "name": "Thameslink (J)"
+    },
+    {
+        "code": "70TL-L",
+        "name": "Thameslink (L)"
+    },
+    {
+        "code": "70TL-M",
+        "name": "Thameslink (M)"
+    },
+    {
+        "code": "70TL-N",
+        "name": "Thameslink (N)"
+    },
+    {
+        "code": "70TL-P",
+        "name": "Thameslink (P)"
+    },
+    {
+        "code": "70TL-Q",
+        "name": "Thameslink (Q)"
+    },
+    {
+        "code": "70TL-S",
+        "name": "Thameslink (S)"
+    },
+    {
+        "code": "70TL-U",
+        "name": "Thameslink (U)"
+    },
+    {
+        "code": "70TL-V",
+        "name": "Thameslink (V)"
+    },
+    {
+        "code": "70TL-W",
+        "name": "Thameslink (W)"
+    },
+    {
+        "code": "70TL-X",
+        "name": "Thameslink (X)"
+    },
+    {
+        "code": "70TL-Y",
+        "name": "Thameslink (Y)"
+    },
+    {
+        "code": "70TL-Z",
+        "name": "Thameslink (Z)"
+    },
+    {
+        "code": "3216",
+        "name": "Thello"
+    },
+    {
+        "code": "850853",
+        "name": "Theytaz Excursions Sion"
+    },
+    {
+        "code": "853032",
+        "name": "Theytaz Excursions Sion"
+    },
+    {
+        "code": "850065",
+        "name": "THURBO"
+    },
+    {
+        "code": "857233",
+        "name": "THURBO AG Ersatzverkehr"
+    },
+    {
+        "code": "857221",
+        "name": "THURBO Ersatzverkehr LOS 1"
+    },
+    {
+        "code": "857222",
+        "name": "THURBO Ersatzverkehr LOS 2"
+    },
+    {
+        "code": "TU",
+        "name": "Thüringerwaldbahn Gotha GmbH"
+    },
+    {
+        "code": "tic",
+        "name": "tic"
+    },
+    {
+        "code": "857257",
+        "name": "TMR Ersatzverkehr"
+    },
+    {
+        "code": "850113",
+        "name": "Toggenburg Bergbahnen Unterwasser"
+    },
+    {
+        "code": "850297",
+        "name": "Torrent-Bahnen Leukerbad-Albinen AG"
+    },
+    {
+        "code": "UL",
+        "name": "TOURING-LUFTHANSA-AIRPORT-BUS"
+    },
+    {
+        "code": "BO",
+        "name": "Touristik-Eisenbahn Lüneburger Heide GmbH' U 'www.heide-express.de"
+    },
+    {
+        "code": "857223",
+        "name": "TPF Ersatzverkehr LOS 1"
+    },
+    {
+        "code": "TD",
+        "name": "Traditionsbahn "
+    },
+    {
+        "code": "OF",
+        "name": "Traditionsbahn Radebeul"
+    },
+    {
+        "code": "X5",
+        "name": "Traditionsbetrieb mit Dampflok"
+    },
+    {
+        "code": "857088",
+        "name": "Trägerverein Historische Postautolinie"
+    },
+    {
+        "code": "TLG",
+        "name": "TrainLog GmbH' U 'train-log.com"
+    },
+    {
+        "code": "TR",
+        "name": "TRANS REGIO"
+    },
+    {
+        "code": "850610",
+        "name": "Transdev Haute Savoie, SARL"
+    },
+    {
+        "code": "CX",
+        "name": "Transdev Mitteldeutschland GmbH"
+    },
+    {
+        "code": "CXRB",
+        "name": "Transdev Mitteldeutschland GmbH (RB)"
+    },
+    {
+        "code": "CXRE",
+        "name": "Transdev Mitteldeutschland GmbH (RE)"
+    },
+    {
+        "code": "70TP",
+        "name": "TransPennine Express"
+    },
+    {
+        "code": "70TP-S",
+        "name": "TransPennine Express"
+    },
+    {
+        "code": "70TP-G",
+        "name": "TransPennine Express"
+    },
+    {
+        "code": "70TP-Y",
+        "name": "TransPennine Express"
+    },
+    {
+        "code": "70TP-N",
+        "name": "TransPennine Express"
+    },
+    {
+        "code": "70TP-C",
+        "name": "TransPennine Express (C)"
+    },
+    {
+        "code": "70TP-F",
+        "name": "TransPennine Express (F)"
+    },
+    {
+        "code": "70TP-J",
+        "name": "TransPennine Express (J)"
+    },
+    {
+        "code": "70TP-K",
+        "name": "TransPennine Express (K)"
+    },
+    {
+        "code": "70TP-L",
+        "name": "TransPennine Express (L)"
+    },
+    {
+        "code": "70TP-M",
+        "name": "TransPennine Express (M)"
+    },
+    {
+        "code": "70TP-P",
+        "name": "TransPennine Express (P)"
+    },
+    {
+        "code": "70TP-V",
+        "name": "TransPennine Express (V)"
+    },
+    {
+        "code": "70TP-X",
+        "name": "TransPennine Express (X)"
+    },
+    {
+        "code": "70AW",
+        "name": "Transport for Wales"
+    },
+    {
+        "code": "70AW-C",
+        "name": "Transport for Wales (C)"
+    },
+    {
+        "code": "70AW-F",
+        "name": "Transport for Wales (F)"
+    },
+    {
+        "code": "70AW-G",
+        "name": "Transport for Wales (G)"
+    },
+    {
+        "code": "70AW-J",
+        "name": "Transport for Wales (J)"
+    },
+    {
+        "code": "70AW-K",
+        "name": "Transport for Wales (K)"
+    },
+    {
+        "code": "70AW-L",
+        "name": "Transport for Wales (L)"
+    },
+    {
+        "code": "70AW-N",
+        "name": "Transport for Wales (N)"
+    },
+    {
+        "code": "70AW-P",
+        "name": "Transport for Wales (P)"
+    },
+    {
+        "code": "70AW-Q",
+        "name": "Transport for Wales (Q)"
+    },
+    {
+        "code": "70AW-S",
+        "name": "Transport for Wales (S)"
+    },
+    {
+        "code": "70AW-V",
+        "name": "Transport for Wales (V)"
+    },
+    {
+        "code": "70AW-W",
+        "name": "Transport for Wales (W)"
+    },
+    {
+        "code": "70AW-X",
+        "name": "Transport for Wales (X)"
+    },
+    {
+        "code": "70AW-Y",
+        "name": "Transport for Wales (Y)"
+    },
+    {
+        "code": "850151",
+        "name": "Transport publics de la Région Lausannoise"
+    },
+    {
+        "code": "85F153",
+        "name": "Transport Publics Neuchâtelois SA"
+    },
+    {
+        "code": "850029",
+        "name": "Transports de la région Morges-Bière-Cossonay"
+    },
+    {
+        "code": "850344",
+        "name": "Transports de la Région Morges-Bière-Cossonay"
+    },
+    {
+        "code": "850061",
+        "name": "Transports de Martigny et Régions (mc)"
+    },
+    {
+        "code": "850738",
+        "name": "Transports Publics de la Région Nyonnaise"
+    },
+    {
+        "code": "850776",
+        "name": "Transports Publics de l'agglomération d'Annemasse"
+    },
+    {
+        "code": "857TAC",
+        "name": "Transports Publics de l'agglomération d'Annemasse"
+    },
+    {
+        "code": "850023",
+        "name": "Transports Publics du Chablais (al)"
+    },
+    {
+        "code": "850024",
+        "name": "Transports Publics du Chablais (aomc)"
+    },
+    {
+        "code": "850027",
+        "name": "Transports Publics du Chablais (asd)"
+    },
+    {
+        "code": "850039",
+        "name": "Transports Publics du Chablais (bvb)"
+    },
+    {
+        "code": "850053",
+        "name": "Transports publics fribourgeois"
+    },
+    {
+        "code": "853004",
+        "name": "Transports publics fribourgeois"
+    },
+    {
+        "code": "853053",
+        "name": "Transports publics fribourgeois INFO+"
+    },
+    {
+        "code": "850881",
+        "name": "Transports Publics Genevois"
+    },
+    {
+        "code": "85S153",
+        "name": "Transports Publics Neuchâtelois SA"
+    },
+    {
+        "code": "850044",
+        "name": "Transports Publics Neuchâtelois SA (cmn)"
+    },
+    {
+        "code": "850073",
+        "name": "Transports Publics Neuchâtelois SA (rvt)"
+    },
+    {
+        "code": "850792",
+        "name": "Transports Publics Neuchâtelois SA (tc)"
+    },
+    {
+        "code": "850153",
+        "name": "Transports Publics Neuchâtelois SA (tn)"
+    },
+    {
+        "code": "850876",
+        "name": "Transports publics Vevey-Montreux-Chillon-Villeneuve"
+    },
+    {
+        "code": "850868",
+        "name": "Transports Vallée de Joux-Yverdon-Ste-Croix (auto ystec)"
+    },
+    {
+        "code": "850067",
+        "name": "Transports Vallée de Joux-Yverdon-Ste-Croix (oc)"
+    },
+    {
+        "code": "859020",
+        "name": "Transports Vallée de Joux-Yverdon-Ste-Croix (oc/bus)"
+    },
+    {
+        "code": "850069",
+        "name": "Transports Vallée de Joux-Yverdon-Ste-Croix (pbr)"
+    },
+    {
+        "code": "850895",
+        "name": "Transports Vallée de Joux-Yverdon-Ste-Croix (tpyg)"
+    },
+    {
+        "code": "850097",
+        "name": "Transports Vallée de Joux-Yverdon-Ste-Croix (ystec)"
+    },
+    {
+        "code": "850705",
+        "name": "Trasporti Pubblici Città di Mendrisio"
+    },
+    {
+        "code": "850955",
+        "name": "Trasporti Pubblici Luganesi"
+    },
+    {
+        "code": "853955",
+        "name": "Trasporti Pubblici Luganesi INFO+"
+    },
+    {
+        "code": "850154",
+        "name": "Treib-Seelisberg-Bahn"
+    },
+    {
+        "code": "850420",
+        "name": "Treni Regionali Ticino Lombardia"
+    },
+    {
+        "code": "3270",
+        "name": "TRENORD S.r.l."
+    },
+    {
+        "code": "TRI",
+        "name": "TRI Train Rental GmbH"
+    },
+    {
+        "code": "TL",
+        "name": "Triangula, Verkehre für Dritte II' U 'www.tria-log.de"
+    },
+    {
+        "code": "LD",
+        "name": "TRILEX -  Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "LDTLX",
+        "name": "Trilex - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "LDTL",
+        "name": "Trilex - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "857255",
+        "name": "TRN Ersatzverkehr"
+    },
+    {
+        "code": "T7",
+        "name": "Trossinger Eisenbahn' U 'www.trossinger-eisenbahn.de"
+    },
+    {
+        "code": "54A8N",
+        "name": "Tschechische Bahnen"
+    },
+    {
+        "code": "54",
+        "name": "Tschechische Bahnen"
+    },
+    {
+        "code": "853001",
+        "name": "Tschentenbahnen Adelboden"
+    },
+    {
+        "code": "850613",
+        "name": "Tschentenbahnen AG"
+    },
+    {
+        "code": "FU",
+        "name": "TS-Line Sassnitz - Ronne (Bornholm)"
+    },
+    {
+        "code": "FT",
+        "name": "TS-Line Sassnitz - Trelleborg"
+    },
+    {
+        "code": "tsv",
+        "name": "tsv"
+    },
+    {
+        "code": "FI",
+        "name": "TT-Line Luebeck-Travemuende - Trelleborg"
+    },
+    {
+        "code": "FS",
+        "name": "TT-Line Rostock - Ronne (Bornholm)"
+    },
+    {
+        "code": "FR",
+        "name": "TT-Line Rostock - Trelleborg"
+    },
+    {
+        "code": "tub",
+        "name": "tub"
+    },
+    {
+        "code": "75",
+        "name": "Türkiye Cumhuriyeti Devlet Demiryollari"
+    },
+    {
+        "code": "67",
+        "name": "Turkmenische Eisenbahn"
+    },
+    {
+        "code": "850290",
+        "name": "Turtmann-Unterems-Oberems"
+    },
+    {
+        "code": "tut",
+        "name": "tut"
+    },
+    {
+        "code": "SS",
+        "name": "Ueberlingen - Bodman (Bodensee)"
+    },
+    {
+        "code": "U7",
+        "name": "UEF Eisenbahn-Verkehrsgesellschaft mbH"
+    },
+    {
+        "code": "22",
+        "name": "Ukrainische Eisenbahn"
+    },
+    {
+        "code": "55",
+        "name": "Ungarische Staatseisenbahnen"
+    },
+    {
+        "code": "850193",
+        "name": "Untersee und Rhein"
+    },
+    {
+        "code": "NYUEX",
+        "name": "Urlaubs-Express"
+    },
+    {
+        "code": "UW",
+        "name": "Usedomer Bäderbahn"
+    },
+    {
+        "code": "rmpUBB",
+        "name": "Usedomer Bäderbahn GmbH (Bus)"
+    },
+    {
+        "code": "webUET",
+        "name": "üstra Hannoversche Verkehrsbetriebe AG (Tram)"
+    },
+    {
+        "code": "vu_VAB",
+        "name": "VAB Aschaffenburg"
+    },
+    {
+        "code": "vag",
+        "name": "vag"
+    },
+    {
+        "code": "853026",
+        "name": "Val Sporz-Piz Scalottas"
+    },
+    {
+        "code": "850316",
+        "name": "Valbianca SA Airolo"
+    },
+    {
+        "code": "840054",
+        "name": "Valleilijn"
+    },
+    {
+        "code": "74X035",
+        "name": "Värmlandstrafik"
+    },
+    {
+        "code": "vbb",
+        "name": "vbb"
+    },
+    {
+        "code": "857075",
+        "name": "VBL Transport AG Luzern"
+    },
+    {
+        "code": "vbn",
+        "name": "vbn"
+    },
+    {
+        "code": "C4",
+        "name": "vectus Verkehrsgesellschaft"
+    },
+    {
+        "code": "A5",
+        "name": "Veniro"
+    },
+    {
+        "code": "840700",
+        "name": "Veolia Nederland"
+    },
+    {
+        "code": "HX",
+        "name": "Veolia Verkehr Sachsen-Anhalt (Harz-Elbe-Express)"
+    },
+    {
+        "code": "850279",
+        "name": "Verdasio-Rasa"
+    },
+    {
+        "code": "V2",
+        "name": "Verden-Walsroder Eisenbahn GmbH' U 'www.vwe-verden.de"
+    },
+    {
+        "code": "853205",
+        "name": "Verein Bus alpin"
+    },
+    {
+        "code": "857081",
+        "name": "Verein Naturpark Beverin"
+    },
+    {
+        "code": "VD",
+        "name": "Verein Sächsischer Eisenbahnfreunde' U 'www.vse-eisenbahnmuseum-schwarzenberg.de"
+    },
+    {
+        "code": "M4",
+        "name": "Verein Sächsischer Eisenbahnfreunde' U 'www.vse-eisenbahnmuseum-schwarzenberg.de"
+    },
+    {
+        "code": "I2",
+        "name": "Verein Vennbahn e. V., Stolberg"
+    },
+    {
+        "code": "850740",
+        "name": "Verkehrsbetrieb der Landschaft Davos"
+    },
+    {
+        "code": "850805",
+        "name": "Verkehrsbetrieb LIECHTENSTEINmobil"
+    },
+    {
+        "code": "850889",
+        "name": "Verkehrsbetriebe der Stadt Biel"
+    },
+    {
+        "code": "850885",
+        "name": "Verkehrsbetriebe der Stadt St.Gallen"
+    },
+    {
+        "code": "850773",
+        "name": "Verkehrsbetriebe Glattal"
+    },
+    {
+        "code": "850799",
+        "name": "Verkehrsbetriebe Herisau"
+    },
+    {
+        "code": "850727",
+        "name": "Verkehrsbetriebe Kreuzlingen"
+    },
+    {
+        "code": "850820",
+        "name": "Verkehrsbetriebe Luzern"
+    },
+    {
+        "code": "850836",
+        "name": "Verkehrsbetriebe Schaffhausen"
+    },
+    {
+        "code": "850146",
+        "name": "Verkehrsbetriebe STI AG"
+    },
+    {
+        "code": "850849",
+        "name": "Verkehrsbetriebe Zürich"
+    },
+    {
+        "code": "853849",
+        "name": "Verkehrsbetriebe Zürich INFO+"
+    },
+    {
+        "code": "850838",
+        "name": "Verkehrsbetriebe Zürichsee und Oberland"
+    },
+    {
+        "code": "L0",
+        "name": "Verkehrsfreunde Lueneburg e.V."
+    },
+    {
+        "code": "vmo",
+        "name": "Verkehrsgemeinschaft Müritz-Oderhaff"
+    },
+    {
+        "code": "nvp",
+        "name": "Verkehrsgemeinschaft Nordvorpommern"
+    },
+    {
+        "code": "vws",
+        "name": "Verkehrsgemeinschaft Westfalen-Süd"
+    },
+    {
+        "code": "vwm",
+        "name": "Verkehrsgemeinschaft Westmecklenburg"
+    },
+    {
+        "code": "vuvab",
+        "name": "Verkehrsgesellschaft mbH Untermain"
+    },
+    {
+        "code": "vrm",
+        "name": "Verkehrsverbund Rhein-Mosel"
+    },
+    {
+        "code": "850748",
+        "name": "Verkehrsverbund Tirol GesmbH"
+    },
+    {
+        "code": "850803",
+        "name": "VerticAlp Vallée du Trient SA"
+    },
+    {
+        "code": "VL",
+        "name": "Vetter"
+    },
+    {
+        "code": "vgb",
+        "name": "vgb"
+    },
+    {
+        "code": "vgm",
+        "name": "vgm"
+    },
+    {
+        "code": "vgn",
+        "name": "vgn"
+    },
+    {
+        "code": "vgs",
+        "name": "vgs"
+    },
+    {
+        "code": "vhp",
+        "name": "vhp"
+    },
+    {
+        "code": "R4RH",
+        "name": "VIAS GmbH"
+    },
+    {
+        "code": "R4NRN",
+        "name": "VIAS Rail GmbH (NRN)"
+    },
+    {
+        "code": "R4",
+        "name": "VIAS Rail GmbH (Odenwald)"
+    },
+    {
+        "code": "R4RB35",
+        "name": "VIAS Rail GmbH (RB35)"
+    },
+    {
+        "code": "R4RB37",
+        "name": "VIAS Rail GmbH (RB37)"
+    },
+    {
+        "code": "R4S7",
+        "name": "VIAS Rail GmbH (S7)"
+    },
+    {
+        "code": "R4WEST",
+        "name": "VIAS Rail GmbH West"
+    },
+    {
+        "code": "850185",
+        "name": "Vierwaldstättersee"
+    },
+    {
+        "code": "743029",
+        "name": "Viking Line"
+    },
+    {
+        "code": "SAD006",
+        "name": "Vinschgaubahn' U 'www.sad.it"
+    },
+    {
+        "code": "830002",
+        "name": "Vinschgaubahn' U 'www.sad.it"
+    },
+    {
+        "code": "SAD003",
+        "name": "Vinschgaubahn' U 'www.sad.it"
+    },
+    {
+        "code": "vle",
+        "name": "vle"
+    },
+    {
+        "code": "V6",
+        "name": "vlexx"
+    },
+    {
+        "code": "V6RB",
+        "name": "vlexx (RB)"
+    },
+    {
+        "code": "V6RE",
+        "name": "vlexx (RE)"
+    },
+    {
+        "code": "vmi",
+        "name": "vmi"
+    },
+    {
+        "code": "vms",
+        "name": "vms"
+    },
+    {
+        "code": "vn",
+        "name": "vn"
+    },
+    {
+        "code": "voe",
+        "name": "voe"
+    },
+    {
+        "code": "3230",
+        "name": "Vogtlandbahn - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "RD",
+        "name": "Vogtlandbahn - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "XD",
+        "name": "Vogtland-Express"
+    },
+    {
+        "code": "von",
+        "name": "von"
+    },
+    {
+        "code": "VT",
+        "name": "Vorbereitungsges. Transporttechnik' U 'vgt-bahn.de"
+    },
+    {
+        "code": "vpe",
+        "name": "vpe"
+    },
+    {
+        "code": "vph",
+        "name": "vph"
+    },
+    {
+        "code": "vrn",
+        "name": "vrn"
+    },
+    {
+        "code": "vrr",
+        "name": "vrr"
+    },
+    {
+        "code": "vrs",
+        "name": "vrs"
+    },
+    {
+        "code": "vsh",
+        "name": "vsh"
+    },
+    {
+        "code": "vu",
+        "name": "vu"
+    },
+    {
+        "code": "V3",
+        "name": "Vulkan-Eifel-Bahn' U 'www.veb.de"
+    },
+    {
+        "code": "vvs",
+        "name": "vvs"
+    },
+    {
+        "code": "vvw",
+        "name": "vvw"
+    },
+    {
+        "code": "76",
+        "name": "Vy (ehem. NSB Norwegische Staatsbahnen)"
+    },
+    {
+        "code": "76U2",
+        "name": "Vy Metro"
+    },
+    {
+        "code": "76U5",
+        "name": "Vy Metro"
+    },
+    {
+        "code": "76U4",
+        "name": "Vy Metro"
+    },
+    {
+        "code": "76U1",
+        "name": "Vy Metro"
+    },
+    {
+        "code": "76U3",
+        "name": "Vy Metro"
+    },
+    {
+        "code": "3822",
+        "name": "Vy Tåg"
+    },
+    {
+        "code": "3050",
+        "name": "Vy Tåg AB"
+    },
+    {
+        "code": "743050",
+        "name": "Vy Tåg (Tågkompaniet)"
+    },
+    {
+        "code": "810021",
+        "name": "Wachaubahn' U 'www.noevog.at"
+    },
+    {
+        "code": "K8",
+        "name": "Wachtl Bahn KBS 12950 Museumsbahn Kiefersfelden - Wachtl(Tirol)"
+    },
+    {
+        "code": "W9",
+        "name": "waldbahn - Die Länderbahn GmbH DLB"
+    },
+    {
+        "code": "850094",
+        "name": "Waldenburgerbahn"
+    },
+    {
+        "code": "810020",
+        "name": "Waldviertler Schmalspurbahn (Nord)' U 'www.noevog.at"
+    },
+    {
+        "code": "810024",
+        "name": "Waldviertler Schmalspurbahn (Süd)' U 'www.noevog.at"
+    },
+    {
+        "code": "857027",
+        "name": "Walker's Söhne Urnerboden"
+    },
+    {
+        "code": "857063",
+        "name": "Walter Tschannen Zofingen"
+    },
+    {
+        "code": "V9",
+        "name": "Wanderbahn Gotteszell"
+    },
+    {
+        "code": "G1",
+        "name": "Warnetalbahn' U 'www.warnetalbahn-gmbh.de"
+    },
+    {
+        "code": "51WKDL",
+        "name": "Warszawska Kolej Dojazdowa"
+    },
+    {
+        "code": "850215",
+        "name": "Wasserauen-Ebenalp"
+    },
+    {
+        "code": "853191",
+        "name": "Wasserngrat 2000 AG"
+    },
+    {
+        "code": "wb",
+        "name": "wb"
+    },
+    {
+        "code": "web",
+        "name": "web"
+    },
+    {
+        "code": "85S137",
+        "name": "Weggis-Rigi Kaltbad"
+    },
+    {
+        "code": "KW",
+        "name": "Weiße Flotte Dresden"
+    },
+    {
+        "code": "850275",
+        "name": "Weisse Arena Laax"
+    },
+    {
+        "code": "wst",
+        "name": "Wendelstein-Zahnradbahn und Wendelstein Ringbuslinie"
+    },
+    {
+        "code": "850216",
+        "name": "Wengen-Männlichen"
+    },
+    {
+        "code": "850157",
+        "name": "Wengernalpbahn"
+    },
+    {
+        "code": "850200",
+        "name": "Wengernalpbahn Grindelwald Grund - Eigergletscher"
+    },
+    {
+        "code": "W1",
+        "name": "Weser Ems Eisenbahn"
+    },
+    {
+        "code": "webXXX",
+        "name": "Weser-Ems-Bus Bereich XX"
+    },
+    {
+        "code": "webXBR",
+        "name": "Weser-Ems-Bus Bremen"
+    },
+    {
+        "code": "webXEM",
+        "name": "Weser-Ems-Bus Emden"
+    },
+    {
+        "code": "webXJE",
+        "name": "Weser-Ems-Bus Jever"
+    },
+    {
+        "code": "webXLE",
+        "name": "Weser-Ems-Bus Leer"
+    },
+    {
+        "code": "webXOL",
+        "name": "Weser-Ems-Bus Oldenburg"
+    },
+    {
+        "code": "webXOS",
+        "name": "Weser-Ems-Bus Osnabrück"
+    },
+    {
+        "code": "webXSU",
+        "name": "Weser-Ems-Bus Sulingen"
+    },
+    {
+        "code": "70LM-G",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM-P",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM-S",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM-K",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM-C",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM-Q",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM-F",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM-L",
+        "name": "West Midlands Trains"
+    },
+    {
+        "code": "70LM-J",
+        "name": "West Midlands Trains (J)"
+    },
+    {
+        "code": "70LM-M",
+        "name": "West Midlands Trains (M)"
+    },
+    {
+        "code": "70LM-N",
+        "name": "West Midlands Trains (N)"
+    },
+    {
+        "code": "70LM-V",
+        "name": "West Midlands Trains (V)"
+    },
+    {
+        "code": "70LM-W",
+        "name": "West Midlands Trains (W)"
+    },
+    {
+        "code": "70LM-Y",
+        "name": "West Midlands Trains (Y)"
+    },
+    {
+        "code": "3236",
+        "name": "WESTbahn"
+    },
+    {
+        "code": "FD",
+        "name": "Westerland - Niebüll"
+    },
+    {
+        "code": "W3",
+        "name": "WestfalenBahn"
+    },
+    {
+        "code": "vgmb93",
+        "name": "Westfalenbus' U 'www.westfalenbus.de"
+    },
+    {
+        "code": "vgm093",
+        "name": "Westfalenbus' U 'www.westfalenbus.de"
+    },
+    {
+        "code": "810018",
+        "name": "Wiener Linien (STR18)"
+    },
+    {
+        "code": "810009",
+        "name": "Wiener Linien (U-Bahn)"
+    },
+    {
+        "code": "81WIU1",
+        "name": "Wiener Linien (U1)"
+    },
+    {
+        "code": "81WIU2",
+        "name": "Wiener Linien (U2)"
+    },
+    {
+        "code": "81WIU3",
+        "name": "Wiener Linien (U3)"
+    },
+    {
+        "code": "81WIU4",
+        "name": "Wiener Linien (U4)"
+    },
+    {
+        "code": "81WIU6",
+        "name": "Wiener Linien (U6)"
+    },
+    {
+        "code": "810010",
+        "name": "Wiener Lokalbahnen"
+    },
+    {
+        "code": "SK",
+        "name": "Wilhelmshaven - Helgoland"
+    },
+    {
+        "code": "vvsWEG",
+        "name": "Württembergische Eisenbahn Gesellschaft mbH"
+    },
+    {
+        "code": "W7",
+        "name": "Württembergische Eisenbahn-Gesellschaft mbH"
+    },
+    {
+        "code": "W7",
+        "name": "Württembergische Eisenbahn-Gesellschaft mbH"
+    },
+    {
+        "code": "vvs012",
+        "name": "Württembergische Eisenbahn-Gesellschaft mbH"
+    },
+    {
+        "code": "W6",
+        "name": "Wutachtalbahn"
+    },
+    {
+        "code": "wvv",
+        "name": "wvv"
+    },
+    {
+        "code": "W0",
+        "name": "Wyker Dampfschiffs-Reederei Föhr-Amrum GmbH (W.D.R.)"
+    },
+    {
+        "code": "850096",
+        "name": "Wynental-und Suhrental-Bahn"
+    },
+    {
+        "code": "W4",
+        "name": "X"
+    },
+    {
+        "code": "74X038",
+        "name": "X-Trafik"
+    },
+    {
+        "code": "857050",
+        "name": "ZB Bus Fahrplanbedürfnisse"
+    },
+    {
+        "code": "857214",
+        "name": "ZB Ersatzverkehr LOS 1"
+    },
+    {
+        "code": "857215",
+        "name": "ZB Ersatzverkehr LOS 2"
+    },
+    {
+        "code": "857216",
+        "name": "ZB Ersatzverkehr LOS 3"
+    },
+    {
+        "code": "857234",
+        "name": "zb Zentralbahn AG Ersatzverkehr"
+    },
+    {
+        "code": "50",
+        "name": "Zeljeznice Federacije Bosnie i Herzegovine (Eisenbahn der kroatisch-moslemischen Föderation Bosnien)"
+    },
+    {
+        "code": "44",
+        "name": "Zeljeznice Republike SRPSKE (Eisenbahn der serbischen Republik Bosnien-Herzegowina)"
+    },
+    {
+        "code": "62",
+        "name": "Zeljeznicki prevoz Crne Gore AD"
+    },
+    {
+        "code": "1062",
+        "name": "Zeljeznicki prevoz Crne Gore AD"
+    },
+    {
+        "code": "850086",
+        "name": "Zentralbahn"
+    },
+    {
+        "code": "850299",
+        "name": "Zermatt Bergbahnen AG"
+    },
+    {
+        "code": "810005",
+        "name": "Zillertalbahn"
+    },
+    {
+        "code": "OZ",
+        "name": "Zillertaler Verkehrsbetriebe AG"
+    },
+    {
+        "code": "850158",
+        "name": "Zugerbergbahn"
+    },
+    {
+        "code": "850839",
+        "name": "Zugerland Verkehrsbetriebe"
+    },
+    {
+        "code": "850186",
+        "name": "Zugersee"
+    },
+    {
+        "code": "850194",
+        "name": "Zürichsee"
+    },
+    {
+        "code": "zvv",
+        "name": "zvv"
+    }
+]
